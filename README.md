@@ -4,9 +4,9 @@
 
 Outside the Line helps a construction reviewer compare a draft handover with the May 2021 Hudson Tunnel record. On the map, change the haul route and see which crossings need attention. In the audit, inspect each proposed change against its source, recover missed obligations and export a review for the next team.
 
-**[Download the standalone demo](demo/Outside-the-Line.html)** · [Six live trial results](BLIND_RESULTS.md) · [Scoring protocol](blind_protocol.json)
+**[Open the live demo](https://jahanzaibmohsin9.github.io/outside-the-line/)** · [Download the standalone demo](demo/Outside-the-Line.html) · [Six live trial results](BLIND_RESULTS.md) · [Scoring protocol](blind_protocol.json)
 
-Save the HTML with **Download raw file** and open it in a browser. The recorded audit, map, comparison and exports work offline, without installation or an API key. PDF links need internet access or the local server with originals.
+The live demo is the same standalone file, served by GitHub Pages. To run it offline, save the HTML with **Download raw file** and open it in a browser. The recorded audit, map, comparison and exports work offline, without installation or an API key. PDF links need internet access or the local server with originals.
 
 ![Hoboken map showing three buildings outside the draft monitoring zone](preview.png)
 
