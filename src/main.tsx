@@ -109,7 +109,7 @@ function App() {
       .then((d) => {
         if (d?.runs?.length) {
           record(d);
-          if (location.hash === "#blind") show("replay");
+          if (["#blind", "#cross"].includes(location.hash)) show("replay");
           if (location.hash === "#audit") show("desk");
         }
       })
@@ -121,7 +121,8 @@ function App() {
   }, []);
   useEffect(() => {
     function openBlind() {
-      if (location.hash === "#blind" && snapshot) show("replay");
+      if (["#blind", "#cross"].includes(location.hash) && snapshot)
+        show("replay");
       if (location.hash === "#audit") show("desk");
     }
     window.addEventListener("hashchange", openBlind);
@@ -135,20 +136,22 @@ function App() {
   }, [modal]);
   function navigate(id: string) {
     if (id === "desk") focus(-1);
-    const hash = id === "desk" ? "#audit" : id === "blind" ? "#blind" : "";
+    if (standalone && id === "bench") id = "cross";
+    const hash =
+      id === "cross"
+        ? "#cross"
+        : id === "desk"
+          ? "#audit"
+          : id === "blind"
+            ? "#blind"
+            : "";
     if (location.hash !== hash)
       history.replaceState(
         null,
         "",
         location.pathname + location.search + hash,
       );
-    show(
-      id === "map"
-        ? ""
-        : id === "blind" || (standalone && id === "bench")
-          ? "replay"
-          : id,
-    );
+    show(id === "map" ? "" : id === "blind" || id === "cross" ? "replay" : id);
     fail("");
   }
   function modify(next: typeof p) {
@@ -718,6 +721,15 @@ function App() {
             <>
               <div className="kicker">EVALUATION · SUBQ SAVANT 1.4</div>
               <h2>Benchmark</h2>
+              {snapshot && (
+                <button
+                  className="replayLink"
+                  onClick={() => navigate("cross")}
+                >
+                  Cross-document challenge · 4 methods{" "}
+                  <ChevronRight size={16} />
+                </button>
+              )}
               {snapshot && (
                 <button
                   className="replayLink"

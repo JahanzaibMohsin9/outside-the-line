@@ -10,6 +10,14 @@ The live demo is the same standalone file, served by GitHub Pages. To run it off
 
 ![Hoboken map showing three buildings outside the draft monitoring zone](preview.png)
 
+## Cross-document challenge · Contextmaxxing · #BuiltWithSavant
+
+**[Compare four Savant inputs](https://jahanzaibmohsin9.github.io/outside-the-line/#cross)** · [Results and limitations](CROSS_RESULTS.md) · [Recorded evidence](public/cross.json)
+
+Twelve simulated drafts pair a study claim with a proposed action. Full-context Savant got both verdicts right on **12/12**, BM25 on **10/12**, hybrid retrieval on **7/12** and the decision alone on **1/12**. Requiring two verified passages and a relevance check gave **11, 10, 5 and 0** after repair. Full context used 13.1 times the BM25 input tokens. One project, one run per packet and method.
+
+Try **C4** and switch to **Hybrid**. The retrieved page quotes a public suggestion. The agency's reply on the next page changes the answer. Then open **T2** with the full record to see a correct verdict lose evidence credit because the truck cap appears in multiple places and the cited page is wrong.
+
 ## Try it in one minute
 
 1. Select **Route 3**. Park Avenue stays active and a new crossing appears. The map uses three local rules. The route lines, footprints and distances are schematic.

@@ -34,6 +34,7 @@ def build():
             "blind.json",
             "replay.json",
             "context.json",
+            "cross.json",
             "mark.svg",
             "hoboken.svg",
         )

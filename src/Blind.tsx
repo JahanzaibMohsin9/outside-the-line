@@ -6,7 +6,10 @@ import { docs } from "./model";
 const modes = ["retrieval", "full"] as const;
 type Mode = (typeof modes)[number];
 const names = { retrieval: "BM25", full: "Full record" };
+type Repair = { page?: string; span?: string; status: string };
 type Run = {
+  checks?: Repair[];
+  response_sha256: string;
   mode: Mode;
   trial: number;
   tokens: number;
@@ -50,7 +53,7 @@ type BlindData = {
   >;
 };
 
-function PageLink({ page, local }: { page: string; local: string[] }) {
+export function PageLink({ page, local }: { page: string; local: string[] }) {
   const [code, n] = page.split(":");
   const doc = docs.find((d) => d.id === code);
   if (!doc || !Number.isInteger(+n) || +n < 1 || +n > doc.pages)
@@ -73,7 +76,8 @@ function Finding({
   local: string[];
 }) {
   const f = run.findings[index],
-    review = run.reviews[index];
+    review = run.reviews[index],
+    repair = run.checks?.[index];
   return (
     <div className="summary">
       <b>
@@ -88,6 +92,23 @@ function Finding({
         : !f.citation.includes(":")
           ? "Missing PDF citation"
           : "Failed quote check"}
+      {!f.exact && repair && (
+        <p className="fine">
+          {repair.page ? (
+            <>
+              Separate check ·{" "}
+              {repair.status === "normalized"
+                ? "PDF formatting repaired"
+                : "Unique exact match"}{" "}
+              on <PageLink page={repair.page} local={local} />
+              {repair.status === "normalized" && <> · {repair.span}</>}
+            </>
+          ) : (
+            "No automatic repair · " + repair.status
+          )}
+          . Original score unchanged.
+        </p>
+      )}
       {review.note && <p className="fine">Builder review · {review.note}</p>}
     </div>
   );
@@ -98,8 +119,16 @@ export function Blind({ local }: { local: string[] }) {
   const [error, fail] = useState(false);
   const [trial, select] = useState(1);
   useEffect(() => {
-    dataFile("blind.json")
-      .then(set)
+    Promise.all([dataFile("blind.json"), dataFile("context.json")])
+      .then(([d, c]) =>
+        set({
+          ...d,
+          runs: d.runs.map((r: Run) => ({
+            ...r,
+            checks: c.checks?.[r.response_sha256],
+          })),
+        }),
+      )
       .catch(() => fail(true));
   }, []);
   if (!data)

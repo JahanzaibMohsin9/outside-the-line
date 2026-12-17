@@ -1,5 +1,6 @@
 import { asset } from "./assets";
-import { useState } from "react";
+import { Cross } from "./Cross";
+import { useEffect, useState } from "react";
 import {
   ChevronRight,
   ArrowUpRight,
@@ -61,36 +62,70 @@ export function Replay({
   local: string[];
 }) {
   const [tab, change] = useState(
-    location.hash === "#blind" ? "blind" : "draft",
+    location.hash === "#cross"
+      ? "cross"
+      : location.hash === "#blind"
+        ? "blind"
+        : "draft",
   );
+  useEffect(() => {
+    const onHash = () => {
+      if (location.hash === "#blind" || location.hash === "#cross")
+        change(location.hash.slice(1));
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
+  function openTab(id: string) {
+    change(id);
+    history.replaceState(
+      null,
+      "",
+      location.pathname +
+        location.search +
+        (["cross", "blind"].includes(id) ? "#" + id : ""),
+    );
+  }
   const extra = tab === "linked";
   return (
     <>
       <div className="kicker">RECORDED RUNS · SAVANT 1.4</div>
-      <h2>What did Savant catch?</h2>
+      <h2>
+        {tab === "cross"
+          ? "Cross-document challenge"
+          : "What did Savant catch?"}
+      </h2>
       {snapshot.extra.runs.length > 0 && (
         <div className="segments replayTabs">
           <button
+            className={tab === "cross" ? "chosen" : ""}
+            onClick={() => openTab("cross")}
+          >
+            Cross-document
+          </button>
+          <button
             className={tab === "draft" ? "chosen" : ""}
-            onClick={() => change("draft")}
+            onClick={() => openTab("draft")}
           >
             16 draft checks
           </button>
           <button
             className={extra ? "chosen" : ""}
-            onClick={() => change("linked")}
+            onClick={() => openTab("linked")}
           >
             6 linked checks
           </button>
           <button
             className={tab === "blind" ? "chosen" : ""}
-            onClick={() => change("blind")}
+            onClick={() => openTab("blind")}
           >
             Blind discovery
           </button>
         </div>
       )}
-      {tab === "blind" ? (
+      {tab === "cross" ? (
+        <Cross local={local} />
+      ) : tab === "blind" ? (
         <Blind local={local} />
       ) : (
         <Review
@@ -100,7 +135,7 @@ export function Replay({
           local={local}
         />
       )}
-      {tab !== "blind" && snapshot.archive && (
+      {tab !== "blind" && tab !== "cross" && snapshot.archive && (
         <p className="fine">
           Synthetic archive · Savant found {snapshot.archive.hits} of 12 planted
           omissions using {snapshot.archive.tokens.toLocaleString()} input

@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 
 from fastapi import HTTPException
+from citations import Locator, positions
 
 ROOT = Path(__file__).resolve().parent
 
@@ -13,21 +14,22 @@ def ground(rows, pages):
     """Find exact quotes first, then offer matching alternate pages. No semantic auto-approval."""
     result = []
     anchors = {}
+    locator = Locator(pages)
+    pages = locator.text
     for row in rows:
         quote = " ".join(row["quote"].split())
-        original = row["citation"]
+        check = locator.check(row, minimum=8, maximum=20)
+        page = check.get("page") if check["status"] == "exact" else None
+        repair = None if page else check
         matches = []
-        if not 8 <= len(quote.split()) <= 20:
-            page = None
-        elif quote in pages.get(original, ""):
-            page = original
-        else:
-            matches = [k for k, v in pages.items() if quote in v]
-            page = None
+        if repair and repair.get("page"):
+            matches = [repair["page"]]
+        elif check["status"] == "ambiguous":
+            matches = [k for k, v in pages.items() if next(positions(v, quote), None)]
         lines = []
         if page:
             text = pages[page]
-            start = text.index(quote)
+            start = next(positions(text, quote))[0]
             # Find the boundaries of this sentence even if the quote crosses punctuation.
             before = list(re.finditer(r"[.!?] +|• +", text[:start]))
             a = before[-1].end() if before else 0
@@ -46,8 +48,9 @@ def ground(rows, pages):
         alternatives = {}
         for key in matches[:12]:
             src = pages[key]
-            pos = src.index(quote)
-            alternatives[key] = src[max(0, pos - 150) : pos + len(quote) + 130]
+            specific = repair.get("span", quote) if repair else quote
+            pos = next(positions(src, specific))[0]
+            alternatives[key] = src[max(0, pos - 150) : pos + len(specific) + 130]
         result.append(
             dict(
                 **row,
@@ -55,6 +58,7 @@ def ground(rows, pages):
                 excerpt=excerpt,
                 nearby=lines,
                 alternatives=alternatives,
+                repair=repair,
             )
         )
     for item in result:
@@ -104,7 +108,19 @@ def recorded():
     inputs, manifest = prepare()
     if manifest != saved["manifest"]:
         raise ValueError("Input record changed")
+    checks = {}
+    for mode, (_, pool) in inputs.items():
+        locator = Locator(pool)
+        for run in saved["runs"]:
+            if run["mode"] != mode:
+                continue
+            if run["request_sha256"] != manifest["arms"][mode]["request_sha256"]:
+                raise ValueError("Run mismatch")
+            checks[run["response_sha256"]] = [
+                locator.check(row, minimum=8, maximum=20) for row in run["findings"]
+            ]
     return dict(
+        checks=checks,
         response_sha256=chosen["response_sha256"],
         findings=ground(chosen["findings"], inputs["full"][1]),
     )

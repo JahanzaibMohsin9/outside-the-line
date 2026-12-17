@@ -28,6 +28,7 @@ type Finding = {
   page: string | null;
   excerpt: string;
   nearby: string[];
+  repair?: { status: string; span?: string };
   alternatives: Record<string, string>;
 };
 type Audit = {
@@ -172,7 +173,11 @@ function writeReview(run: Audit, notes: Notes, added: Added[], saved: boolean) {
         (r.page
           ? "exact quote on " + r.page
           : c?.page
-            ? "reviewer selected " + c.page
+            ? "reviewer selected " +
+              c.page +
+              (r.repair?.status === "normalized"
+                ? " · PDF formatting repaired · " + r.repair.span
+                : "")
             : "unverified"),
     );
   });
@@ -535,13 +540,23 @@ export function Desk({
                         <b>Check the citation · {item.citation || "No page"}</b>
                         <p>
                           Savant’s quote failed the original page check. Compare
-                          exact matches on other pages before accepting.
+                          the supplied pages before accepting.
+                          {item.repair?.status === "normalized" &&
+                            " One passage matches after PDF formatting cleanup."}
+                          {item.repair?.status === "relocated" &&
+                            " One exact match was found on another page."}
+                          {item.repair?.status === "ambiguous" &&
+                            " Multiple matches found. Check the surrounding evidence."}
                         </p>
                         <blockquote>{item.quote}</blockquote>
                         {Object.entries(item.alternatives).map(([k, text]) => (
                           <div className="alt" key={k}>
                             <Citation page={k} local={local} />
-                            <p>…{highlight(text, item.quote)}…</p>
+                            <p>
+                              …
+                              {highlight(text, item.repair?.span ?? item.quote)}
+                              …
+                            </p>
                             <button
                               className="link"
                               aria-pressed={choice.page === k}

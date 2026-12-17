@@ -179,8 +179,8 @@ def terms(text):
     return re.findall(r"[a-z0-9]+", text.lower())
 
 
-def retrieve(pages, questions):
-    """BM25 baseline. Keep five whole pages per scenario, then deduplicate."""
+def retrieve(pages, questions, limit=5):
+    """BM25 baseline. Keep up to limit whole pages per scenario, then deduplicate."""
     freq = {k: Counter(terms(v)) for k, v in pages.items()}
     df = Counter(term for c in freq.values() for term in c)
     avg = max(1, sum(c.total() for c in freq.values()) / len(freq))
@@ -200,7 +200,7 @@ def retrieve(pages, questions):
                 if c[t]
             )
 
-        for k in sorted(freq, key=score, reverse=True)[:5]:
+        for k in sorted(freq, key=score, reverse=True)[:limit]:
             selected[k] = pages[k]
     return selected
 

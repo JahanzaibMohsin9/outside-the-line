@@ -1,4 +1,316 @@
 {
+  "checks": {
+    "0315c2d207022c0193cebd3ecf824bc43da7756122bacbad3806cb7d1f6c0c47": [
+      {
+        "status": "exact",
+        "page": "5A:108",
+        "span": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks"
+      },
+      {
+        "status": "exact",
+        "page": "5A:108",
+        "span": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "given their size and historic nature, the Project Sponsor will monitor these buildings"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "During construction, copies of monitoring data will be made available to the property owners."
+      },
+      {
+        "status": "exact",
+        "page": "ROD:46",
+        "span": "wrapping on the western side at least 100 feet and on the eastern side to the truck haul route"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "noise emissions of the various pieces of equipment to be used on site are independently certified"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:38",
+        "span": "a dedicated Project liaison who will coordinate with the community about construction activities"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring as a result of construction"
+      }
+    ],
+    "07c73b76db5def31866168922100087538937b8b435c83010aa54e48cd50898e": [
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "relocated",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring"
+      },
+      {
+        "status": "relocated",
+        "page": "ROD:53",
+        "span": "manage groundwater generated during dewatering activities in accordance with applicable permits"
+      }
+    ],
+    "31ddaf05179379a5303f89c59514fb912b1ea5f5170273c6182e05e61f59c969": [
+      {
+        "status": "exact",
+        "page": "5A:108",
+        "span": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue"
+      },
+      {
+        "status": "exact",
+        "page": "5A:108",
+        "span": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "During construction, copies of monitoring data will be made available to the property owners."
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "given their size and historic nature, the Project Sponsor will monitor these buildings as part of the vibration monitoring plan"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:39",
+        "span": "wrapping at least 100 feet on the western side of the property and extending to the truck haul route"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:39",
+        "span": "set back approximately 10 feet from the street curb line"
+      },
+      {
+        "status": "exact",
+        "page": "12A:41",
+        "span": "noise emissions of the various pieces of equipment to be used on site are independently certified"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:38",
+        "span": "a dedicated Project liaison who will coordinate with the community about construction activities"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring"
+      }
+    ],
+    "1dbbcb21459b82e06e2dc00997de3594beea8f696812cc684271bffa2f08c1eb": [
+      {
+        "status": "exact",
+        "page": "ROD:36",
+        "span": "select the final truck route during final design and will coordinate with the local municipality regarding this selection"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "no construction-related trucks will use local roads in Weehawken or Hoboken between 10 PM and 7 AM"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "the Project Sponsor will monitor these buildings as part of the vibration monitoring plan"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "During construction, copies of monitoring data will be made available to the property owners"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:39",
+        "span": "wrapping at least 100 feet on the western side of the property and extending to the truck haul route"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "noise emissions of the various pieces of equipment to be used on site are independently certified for compliance"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "a dedicated Project liaison who will coordinate with the community about construction activities"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring"
+      }
+    ],
+    "d7973080db0793218ed20c7a314c308384c06351a7ad94eff3eb841aec19d58d": [
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks"
+      },
+      {
+        "status": "ambiguous"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:36",
+        "span": "maximum (cap) of no more than 8 trucks per hour in each direction"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "the Project Sponsor will monitor these buildings as part of the vibration monitoring plan"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "During construction, copies of monitoring data will be made available to the property owners."
+      },
+      {
+        "status": "exact",
+        "page": "ROD:46",
+        "span": "wrapping on the western side at least 100 feet and on the eastern side to the truck haul route"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "are independently certified for compliance with the applicable noise emission standards and codes"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "a dedicated Project liaison who will coordinate with the community about construction activities"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "work with the community to accommodate special events where possible"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring"
+      }
+    ],
+    "f5f8a0da640459fb5e69d7ae100bf2c0199cca70ee3370c5c958cf06eb7171f6": [
+      {
+        "status": "exact",
+        "page": "ROD:36",
+        "span": "will select the final truck route during final design and will coordinate with the local municipality regarding this selection"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks"
+      },
+      {
+        "status": "exact",
+        "page": "5A:108",
+        "span": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "either park within the boundaries of the staging area or will park at a designated off-site parking facility"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:37",
+        "span": "no construction-related trucks will use local roads in Weehawken or Hoboken between 10 PM and 7 AM"
+      },
+      {
+        "status": "invalid"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "the Project Sponsor will monitor these buildings as part of the vibration monitoring plan"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:48",
+        "span": "During construction, copies of monitoring data will be made available to the property owners"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:39",
+        "span": "wrapping at least 100 feet on the western side of the property and extending to the truck haul route"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "noise emissions of the various pieces of equipment to be used on site are independently certified"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:44",
+        "span": "a dedicated Project liaison who will coordinate with the community about construction activities"
+      },
+      {
+        "status": "exact",
+        "page": "ROD:51",
+        "span": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring"
+      }
+    ]
+  },
   "response_sha256": "31ddaf05179379a5303f89c59514fb912b1ea5f5170273c6182e05e61f59c969",
   "findings": [
     {
@@ -15,7 +327,8 @@
         "The Project Sponsor will maintain at least one traffic lane on West 30th Street between Eleventh and Twelfth Avenues at all times, except for potential short-term closures as necessary for utility relocations.",
         "If construction activities for the Preferred Alternative in the Manhattan waterfront area involve SEM mining in Hudson River Park, the Project Sponsor will provide full-time flaggers to protect pedestrians on the Hudson River Park walkway and bicyclists on the adjacent Route 9A bikeway from construction truck traffic crossing into and out of the construction staging area in the West 30th Street Heliport."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "5A:108",
@@ -31,7 +344,8 @@
         "The Project Sponsor will maintain at least one traffic lane on West 30th Street between Eleventh and Twelfth Avenues at all times, except for potential short-term closures as necessary for utility relocations.",
         "If construction activities for the Preferred Alternative in the Manhattan waterfront area involve SEM mining in Hudson River Park, the Project Sponsor will provide full-time flaggers to protect pedestrians on the Hudson River Park walkway and bicyclists on the adjacent Route 9A bikeway from construction truck traffic crossing into and out of the construction staging area in the West 30th Street Heliport."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:37",
@@ -48,7 +362,8 @@
         "The Project Sponsor will also coordinate with the Township of Weehawken to provide high\u0002visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected.",
         "For roads in New York, the Project Sponsor will coordinate with NYCDOT and/or New York City Police Department, and for intersections on Route 9A (i.e., Twelfth Avenue), NYCDOT and NYSDOT."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:37",
@@ -65,6 +380,9 @@
         "ROD:45": "g events nearby to residents of the Shades neighborhood of Weehawken. • At the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l",
         "5A:107": "the Hoboken staging area. • While construction activities are under way at the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l",
         "12A:43": "nerators and light plants do not emit noise above this maximum level. • At the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l"
+      },
+      "repair": {
+        "status": "ambiguous"
       }
     },
     {
@@ -84,7 +402,8 @@
         "The Project Sponsor will develop and implement CPPs for the protection of historic architectural resources located in proximity to Project construction prior to any Project demolition, excavation, and construction activities.",
         "The CPPs will include provisions for vibration monitoring, adherence to vibration limit thresholds, measures to reduce vibration levels, and modification of construction methods if necessary."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:48",
@@ -101,7 +420,8 @@
         "Where instrumentation identifies excessive vibration and/or ground movement that exceeds established thresholds, the construction activities will be examined and the construction approach altered to minimize further movements.",
         "Also, in any areas where vibration or ground movement exceeds threshold values, the properties will be re-surveyed to document potential construction impacts."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:39",
@@ -117,7 +437,8 @@
         "In Hoboken and Weehawken, the Project Sponsor will create a construction access route (i.e., haul route) that provides access to the construction staging area via an off-street route along the north side of the HBLR to divert construction traffic away from the nearby Shades neighborhood.",
         "The Project Sponsor will require that truck trips serving the Hoboken staging area not exceed a maximum (cap) of eight trucks per hour in each direction throughout the construction period, and that trucking does not occur between 10 PM and 7 AM."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:39",
@@ -133,7 +454,8 @@
         "In Hoboken and Weehawken, the Project Sponsor will create a construction access route (i.e., haul route) that provides access to the construction staging area via an off-street route along the north side of the HBLR to divert construction traffic away from the nearby Shades neighborhood.",
         "The Project Sponsor will require that truck trips serving the Hoboken staging area not exceed a maximum (cap) of eight trucks per hour in each direction throughout the construction period, and that trucking does not occur between 10 PM and 7 AM."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "12A:41",
@@ -150,7 +472,8 @@
         "The plan will include spot noise emission level checks of the most noise-intensive equipment and construction activities (e.g., pile installation, concrete operations, truck loading), inspections of noise control measures to ensure that they are implemented properly, and spot checks of noise levels at surrounding receptors during various phases of construction.",
         "If equipment noise emissions or receptor noise levels are substantially greater than those presented in this chapter, the Project Sponsor will examine construction means and methods to consider additional noise control measures that may be feasible and practicable."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:38",
@@ -166,7 +489,8 @@
         "The Project Sponsor will develop traffic mitigation measures, including an MPT plan, to minimize delays to traffic on roads where construction will occur or that will be used as truck routes for construction traffic (see “Traffic and Pedestrians”).",
         "The Project Sponsor will implement Project commitments related to noise to avoid disruption to neighboring communities (see “Noise”)."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     },
     {
       "citation": "ROD:51",
@@ -182,7 +506,8 @@
         "To account for the potential for undermining settlement or structural instability due to excavation beneath or adjacent to existing railroad, roadway, utility structures, or other existing foundations within the construction zone in New Jersey, the Project will include underpinning or otherwise supporting them and monitoring for movements as excavation progresses.",
         "Excavation and construction methods will be modified if monitoring indicates that movements exceed established limits."
       ],
-      "alternatives": {}
+      "alternatives": {},
+      "repair": null
     }
   ]
 }
