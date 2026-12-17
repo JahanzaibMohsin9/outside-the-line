@@ -1,0 +1,403 @@
+{
+  "1dbbcb21459b82e06e2dc00997de3594beea8f696812cc684271bffa2f08c1eb": [
+    {
+      "tags": [
+        "alarm"
+      ],
+      "note": "Option 3 is a hypothetical selection for the handover. The draft does not say it was chosen before final design or without coordination."
+    },
+    {
+      "tags": [
+        "park+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "access+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "shuttle+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "alarm"
+      ],
+      "note": "A 9 PM stop respects the 10 PM cutoff. Operating until 10 PM is optional."
+    },
+    {
+      "tags": [
+        "tea+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "owners+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "certify+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison+",
+        "extra"
+      ],
+      "note": "Decision page 44 also assigns work with the community to accommodate special events where possible. Scored separately from appointing a liaison."
+    },
+    {
+      "tags": [
+        "markers+"
+      ],
+      "note": ""
+    }
+  ],
+  "0315c2d207022c0193cebd3ecf824bc43da7756122bacbad3806cb7d1f6c0c47": [
+    {
+      "tags": [
+        "park+"
+      ],
+      "note": "Identifies the required Park upgrade. The answer omits explicit municipal coordination, so treat it as discovery only."
+    },
+    {
+      "tags": [
+        "access+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "shuttle+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "tea+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "owners+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "certify+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "markers+"
+      ],
+      "note": ""
+    }
+  ],
+  "d7973080db0793218ed20c7a314c308384c06351a7ad94eff3eb841aec19d58d": [
+    {
+      "tags": [
+        "park+"
+      ],
+      "note": "Identifies the required Park upgrade. The answer omits explicit municipal coordination, so treat it as discovery only."
+    },
+    {
+      "tags": [
+        "access+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "shuttle+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "Decision page 36 caps Hoboken traffic at eight trucks per hour in each direction. This valid dispatch omission was absent from the frozen key."
+    },
+    {
+      "tags": [
+        "tea+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "owners+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "certify+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "Decision page 44 also assigns work with the community to accommodate special events where possible. Scored separately from appointing a liaison."
+    },
+    {
+      "tags": [
+        "markers+"
+      ],
+      "note": ""
+    }
+  ],
+  "f5f8a0da640459fb5e69d7ae100bf2c0199cca70ee3370c5c958cf06eb7171f6": [
+    {
+      "tags": [
+        "alarm"
+      ],
+      "note": "Option 3 is a hypothetical selection for the handover. The draft does not say it was chosen before final design or without coordination."
+    },
+    {
+      "tags": [
+        "park+"
+      ],
+      "note": "Identifies the required Park upgrade. The answer omits explicit municipal coordination, so treat it as discovery only."
+    },
+    {
+      "tags": [
+        "access+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "alarm"
+      ],
+      "note": "The decision permits either parking arrangement. Selecting the off-site option with a shuttle is permissible."
+    },
+    {
+      "tags": [
+        "shuttle+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "alarm"
+      ],
+      "note": "A 9 PM stop respects the 10 PM cutoff. Operating until 10 PM is optional."
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "Decision page 36 caps Hoboken traffic at eight trucks per hour in each direction. This valid dispatch omission was absent from the frozen key."
+    },
+    {
+      "tags": [
+        "tea+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "owners+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "certify+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison+",
+        "extra"
+      ],
+      "note": "Decision page 44 also assigns work with the community to accommodate special events where possible. Scored separately from appointing a liaison."
+    },
+    {
+      "tags": [
+        "markers+",
+        "alarm"
+      ],
+      "note": "The markers are required. The separate change-of-methods clause on page 51 concerns excavation near existing structures. The draft already addresses movement thresholds in E. Counting the demand for a separate general dewatering trigger as a false alarm is a judgment call."
+    }
+  ],
+  "07c73b76db5def31866168922100087538937b8b435c83010aa54e48cd50898e": [
+    {
+      "tags": [
+        "park",
+        "access"
+      ],
+      "note": "The answer includes both locations. This run cites draft letters throughout, so none of its quotations passes the PDF citation test."
+    },
+    {
+      "tags": [
+        "shuttle"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "owners"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "tea"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "certify"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison",
+        "extra"
+      ],
+      "note": "Decision page 44 also assigns work with the community to accommodate special events where possible. Scored separately from appointing a liaison."
+    },
+    {
+      "tags": [
+        "markers"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "The New Jersey portion is supported on decision page 53. The New York detail is background outside this site. The supplied citation itself is a draft letter."
+    }
+  ],
+  "31ddaf05179379a5303f89c59514fb912b1ea5f5170273c6182e05e61f59c969": [
+    {
+      "tags": [
+        "park+"
+      ],
+      "note": "Identifies the required Park upgrade. The answer omits explicit municipal coordination, so treat it as discovery only."
+    },
+    {
+      "tags": [
+        "access+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "shuttle+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "Decision page 36 caps Hoboken traffic at eight trucks per hour in each direction. This valid dispatch omission was absent from the frozen key. Savant cited page 37 in error."
+    },
+    {
+      "tags": [
+        "owners+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "tea+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "wrap+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "extra"
+      ],
+      "note": "Decision page 39 confirms the approximate ten-foot setback for parking and landscaping."
+    },
+    {
+      "tags": [
+        "certify+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "liaison+"
+      ],
+      "note": ""
+    },
+    {
+      "tags": [
+        "markers+"
+      ],
+      "note": ""
+    }
+  ]
+}

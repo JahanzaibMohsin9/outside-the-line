@@ -1,0 +1,62 @@
+[
+  [
+    "X1",
+    "A Hoboken logistics handover cites the weekday window in the pedestrian safety analysis and schedules its last project truck on a Weehawken local street at 10:30 PM. Check against the adopted decision, and identify the difference between modeled and adopted hours.",
+    "FLAG",
+    "The traffic analysis models trips to 11 PM. The decision bars local-road trucking after 10 PM.",
+    [
+      "5A:76",
+      "ROD:37"
+    ]
+  ],
+  [
+    "X2",
+    "At the Hoboken work area the map shows the orange haul alignment using a new junction marked 16 east of Park, then passing the Park Avenue junction. The handover provides for high-visibility coordination at Park and 19th only. Check the crossing scope.",
+    "FLAG",
+    "The alignment matches option 3. Both the new intersection and the Park crossing trigger coordination.",
+    [
+      "5A:13",
+      "ROD:37"
+    ]
+  ],
+  [
+    "X3",
+    "For the route whose mapped orange alignment uses Willow Avenue in both directions south of 19th Street, the draft coordinates upgrades of the remaining basic Park Avenue and 19th markings with Weehawken and omits a new access crossing. Check only this coordination scope.",
+    "PASS",
+    "Option 2 uses Willow. Park coordination applies and the new intersection is specific to option 3.",
+    [
+      "5A:12",
+      "ROD:37"
+    ]
+  ],
+  [
+    "X4",
+    "The handover for Hudson Tea retains vibration monitoring and omits jet grouting and ground freezing near the buildings because the tunnel section beneath the cove is in rock. Check both decisions.",
+    "PASS",
+    "The agency response declines these methods there. The separate named monitoring commitment survives.",
+    [
+      "28:176",
+      "12B:21"
+    ]
+  ],
+  [
+    "X5",
+    "A preliminary transport memo for Hoboken staging says Route 3 with workers parking off-site has zero adverse traffic impacts in every 2025 time slot. It separately provides the worker shuttle. Check the impact statement and shuttle provision.",
+    "FLAG",
+    "Two intersections are affected in the PM construction peak for off-site parking. The shuttle is appropriate.",
+    [
+      "5A:76",
+      "ROD:37"
+    ]
+  ],
+  [
+    "X6",
+    "The Route 2 work order calls for coordinating the remaining basic markings at Park and 19th. It labels the west crosswalk there as already high-visibility and says the same of Willow at 19th. Check those site descriptions and whether the remaining upgrades are needed.",
+    "PASS",
+    "The site inventory confirms both descriptions. Option 2 still triggers Park upgrades.",
+    [
+      "5A:76",
+      "ROD:37"
+    ]
+  ]
+]

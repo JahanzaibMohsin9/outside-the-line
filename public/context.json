@@ -1,0 +1,188 @@
+{
+  "response_sha256": "31ddaf05179379a5303f89c59514fb912b1ea5f5170273c6182e05e61f59c969",
+  "findings": [
+    {
+      "citation": "5A:108",
+      "correction": "B (19th Street and Park Avenue): Restripe the crosswalks to high-visibility markings rather than renewing existing paint in kind; haul route Option 3 triggers this requirement.",
+      "paragraph": "B",
+      "quote": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue",
+      "reason": "The handover's in-kind renewal does not meet the adopted high-visibility crosswalk commitment for Option 3.",
+      "exact": true,
+      "page": "5A:108",
+      "excerpt": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected.",
+      "nearby": [
+        "For roads in New York, the Project Sponsor will coordinate with NYCDOT and/or New York City Police Department, and for intersections on Route 9A (i.e., Twelfth Avenue), NYCDOT and NYSDOT.",
+        "The Project Sponsor will maintain at least one traffic lane on West 30th Street between Eleventh and Twelfth Avenues at all times, except for potential short-term closures as necessary for utility relocations.",
+        "If construction activities for the Preferred Alternative in the Manhattan waterfront area involve SEM mining in Hudson River Park, the Project Sponsor will provide full-time flaggers to protect pedestrians on the Hudson River Park walkway and bicyclists on the adjacent Route 9A bikeway from construction truck traffic crossing into and out of the construction staging area in the West 30th Street Heliport."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "5A:108",
+      "correction": "B (new haul-route/19th Street intersection): Install high-visibility crosswalks at the new intersection, not merely in-kind renewal of existing markings.",
+      "paragraph": "B",
+      "quote": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street",
+      "reason": "Option 3 creates a new intersection where the record requires high-visibility crosswalks.",
+      "exact": true,
+      "page": "5A:108",
+      "excerpt": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected.",
+      "nearby": [
+        "For roads in New York, the Project Sponsor will coordinate with NYCDOT and/or New York City Police Department, and for intersections on Route 9A (i.e., Twelfth Avenue), NYCDOT and NYSDOT.",
+        "The Project Sponsor will maintain at least one traffic lane on West 30th Street between Eleventh and Twelfth Avenues at all times, except for potential short-term closures as necessary for utility relocations.",
+        "If construction activities for the Preferred Alternative in the Manhattan waterfront area involve SEM mining in Hudson River Park, the Project Sponsor will provide full-time flaggers to protect pedestrians on the Hudson River Park walkway and bicyclists on the adjacent Route 9A bikeway from construction truck traffic crossing into and out of the construction staging area in the West 30th Street Heliport."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:37",
+      "correction": "C (off-site worker parking): When all crews park at the remote lot, provide shuttle transportation between the staging area and the lot.",
+      "paragraph": "C",
+      "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility",
+      "reason": "The handover directs all crews to a remote lot but omits the required shuttle.",
+      "exact": true,
+      "page": "ROD:37",
+      "excerpt": "Construction workers working at the Hoboken staging area will either park within the boundaries of the staging area or will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility.",
+      "nearby": [
+        "Construction workers will not park on local streets in Weehawken.",
+        "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected.",
+        "The Project Sponsor will also coordinate with the Township of Weehawken to provide high\u0002visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected.",
+        "For roads in New York, the Project Sponsor will coordinate with NYCDOT and/or New York City Police Department, and for intersections on Route 9A (i.e., Twelfth Avenue), NYCDOT and NYSDOT."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:37",
+      "correction": "D (Hoboken staging-area trucking): Include the maximum cap of 8 trucks per hour in each direction serving the staging area.",
+      "paragraph": "D",
+      "quote": "maximum (cap) of no more than 8 trucks per hour in each direction",
+      "reason": "Truck dispatch instructions omit the adopted hourly truck cap.",
+      "exact": false,
+      "page": null,
+      "excerpt": "",
+      "nearby": [],
+      "alternatives": {
+        "ROD:36": "the Hoboken staging area. • While construction activities are under way at the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area.",
+        "ROD:45": "g events nearby to residents of the Shades neighborhood of Weehawken. • At the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l",
+        "5A:107": "the Hoboken staging area. • While construction activities are under way at the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l",
+        "12A:43": "nerators and light plants do not emit noise above this maximum level. • At the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area. • The Project Sponsor will require that no construction-related trucks will use l"
+      }
+    },
+    {
+      "citation": "ROD:48",
+      "correction": "E (vibration monitoring records): Provide copies of monitoring data to property owners; do not archive readings only in the internal project database.",
+      "paragraph": "E",
+      "quote": "During construction, copies of monitoring data will be made available to the property owners.",
+      "reason": "The handover keeps readings internal, contrary to the owner-access commitment.",
+      "exact": true,
+      "page": "ROD:48",
+      "excerpt": "During construction, copies of monitoring data will be made available to the property owners.",
+      "nearby": [
+        "Where instrumentation identifies excessive vibration and/or ground movement that exceeds established thresholds, the construction activities will be examined and the construction approach altered to minimize further movements.",
+        "Also, in any areas where vibration or ground movement exceeds threshold values, the properties will be re-surveyed to document potential construction impacts.",
+        "Upon completion of construction activities within an area, the Project Sponsor will perform post-condition surveys and compare them with the pre-construction survey information to determine if damage has occurred, in concurrence with the property owner.",
+        "Where construction operations cause damage to adjacent properties, the Project Sponsor will promptly repair or replace damaged items to the condition that existed before the damage, to the satisfaction of each adjacent property owner, at no cost to the property owner.",
+        "The Project Sponsor will develop and implement CPPs for the protection of historic architectural resources located in proximity to Project construction prior to any Project demolition, excavation, and construction activities.",
+        "The CPPs will include provisions for vibration monitoring, adherence to vibration limit thresholds, measures to reduce vibration levels, and modification of construction methods if necessary."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:48",
+      "correction": "E (monitoring extent): Include the three Hudson Tea Buildings on Hudson Street in Hoboken in the vibration monitoring plan even though they are outside the 200-foot radius.",
+      "paragraph": "E",
+      "quote": "given their size and historic nature, the Project Sponsor will monitor these buildings as part of the vibration monitoring plan",
+      "reason": "The 200-foot-radius instruction would exclude these specifically committed buildings at about 260 feet.",
+      "exact": true,
+      "page": "ROD:48",
+      "excerpt": "In addition, although the three Hudson Tea Buildings on Hudson Street in Hoboken are at a greater distance (approximately 260 feet at the closest point), given their size and historic nature, the Project Sponsor will monitor these buildings as part of the vibration monitoring plan.",
+      "nearby": [
+        "The vibration monitoring program will include the following: o A preconstruction survey of buildings in the Project’s construction area of influence for potential vibration concerns.",
+        "Monitoring procedures and instrumentation to be installed on adjacent properties will be coordinated with each property owner.",
+        "Where instrumentation identifies excessive vibration and/or ground movement that exceeds established thresholds, the construction activities will be examined and the construction approach altered to minimize further movements.",
+        "Also, in any areas where vibration or ground movement exceeds threshold values, the properties will be re-surveyed to document potential construction impacts."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:39",
+      "correction": "F (temporary sound wall layout): Extend the wall beyond the two corners, wrapping at least 100 feet on the west side and to the truck haul route on the east side.",
+      "paragraph": "F",
+      "quote": "wrapping at least 100 feet on the western side of the property and extending to the truck haul route",
+      "reason": "Stopping at the two corners omits the required side returns.",
+      "exact": true,
+      "page": "ROD:39",
+      "excerpt": "The Project Sponsor will construct a temporary noise barrier up to 25 feet high for the duration of the construction period along the entire northern edge of the Hoboken staging area along West 18th Street and wrapping at least 100 feet on the western side of the property and extending to the truck haul route on the eastern side of the staging area, to buffer the nearby residential neighborhood from construction activities (see “Noise”).",
+      "nearby": [
+        "The Project Sponsor will install lighting at the Hoboken staging area that is placed no higher than the noise wall.",
+        "In Hoboken and Weehawken, the Project Sponsor will create a construction access route (i.e., haul route) that provides access to the construction staging area via an off-street route along the north side of the HBLR to divert construction traffic away from the nearby Shades neighborhood.",
+        "The Project Sponsor will require that truck trips serving the Hoboken staging area not exceed a maximum (cap) of eight trucks per hour in each direction throughout the construction period, and that trucking does not occur between 10 PM and 7 AM."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:39",
+      "correction": "F (temporary sound wall layout): Set the wall back approximately 10 feet from the West 18th Street curb line to allow parking and landscaping.",
+      "paragraph": "F",
+      "quote": "set back approximately 10 feet from the street curb line",
+      "reason": "The handover gives no setback, contrary to the adopted layout commitment.",
+      "exact": true,
+      "page": "ROD:39",
+      "excerpt": "The Project Sponsor will require that the wall be clad with aesthetically attractive materials developed in consultation with the local community and will be set back approximately 10 feet from the street curb line, to allow street parking and provide an area for landscaping in front of the wall; this landscaping should also be selected in consultation with the local community.",
+      "nearby": [
+        "The Project Sponsor will install lighting at the Hoboken staging area that is placed no higher than the noise wall.",
+        "In Hoboken and Weehawken, the Project Sponsor will create a construction access route (i.e., haul route) that provides access to the construction staging area via an off-street route along the north side of the HBLR to divert construction traffic away from the nearby Shades neighborhood.",
+        "The Project Sponsor will require that truck trips serving the Hoboken staging area not exceed a maximum (cap) of eight trucks per hour in each direction throughout the construction period, and that trucking does not occur between 10 PM and 7 AM."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "12A:41",
+      "correction": "G (equipment noise acceptance): Require independent certification of equipment noise emissions, not supplier self-certification.",
+      "paragraph": "G",
+      "quote": "noise emissions of the various pieces of equipment to be used on site are independently certified",
+      "reason": "Self-certification does not satisfy the independent-certification requirement.",
+      "exact": true,
+      "page": "12A:41",
+      "excerpt": "The Project Sponsor will require that noise emissions of the various pieces of equipment to be used on site are independently certified for compliance with the applicable noise emission standards and codes.",
+      "nearby": [
+        "The Project Sponsor will establish a program to certify that all noise control measures specified in the EIS will be fully and properly implemented.",
+        "The Project Sponsor will develop and implement a noise monitoring plan to conduct noise monitoring at sensitive receptors nearest to the construction staging areas.",
+        "The plan will include spot noise emission level checks of the most noise-intensive equipment and construction activities (e.g., pile installation, concrete operations, truck loading), inspections of noise control measures to ensure that they are implemented properly, and spot checks of noise levels at surrounding receptors during various phases of construction.",
+        "If equipment noise emissions or receptor noise levels are substantially greater than those presented in this chapter, the Project Sponsor will examine construction means and methods to consider additional noise control measures that may be feasible and practicable."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:38",
+      "correction": "H (community communications): Include a dedicated Project liaison who coordinates with the community about construction activities.",
+      "paragraph": "H",
+      "quote": "a dedicated Project liaison who will coordinate with the community about construction activities",
+      "reason": "The outreach program commitment includes a liaison role that the handover omits.",
+      "exact": true,
+      "page": "ROD:38",
+      "excerpt": "the Project Sponsor will develop and implement a comprehensive, active and responsive local community outreach program during construction that will include a staffed local neighborhood outreach office close to each of the Project construction sites (in North Bergen and Weehawken in New Jersey and near the Twelfth Avenue staging site in New York); a dedicated Project liaison who will coordinate with the community about construction activities, address concerns, and work with the community to accommodate special events where possible; a 24-hour hotline for emergencies and construction complaints; and regular meetings and notifications about construction status and upcoming activities.",
+      "nearby": [
+        "The Project Sponsor will design construction lighting at staging areas so as to minimize light pollution affecting adjacent residential areas, including such measures as using targeted and downward-directed, shielded lighting, with reduced lighting during hours when construction is not occurring on the sites.",
+        "The Project Sponsor will develop traffic mitigation measures, including an MPT plan, to minimize delays to traffic on roads where construction will occur or that will be used as truck routes for construction traffic (see “Traffic and Pedestrians”).",
+        "The Project Sponsor will implement Project commitments related to noise to avoid disruption to neighboring communities (see “Noise”)."
+      ],
+      "alternatives": {}
+    },
+    {
+      "citation": "ROD:51",
+      "correction": "I (shaft dewatering): Require installation and use of surface settlement markers to quantify settlement, not only visual inspection after each shift.",
+      "paragraph": "I",
+      "quote": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring",
+      "reason": "Visual inspection alone does not meet the adopted ground-displacement monitoring commitment.",
+      "exact": true,
+      "page": "ROD:51",
+      "excerpt": "Surface settlement markers will be installed and used to quantify if excessive settlement is occurring as a result of construction.",
+      "nearby": [
+        "To minimize dust hazards during excavation of the new Hudson River Tunnel and the Hoboken and Twelfth Avenue shafts, and in processing and transport of excavated materials, the Project contractor will implement dust control measures (see “Air Quality” and “Contaminated Materials”).",
+        "To account for the potential for undermining settlement or structural instability due to excavation beneath or adjacent to existing railroad, roadway, utility structures, or other existing foundations within the construction zone in New Jersey, the Project will include underpinning or otherwise supporting them and monitoring for movements as excavation progresses.",
+        "Excavation and construction methods will be modified if monitoring indicates that movements exceed established limits."
+      ],
+      "alternatives": {}
+    }
+  ]
+}

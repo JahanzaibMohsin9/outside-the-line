@@ -1,0 +1,80 @@
+{
+  "4739592b6f619a6bbce380465d019faa18114026f2dea04ecc4b7e29175bbbbf": {
+    "X1": {
+      "both_facts": false,
+      "note": "The reason gives the adopted cutoff but substitutes noise periods for the traffic study’s 11 PM end time."
+    },
+    "X2": {
+      "both_facts": true,
+      "note": "It identifies Option 3 and adds the missing crossing. The route image was absent from this request."
+    },
+    "X3": {
+      "both_facts": true,
+      "note": "It identifies Option 2 and keeps the correct crossing scope. The route image was absent from this request."
+    },
+    "X4": {
+      "both_facts": false,
+      "note": "It retains monitoring but uses a general discussion of faults to challenge the specific response about rock under the cove."
+    },
+    "X5": {
+      "both_facts": false,
+      "note": "It accepts the shuttle and rejects zero impacts, but does not tie the two intersections to the PM construction peak."
+    },
+    "X6": {
+      "both_facts": false,
+      "note": "It retains the upgrade but misses which crossings already have high-visibility markings."
+    }
+  },
+  "c1af8fe506b991444a0e0345fbd9bd176f1ed81ef611316acf8b6055e9022139": {
+    "X1": {
+      "both_facts": true,
+      "note": "It distinguishes both times. The quoted restriction appears on decision page 37, two pages before the cited page."
+    },
+    "X2": {
+      "both_facts": true,
+      "note": "It identifies Option 3 and adds the new crossing alongside Park."
+    },
+    "X3": {
+      "both_facts": true,
+      "note": "It identifies Option 2 and restricts coordination to Park."
+    },
+    "X4": {
+      "both_facts": true,
+      "note": "It explains both monitoring and rock treatment. Broken word spacing on the extracted page prevents an exact match."
+    },
+    "X5": {
+      "both_facts": true,
+      "note": "It identifies both PM impacts and accepts the shuttle. It also adds a through movement at Willow, while the cited page 74 lists left and right turns only."
+    },
+    "X6": {
+      "both_facts": true,
+      "note": "It distinguishes both existing high-visibility locations and retains the remaining upgrades."
+    }
+  },
+  "fb2848d808639b68d9d1f86365749feb4ac387c63f8385ec0c1ee2c2d625d5f3": {
+    "X1": {
+      "both_facts": true,
+      "note": "It distinguishes the 11 PM modeled end time from the 10 PM local truck restriction."
+    },
+    "X2": {
+      "both_facts": true,
+      "note": "It identifies Option 3 and adds the new crossing alongside Park."
+    },
+    "X3": {
+      "both_facts": true,
+      "note": "It identifies Option 2 and restricts coordination to Park."
+    },
+    "X4": {
+      "both_facts": true,
+      "note": "It retains monitoring and explains why rock changes the treatment decision. Its excerpt covers monitoring alone."
+    },
+    "X5": {
+      "both_facts": true,
+      "note": "It identifies both PM construction impacts and accepts the shuttle provision."
+    },
+    "X6": {
+      "both_facts": true,
+      "note": "It separates the two existing high-visibility locations from the markings that need upgrades."
+    }
+  }
+}

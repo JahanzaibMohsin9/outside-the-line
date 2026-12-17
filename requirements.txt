@@ -1,0 +1,10 @@
+fastapi==0.136.1
+uvicorn==0.46.0
+python-dotenv==1.2.2
+httpx==0.28.1
+python-multipart==0.0.32
+pypdfium2==5.13.0
+pillow==12.2.0
+pytest>=8,<10
+pypdf==6.12.2
+reportlab==4.5.1
