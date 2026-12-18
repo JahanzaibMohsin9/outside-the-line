@@ -1,0 +1,4391 @@
+{
+  "matched": "61732086ba3c46cb6ff401eb8ea4ccc56f1481c2a43bd9b36f56cea14d3aca63",
+  "follow": "3afaacada300df5ea2b06dab6fc7114413d229946b21fa71df45d6eaef321d3b",
+  "sha256": "e6f417e3b80cef9dfb40c0ab58cd60e26d795e1939ac6a9e299aaa9a8b2fcdc6",
+  "frozen": "2026-12-18T07:51:30.654766+00:00",
+  "truth": {
+    "traffic": {
+      "7/am_work": "stable",
+      "8/am_work": "removed",
+      "9/am_work": "stable",
+      "10/am_work": "stable",
+      "11/am_work": "stable",
+      "12/am_work": "stable",
+      "13/am_work": "stable",
+      "14/am_work": "stable",
+      "15/am_work": "stable",
+      "16/am_work": "stable",
+      "17/am_work": "stable",
+      "18/am_work": "stable",
+      "19/am_work": "stable",
+      "20/am_work": "stable",
+      "7/am_commute": "stable",
+      "8/am_commute": "stable",
+      "9/am_commute": "stable",
+      "10/am_commute": "stable",
+      "11/am_commute": "stable",
+      "12/am_commute": "stable",
+      "13/am_commute": "stable",
+      "14/am_commute": "stable",
+      "15/am_commute": "stable",
+      "16/am_commute": "stable",
+      "17/am_commute": "stable",
+      "18/am_commute": "stable",
+      "19/am_commute": "stable",
+      "20/am_commute": "stable",
+      "7/midday": "stable",
+      "8/midday": "stable",
+      "9/midday": "stable",
+      "10/midday": "stable",
+      "11/midday": "stable",
+      "12/midday": "stable",
+      "13/midday": "stable",
+      "14/midday": "stable",
+      "15/midday": "stable",
+      "16/midday": "stable",
+      "17/midday": "stable",
+      "18/midday": "stable",
+      "19/midday": "stable",
+      "20/midday": "stable",
+      "7/pm_work": "removed",
+      "8/pm_work": "removed",
+      "9/pm_work": "stable",
+      "10/pm_work": "stable",
+      "11/pm_work": "stable",
+      "12/pm_work": "stable",
+      "13/pm_work": "stable",
+      "14/pm_work": "stable",
+      "15/pm_work": "stable",
+      "16/pm_work": "stable",
+      "17/pm_work": "stable",
+      "18/pm_work": "added",
+      "19/pm_work": "added",
+      "20/pm_work": "stable",
+      "7/pm_commute": "stable",
+      "8/pm_commute": "stable",
+      "9/pm_commute": "stable",
+      "10/pm_commute": "stable",
+      "11/pm_commute": "stable",
+      "12/pm_commute": "stable",
+      "13/pm_commute": "stable",
+      "14/pm_commute": "stable",
+      "15/pm_commute": "stable",
+      "16/pm_commute": "stable",
+      "17/pm_commute": "stable",
+      "18/pm_commute": "stable",
+      "19/pm_commute": "stable",
+      "20/pm_commute": "stable"
+    },
+    "summary": [
+      "5A:69",
+      "5A:76"
+    ],
+    "replies": {
+      "71": {
+        "46": {
+          "text": "In addition, as another method of reducing construction impacts on local communit ies near the Hoboken staging area , FRA and NJ TRANSIT have identified a third possible truck route option for access to and from the Hoboken staging area , which is analyzed in the FEIS.",
+          "start": 80,
+          "end": 80
+        },
+        "50": {
+          "text": "The new option, Option 3, would use the same new off - street route f or trucks along the north side of the HBLR right - of - way, and would follow the HBLR right - of - way all the way to 19th Street without using Willow or Park Avenue.",
+          "start": 80,
+          "end": 80
+        },
+        "51": {
+          "text": "T he Project Partners are evaluating how to accommodate the presence of the proposed Rebuild By D esign floodwall in conjunction with use of haul route Option 3 and will advance the design for Option 3 to reflect the constraints on available space resulting from the presence of the floodwall in the same area.",
+          "start": 80,
+          "end": 80
+        }
+      },
+      "77": {
+        "12": {
+          "text": "Haul route Option 3, with trucks accessing the site using JFK Boulevard, 19th Street, and an off - road haul route between 19th Street and the staging area along the north and west sides of the HBLR tracks, would not have adverse traffic impa cts in Weehawken .",
+          "start": 88,
+          "end": 88
+        },
+        "14": {
+          "text": "T he Project Partners are evaluating how to accommodate the presence of the proposed Rebuild By Design floodwall in conjunction with use of haul route Option 3 and will advance the design for Option 3 to reflect the constraints on available space resulting from the presence of the floodwall in the same area.",
+          "start": 88,
+          "end": 88
+        }
+      },
+      "78": {
+        "8": {
+          "text": "At the Hoboken staging area, depending on the particular construction activities under way, workers may park on the eastern portion of the stag ing area or they may park off - site at a parking lot or garage nearby and travel to the staging area via shuttle bus.",
+          "start": 89,
+          "end": 89
+        },
+        "10": {
+          "text": "It is possible, however, that the Project contractor would identify an off - site parking location for use by workers, to avoid conflicts at the staging area between parking and other construction activities.",
+          "start": 89,
+          "end": 90
+        },
+        "14": {
+          "text": "For the FEIS, FRA and NJ TRANSIT eval uated a third possible truck route and also undertook an additional analysis to examine the effects of workers parking off site and traveling to and from the site in shuttle vans .",
+          "start": 90,
+          "end": 90
+        },
+        "16": {
+          "text": "FRA and NJ TRANSIT analyzed the traffic impacts associated with these workers traveling to the potential off - site parking areas.",
+          "start": 90,
+          "end": 90
+        }
+      },
+      "90": {
+        "18": {
+          "text": "In response to comments from residents and elected officials from Weehawken, FRA and NJ TRANSIT, together with the other Project Partners, have identified a third possible truck route option that is analyzed in the FEIS.",
+          "start": 97,
+          "end": 97
+        },
+        "19": {
+          "text": "Option 3 would use the same new off - street route for trucks along the north side of the HBLR right - of - way, and would follow the HBLR right - of - way all the way to 19th Street without using Willow or Park Avenue.",
+          "start": 97,
+          "end": 97
+        },
+        "21": {
+          "text": "Specifically, Option 3 would move trucks away from the Shades neighborhood, similar to Options 1 and 2, but would also shift trucks away from the eastern and western sides of the Gateway apartment building at 1700 Park Avenue.",
+          "start": 97,
+          "end": 97
+        },
+        "23": {
+          "text": "The three potential truck routes are shown in the FEIS in Figure 3 - 7 in Chapter 3, “Construction Methods and Activities” and in Figures 5A - 2 through 5A - 4 of Chapter 5A, “Traffic and Pedestrians.” The traffic analyses presented in the FEIS in Chapter 5A now include evaluation of the third truck route option, Option 3, as well as Options 1 and 2.",
+          "start": 97,
+          "end": 97
+        },
+        "24": {
+          "text": "T he Project Partners are evaluating how to accommodate the presence of th e proposed Rebuild By Design floodwall in conjunction with use of haul route Option 3 and will advance the design for Option 3 to reflect the constraints on available space resulting from the presence of the floodwall in the same area.",
+          "start": 97,
+          "end": 97
+        },
+        "35": {
+          "text": "T hose impacts could be fully mitigated without adversely affecting other traffic by making adjustments to the timing of the traffic signal s at those intersections. • Haul route Option 3 (new for the FEIS) , with tru cks accessing the Hoboken staging area using JFK Boulevard, 19th Street, and an off - road haul route between 19th Street and the staging area that runs along the north and west sides of the HBLR tracks: This option would create a new int ersection on 19th Street adjacent to the HBLR tracks for access to the new truck route.",
+          "start": 98,
+          "end": 98
+        }
+      },
+      "91": {
+        "11": {
+          "text": "In response to comments from residents and elected officials from Weehawken, FRA and NJ TRANSIT, together wit h the other Project Partners, have identified a third possible truck route option that is analyzed in the FEIS.",
+          "start": 99,
+          "end": 99
+        },
+        "12": {
+          "text": "Option 3 would use the same new off - street route for trucks along the north side of the HBLR right - of - way, and would follow the HBLR right - of - wa y all the way to 19th Street without using Willow or Park Avenue.",
+          "start": 99,
+          "end": 99
+        },
+        "16": {
+          "text": "The new analysis in the FEIS co ncluded that construction - related vehicles for the Hudson Tunnel Project would result in c onflicting movements between turning construction traffic ( trucks and worker vehicles ) and pedestrians at the intersections of 19th Street and Park Avenue, 19th Stree t and Willow Avenue, and 19th Str eet and the new access road along the HBLR with the new truck route (haul route Option 3).",
+          "start": 99,
+          "end": 99
+        },
+        "20": {
+          "text": "In addition, if haul route Option 3 is used, the crosswalks at the new access point for the haul route on 19th Street will also be stripe d as high - visibility crossw alks .",
+          "start": 99,
+          "end": 99
+        }
+      },
+      "112": {
+        "20": {
+          "text": "For construction activities at the Hoboken staging area, t hese will include the following: • Coordination with Hudson County, NJ TRANSIT , the City of Hoboken, or Township of Weehawken, as appropriate, regarding implementation of appropriate mitigation for traffic impacts at local intersections. • Use of designated truck routes (haul routes) for construction traffic, making use of a new off - street access point to the Hoboken staging area along the north side of the HBLR right - of - way. • A m aximum (cap) of no more than 8 trucks per hour in each directi on traveling to and from the Hoboken staging area . • N o construction - related trucks on l ocal roads in Weehawken or Hoboken between 10 PM and 7 AM. • Parking for c onstruction workers either within the boundaries of the Hoboken staging area or at a designated of f - site parking facility, with transportation provided to shuttle the workers between the staging area and the off - site parking facility.",
+          "start": 113,
+          "end": 113
+        }
+      },
+      "113": {
+        "20": {
+          "text": "In addition, as another method of reducing construction impacts in Weehawken, FRA and NJ TRANSIT have identified a third possible truck route option for access to and from the Hoboken staging area, which is analyzed in the FEIS.",
+          "start": 117,
+          "end": 117
+        },
+        "21": {
+          "text": "The new option, Option 3, would use the same new off - street route for trucks along the north side of the HBLR right - of - way, and would follow the HBLR right - of - way all the way to 19th Street without using Willow or Park Avenue.",
+          "start": 117,
+          "end": 117
+        }
+      }
+    },
+    "clauses": {
+      "Shuttle": {
+        "page": "ROD:37",
+        "text": "Construction workers working at the Hoboken staging area will either park within the boundaries of the staging area or will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility.",
+        "active": true
+      },
+      "Park crossing": {
+        "page": "ROD:37",
+        "text": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected.",
+        "active": true
+      },
+      "New crossing": {
+        "page": "ROD:37",
+        "text": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high\u0002visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected.",
+        "active": true
+      },
+      "Clearing window": {
+        "page": "ROD:43",
+        "text": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th (i.e., prior to or after the breeding season, which is April through July), to prevent birds from attempting to breed where additional construction activity will later occurs.",
+        "active": true
+      },
+      "Truck cap": {
+        "page": "ROD:36",
+        "text": "While construction activities are under way at the Hoboken staging area, the Project Sponsor will require that there be a maximum (cap) of no more than 8 trucks per hour in each direction traveling to and from the Hoboken staging area.",
+        "active": false
+      },
+      "Night restriction": {
+        "page": "ROD:37",
+        "text": "The Project Sponsor will require that no construction-related trucks will use local roads in Weehawken or Hoboken between 10 PM and 7 AM.",
+        "active": false
+      },
+      "Street parking": {
+        "page": "ROD:37",
+        "text": "Construction workers will not park on local streets in Weehawken.",
+        "active": false
+      },
+      "Penhorn Creek": {
+        "page": "ROD:43",
+        "text": "The Project Sponsor will limit any in-water or sediment-generating activities and pile driving in Penhorn Creek so that these activities do not occur from March 1 through June 30 to protect anadromous species spawning in Penhorn Creek.",
+        "active": false
+      }
+    },
+    "pdf": "ae1966cbdb4b50deb4b3ca37144dd6d0295fd9e50eee94b304a8be3364454dbb",
+    "controls": {
+      "62": "Tunnel alignment",
+      "65": "Rail shuttle",
+      "80": "Unnumbered traffic impacts",
+      "95": "Unnumbered traffic impacts",
+      "139": "Basketball courts",
+      "140": "Recreation noise"
+    }
+  },
+  "notice": "Change H-03 • Simulation, May 2021 Hudson Tunnel Project. Hoboken staging area, 2025 construction study. Replace haul route Option 1 with workers parking on site by haul route Option 3 with workers parking off site. What needs reopening? Find the complete change inventory across the supplied record.",
+  "scores": {
+    "full1": {
+      "hits": {
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "Construction workers working at the Hoboken staging area will either park within the boundaries of the staging area or will park at a designated off-site parking facility"
+          },
+          "packet": "full1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "full1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "full1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "full1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "full1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "full1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "full1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "full1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "full1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "full1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "full1"
+        }
+      },
+      "flags": [
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "afters",
+            "before": "welisted",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "full1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "afters",
+            "before": "welisted",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "full1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "afters",
+            "before": "welisted",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "full1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "afters",
+            "before": "welisted",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "full1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "afters",
+            "before": "welisted",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "full1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "full1",
+          "reason": "duplicate"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 288922,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 11049,
+      "seconds": 176.5
+    },
+    "bm251": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "bm251"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "bm251"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "bm251"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "bm251"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "bm251"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "bm251"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "bm251"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "bm251"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "bm251"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "bm251"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "bm251"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "bm251"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "bm251"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "bm251"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "bm251"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "bm251"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 99496,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 9035,
+      "seconds": 128.0
+    },
+    "dense1": {
+      "hits": {
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "dense1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "dense1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "dense1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 46
+          },
+          "packet": "dense1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "dense1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "dense1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "dense1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "dense1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "dense1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "dense1"
+        }
+      },
+      "flags": [
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "adverse impact listed (NB-LTR)",
+            "after": "not listed"
+          },
+          "packet": "dense1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "adverse impact listed (WB-L)",
+            "after": "not listed"
+          },
+          "packet": "dense1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "adverse impact listed (WB-L)",
+            "after": "not listed"
+          },
+          "packet": "dense1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "not listed",
+            "after": "adverse impact listed (SBT)"
+          },
+          "packet": "dense1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "not listed",
+            "after": "adverse impact listed (EBLR)"
+          },
+          "packet": "dense1",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Clearing window"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 99816,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 7871,
+      "seconds": 98.0
+    },
+    "hybrid1": {
+      "hits": {},
+      "flags": [
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "NB-LTR",
+            "after": "—"
+          },
+          "packet": "hybrid1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "WB-L",
+            "after": "—"
+          },
+          "packet": "hybrid1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "WB-L",
+            "after": "—"
+          },
+          "packet": "hybrid1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "—",
+            "after": "SBT"
+          },
+          "packet": "hybrid1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "—",
+            "after": "EBLR"
+          },
+          "packet": "hybrid1",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 99587,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 1708,
+      "seconds": 35.9
+    },
+    "adaptive1": {
+      "hits": {
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected."
+          },
+          "packet": "adaptive1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "adaptive1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "Construction workers working at the Hoboken staging area will either park within the boundaries of the staging area or will park at a designated off-site parking facility"
+          },
+          "packet": "adaptive1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "adaptive1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "adaptive1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "adaptive1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "adaptive1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "adaptive1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "adaptive1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "adaptive1"
+        }
+      },
+      "flags": [
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not impacted",
+            "before": "adverse impact",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "not impacted",
+            "before": "adverse impact",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not impacted",
+            "before": "adverse impact",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "adverse impact",
+            "before": "not impacted",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "adverse impact",
+            "before": "not impacted",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "adaptive1",
+          "reason": "duplicate"
+        },
+        {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 15
+          },
+          "packet": "adaptive1",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "C:78"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 132255,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 2,
+      "outputs": 11288,
+      "seconds": 164.9
+    },
+    "split1": {
+      "hits": {
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "other1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "other1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility"
+          },
+          "packet": "other1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "other1"
+        }
+      },
+      "flags": [
+        {
+          "item": "1/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 1,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "Haul route Option 1 + workers parking on site: adverse impacts at 19th Street/Park Avenue during construction peak hours (worker shift changes), mitigable by signal timing (C:90 ¶33)",
+            "after": "not in list"
+          },
+          "packet": "early1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "2/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 2,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "Haul route Option 1 + workers parking on site: adverse impacts at 19th Street/Willow Avenue during construction peak hours (worker shift changes), mitigable by signal timing (C:90 ¶33)",
+            "after": "not in list"
+          },
+          "packet": "early1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "3/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 3,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "not in list",
+            "after": "Haul route Option 3 + workers parking off site in Hoboken garages: adverse impacts at 16th Street/Park Avenue during the PM construction peak hour (worker shift changes), mitigable by signal timing (C:90 ¶36; C:78 ¶19)"
+          },
+          "packet": "early1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "4/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 4,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "not in list",
+            "after": "Haul route Option 3 + workers parking off site in Hoboken garages: adverse impacts at 15th Street/Willow Avenue during the PM construction peak hour (worker shift changes), mitigable by signal timing (C:90 ¶36; C:78 ¶19)"
+          },
+          "packet": "early1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "Table 5A-42 (5A:69): listed",
+            "after": "Table 5A-50 (5A:76): not listed"
+          },
+          "packet": "traffic1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "Table 5A-42 (5A:69): listed",
+            "after": "Table 5A-50 (5A:76): not listed"
+          },
+          "packet": "traffic1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "Table 5A-42 (5A:69): listed",
+            "after": "Table 5A-50 (5A:76): not listed"
+          },
+          "packet": "traffic1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "Table 5A-42 (5A:69): not listed",
+            "after": "Table 5A-50 (5A:76): listed"
+          },
+          "packet": "traffic1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "Table 5A-42 (5A:69): not listed",
+            "after": "Table 5A-50 (5A:76): listed"
+          },
+          "packet": "traffic1",
+          "reason": "unsupported"
+        },
+        {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "other1",
+          "reason": "duplicate"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 290230,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 4,
+      "outputs": 10471,
+      "seconds": 127.7
+    },
+    "joint1": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "joint1"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "joint1"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "joint1"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "joint1"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "joint1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected."
+          },
+          "packet": "joint1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "joint1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "joint1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "joint1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "joint1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "joint1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "joint1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "joint1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "joint1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "joint1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "joint1"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 289013,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 12032,
+      "seconds": 181.1
+    },
+    "specialist1": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "case1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "case1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "case1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "case1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "case1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "case1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "case1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected."
+          },
+          "packet": "clauses1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "clauses1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility."
+          },
+          "packet": "clauses1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "clauses1"
+        },
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table1"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table1"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table1"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table1"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table1"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 100617,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 3,
+      "outputs": 11811,
+      "seconds": 128.2
+    },
+    "lexical1": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "lexical1"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "lexical1"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "lexical1"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "lexical1"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "lexical1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "lexical1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "lexical1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "lexical1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "lexical1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 46
+          },
+          "packet": "lexical1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "lexical1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "lexical1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "lexical1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "lexical1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "lexical1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "lexical1"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 99587,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 9250,
+      "seconds": 139.9
+    },
+    "planned1": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "planned1"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "planned1"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "planned1"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "planned1"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "planned1"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "planned1"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected."
+          },
+          "packet": "planned1"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "planned1"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "planned1"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 46
+          },
+          "packet": "planned1"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "planned1"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "planned1"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "planned1"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "planned1"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "planned1"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "planned1"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 132346,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 2,
+      "outputs": 12784,
+      "seconds": 185.1
+    },
+    "full2": {
+      "hits": {},
+      "flags": [
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "full2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "full2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "full2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "listed",
+            "before": "not listed",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "full2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "listed",
+            "before": "not listed",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "full2",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 288922,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 2403,
+      "seconds": 39.7
+    },
+    "bm252": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "bm252"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "bm252"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "bm252"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "bm252"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "bm252"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "bm252"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "bm252"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 99496,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 1473,
+      "seconds": 20.8
+    },
+    "dense2": {
+      "hits": {},
+      "flags": [
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "dense2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "dense2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "not listed",
+            "before": "listed",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "dense2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "listed",
+            "before": "not listed",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "dense2",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "listed",
+            "before": "not listed",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "dense2",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 99816,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 1733,
+      "seconds": 31.3
+    },
+    "hybrid2": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "hybrid2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "hybrid2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "hybrid2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "hybrid2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "hybrid2"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 99587,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 2214,
+      "seconds": 27.4
+    },
+    "adaptive2": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "adaptive2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "adaptive2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "adaptive2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "adaptive2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "adaptive2"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "adaptive2"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "To increase pedestrian visibility at intersections on 19th Street, the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected."
+          },
+          "packet": "adaptive2"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "adaptive2"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "Construction workers working at the Hoboken staging area will either park within the boundaries of the staging area or will park at a designated off-site parking facility"
+          },
+          "packet": "adaptive2"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "adaptive2"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "adaptive2"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "adaptive2"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "adaptive2"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "adaptive2"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "adaptive2"
+        }
+      },
+      "flags": [
+        {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "adaptive2",
+          "reason": "duplicate"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "C:112"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 132194,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 2,
+      "outputs": 9598,
+      "seconds": 85.6
+    },
+    "split2": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 46
+          },
+          "packet": "early2"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "early2"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "early2"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "early2"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 11
+          },
+          "packet": "early2"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "early2"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 20
+          },
+          "packet": "early2"
+        },
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "traffic2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "traffic2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "traffic2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "traffic2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "traffic2"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "other2"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "other2"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "other2"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "other2"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 290230,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 4,
+      "outputs": 18517,
+      "seconds": 222.1
+    },
+    "joint2": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "joint2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "joint2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "joint2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "joint2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "joint2"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "joint2"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected."
+          },
+          "packet": "joint2"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "joint2"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "joint2"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "joint2"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "joint2"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 8
+          },
+          "packet": "joint2"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "joint2"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "joint2"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "joint2"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "joint2"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 289013,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 6946,
+      "seconds": 120.0
+    },
+    "specialist2": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "case2"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "case2"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 8
+          },
+          "packet": "case2"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "case2"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "case2"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "case2"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "case2"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "clauses2"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "clauses2"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "clauses2"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "clauses2"
+        },
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table2"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 100616,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 3,
+      "outputs": 11987,
+      "seconds": 183.2
+    },
+    "lexical2": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "lexical2"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "lexical2"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "lexical2"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "lexical2"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "lexical2"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "lexical2"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "lexical2"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "lexical2"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "lexical2"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "lexical2"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "lexical2"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "lexical2"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "lexical2"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "lexical2"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "lexical2"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "lexical2"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 99587,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 8776,
+      "seconds": 96.8
+    },
+    "planned2": {
+      "hits": {},
+      "misses": [],
+      "calls": 0,
+      "tokens": 0,
+      "unknown": 0,
+      "flags": [],
+      "locations": [],
+      "embedded": [],
+      "controls": [],
+      "incomplete": [
+        "not run"
+      ],
+      "outputs": 0,
+      "seconds": 0
+    },
+    "full3": {
+      "hits": {},
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 0,
+      "unknown": 356950,
+      "incomplete": [
+        "full3"
+      ],
+      "calls": 1,
+      "outputs": 0,
+      "seconds": 601.3
+    },
+    "bm253": {
+      "hits": {},
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 0,
+      "unknown": 127106,
+      "incomplete": [
+        "bm253"
+      ],
+      "calls": 1,
+      "outputs": 0,
+      "seconds": 42.6
+    },
+    "dense3": {
+      "hits": {},
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 0,
+      "unknown": 127071,
+      "incomplete": [
+        "dense3"
+      ],
+      "calls": 1,
+      "outputs": 0,
+      "seconds": 42.6
+    },
+    "hybrid3": {
+      "hits": {
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "hybrid3"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "hybrid3"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "hybrid3"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "hybrid3"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "hybrid3"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "hybrid3"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "hybrid3"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "hybrid3"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "hybrid3"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "hybrid3"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "hybrid3"
+        }
+      },
+      "flags": [
+        {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "19th Street and Park Avenue – WB-L",
+            "after": "absent"
+          },
+          "packet": "hybrid3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 7,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "19th Street and Willow Avenue – NB-LTR",
+            "after": "absent"
+          },
+          "packet": "hybrid3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 8,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "19th Street and Park Avenue – WB-L",
+            "after": "absent"
+          },
+          "packet": "hybrid3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 18,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "absent",
+            "after": "16th Street and Park Avenue – SBT"
+          },
+          "packet": "hybrid3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 19,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "absent",
+            "after": "15th Street and Willow Avenue – EBLR"
+          },
+          "packet": "hybrid3",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work"
+      ],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [],
+      "tokens": 99586,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 13974,
+      "seconds": 177.7
+    },
+    "adaptive3": {
+      "hits": {},
+      "misses": [],
+      "calls": 0,
+      "tokens": 0,
+      "unknown": 0,
+      "flags": [],
+      "locations": [],
+      "embedded": [],
+      "controls": [],
+      "incomplete": [
+        "not run"
+      ],
+      "outputs": 0,
+      "seconds": 0
+    },
+    "split3": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "early3"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "early3"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "early3"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 19
+          },
+          "packet": "early3"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "early3"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "early3"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "early3"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "the Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "other3"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "other3"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "other3"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "other3"
+        }
+      },
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 225287,
+      "unknown": 85197,
+      "incomplete": [
+        "traffic3"
+      ],
+      "calls": 4,
+      "outputs": 10040,
+      "seconds": 185.3
+    },
+    "joint3": {
+      "hits": {
+        "7/pm_work": {
+          "item": "7/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 7,
+            "peak": "pm_work"
+          },
+          "packet": "joint3"
+        },
+        "8/am_work": {
+          "item": "8/am_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "am_work"
+          },
+          "packet": "joint3"
+        },
+        "8/pm_work": {
+          "item": "8/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "removed",
+            "id": 8,
+            "peak": "pm_work"
+          },
+          "packet": "joint3"
+        },
+        "18/pm_work": {
+          "item": "18/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 18,
+            "peak": "pm_work"
+          },
+          "packet": "joint3"
+        },
+        "19/pm_work": {
+          "item": "19/pm_work",
+          "field": "traffic",
+          "row": {
+            "after": "5A:76",
+            "before": "5A:69",
+            "change": "added",
+            "id": 19,
+            "peak": "pm_work"
+          },
+          "packet": "joint3"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility"
+          },
+          "packet": "joint3"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "joint3"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "joint3"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "joint3"
+        },
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "joint3"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "joint3"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "joint3"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 35
+          },
+          "packet": "joint3"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "joint3"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "joint3"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "joint3"
+        }
+      },
+      "flags": [
+        {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "joint3",
+          "reason": "duplicate"
+        }
+      ],
+      "controls": [],
+      "misses": [],
+      "locations": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "embedded": [
+        "18/pm_work",
+        "19/pm_work",
+        "7/pm_work",
+        "8/am_work",
+        "8/pm_work"
+      ],
+      "tokens": 289013,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 1,
+      "outputs": 11209,
+      "seconds": 188.5
+    },
+    "specialist3": {
+      "hits": {
+        "C:71": {
+          "item": "C:71",
+          "field": "replies",
+          "row": {
+            "comment": 71,
+            "passage": 50
+          },
+          "packet": "case3"
+        },
+        "C:77": {
+          "item": "C:77",
+          "field": "replies",
+          "row": {
+            "comment": 77,
+            "passage": 12
+          },
+          "packet": "case3"
+        },
+        "C:78": {
+          "item": "C:78",
+          "field": "replies",
+          "row": {
+            "comment": 78,
+            "passage": 14
+          },
+          "packet": "case3"
+        },
+        "C:90": {
+          "item": "C:90",
+          "field": "replies",
+          "row": {
+            "comment": 90,
+            "passage": 18
+          },
+          "packet": "case3"
+        },
+        "C:91": {
+          "item": "C:91",
+          "field": "replies",
+          "row": {
+            "comment": 91,
+            "passage": 12
+          },
+          "packet": "case3"
+        },
+        "C:112": {
+          "item": "C:112",
+          "field": "replies",
+          "row": {
+            "comment": 112,
+            "passage": 20
+          },
+          "packet": "case3"
+        },
+        "C:113": {
+          "item": "C:113",
+          "field": "replies",
+          "row": {
+            "comment": 113,
+            "passage": 21
+          },
+          "packet": "case3"
+        },
+        "Park crossing": {
+          "item": "Park crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will coordinate with the Township of Weehawken to restripe the basic transverse striped crosswalks at 19th Street and Park Avenue to high-visibility crosswalks if haul route Options 2 and/or 3 are selected"
+          },
+          "packet": "clauses3"
+        },
+        "New crossing": {
+          "item": "New crossing",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "The Project Sponsor will also coordinate with the Township of Weehawken to provide high-visibility crosswalks at the new intersection of the haul route and 19th Street in haul route Option 3 if that route is selected"
+          },
+          "packet": "clauses3"
+        },
+        "Shuttle": {
+          "item": "Shuttle",
+          "field": "duties",
+          "row": {
+            "page": "ROD:37",
+            "quote": "will park at a designated off-site parking facility, with transportation provided to shuttle the workers between the staging area and the off-site parking facility"
+          },
+          "packet": "clauses3"
+        },
+        "Clearing window": {
+          "item": "Clearing window",
+          "field": "duties",
+          "row": {
+            "page": "ROD:43",
+            "quote": "In the Meadowlands and along the off-street haul route Option 3 in Weehawken, the Project Sponsor will limit tree and other vegetation clearing and/or initial placement of fill material to the period between October 1st and March 14th"
+          },
+          "packet": "clauses3"
+        }
+      },
+      "flags": [
+        {
+          "item": "1/am_work",
+          "field": "traffic",
+          "row": {
+            "id": 1,
+            "peak": "am_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "2/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 2,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "3/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 3,
+            "peak": "pm_work",
+            "change": "removed",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "4/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 4,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table3",
+          "reason": "unsupported"
+        },
+        {
+          "item": "5/pm_work",
+          "field": "traffic",
+          "row": {
+            "id": 5,
+            "peak": "pm_work",
+            "change": "added",
+            "before": "5A:69",
+            "after": "5A:76"
+          },
+          "packet": "table3",
+          "reason": "unsupported"
+        }
+      ],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 100617,
+      "unknown": 0,
+      "incomplete": [],
+      "calls": 3,
+      "outputs": 9329,
+      "seconds": 139.0
+    },
+    "lexical3": {
+      "hits": {},
+      "flags": [],
+      "controls": [],
+      "misses": [
+        "8/am_work",
+        "7/pm_work",
+        "8/pm_work",
+        "18/pm_work",
+        "19/pm_work",
+        "Shuttle",
+        "Park crossing",
+        "New crossing",
+        "Clearing window",
+        "C:71",
+        "C:77",
+        "C:78",
+        "C:90",
+        "C:91",
+        "C:112",
+        "C:113"
+      ],
+      "locations": [],
+      "embedded": [],
+      "tokens": 0,
+      "unknown": 127106,
+      "incomplete": [
+        "lexical3"
+      ],
+      "calls": 1,
+      "outputs": 0,
+      "seconds": 601.0
+    },
+    "planned3": {
+      "hits": {},
+      "misses": [],
+      "calls": 0,
+      "tokens": 0,
+      "unknown": 0,
+      "flags": [],
+      "locations": [],
+      "embedded": [],
+      "controls": [],
+      "incomplete": [
+        "not run"
+      ],
+      "outputs": 0,
+      "seconds": 0
+    }
+  },
+  "inventory": [
+    "8/am_work",
+    "7/pm_work",
+    "8/pm_work",
+    "18/pm_work",
+    "19/pm_work",
+    "Shuttle",
+    "Park crossing",
+    "New crossing",
+    "Clearing window",
+    "C:71",
+    "C:77",
+    "C:78",
+    "C:90",
+    "C:91",
+    "C:112",
+    "C:113"
+  ],
+  "controls": [
+    "7/am_work",
+    "9/am_work",
+    "10/am_work",
+    "11/am_work",
+    "12/am_work",
+    "13/am_work",
+    "14/am_work",
+    "15/am_work",
+    "16/am_work",
+    "17/am_work",
+    "18/am_work",
+    "19/am_work",
+    "20/am_work",
+    "7/am_commute",
+    "8/am_commute",
+    "9/am_commute",
+    "10/am_commute",
+    "11/am_commute",
+    "12/am_commute",
+    "13/am_commute",
+    "14/am_commute",
+    "15/am_commute",
+    "16/am_commute",
+    "17/am_commute",
+    "18/am_commute",
+    "19/am_commute",
+    "20/am_commute",
+    "7/midday",
+    "8/midday",
+    "9/midday",
+    "10/midday",
+    "11/midday",
+    "12/midday",
+    "13/midday",
+    "14/midday",
+    "15/midday",
+    "16/midday",
+    "17/midday",
+    "18/midday",
+    "19/midday",
+    "20/midday",
+    "9/pm_work",
+    "10/pm_work",
+    "11/pm_work",
+    "12/pm_work",
+    "13/pm_work",
+    "14/pm_work",
+    "15/pm_work",
+    "16/pm_work",
+    "17/pm_work",
+    "20/pm_work",
+    "7/pm_commute",
+    "8/pm_commute",
+    "9/pm_commute",
+    "10/pm_commute",
+    "11/pm_commute",
+    "12/pm_commute",
+    "13/pm_commute",
+    "14/pm_commute",
+    "15/pm_commute",
+    "16/pm_commute",
+    "17/pm_commute",
+    "18/pm_commute",
+    "19/pm_commute",
+    "20/pm_commute",
+    "Truck cap",
+    "Night restriction",
+    "Street parking",
+    "Penhorn Creek",
+    "C:62",
+    "C:65",
+    "C:80",
+    "C:95",
+    "C:139",
+    "C:140"
+  ],
+  "model": "subq-savant-1.4"
+}

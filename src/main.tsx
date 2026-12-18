@@ -1,3 +1,4 @@
+import { Change } from "./Change";
 import { Inbox } from "./Inbox";
 import { Impact } from "./Impact";
 import { Desk } from "./Desk";
@@ -9,6 +10,7 @@ import "@fontsource/ibm-plex-mono/latin-500.css";
 import "./style.css";
 import {
   Map as MapIcon,
+  GitCompare,
   Files,
   FlaskConical,
   Download,
@@ -74,6 +76,7 @@ type FieldRun = {
 };
 const tabs = [
   ["map", "Plan review", MapIcon],
+  ["change", "Change test", GitCompare],
   ["desk", "Savant audit", ScanLine],
   ["inbox", "Callbacks", MessagesSquare],
   ["sources", "Sources", Files],
@@ -116,6 +119,7 @@ function App() {
           if (["#blind", "#cross"].includes(location.hash)) show("replay");
           if (location.hash === "#audit") show("desk");
           if (location.hash === "#impact") show("impact");
+          if (location.hash === "#change") show("change");
           if (location.hash === "#inbox") show("inbox");
         }
       })
@@ -131,6 +135,7 @@ function App() {
         show("replay");
       if (location.hash === "#audit") show("desk");
       if (location.hash === "#impact") show("impact");
+      if (location.hash === "#change") show("change");
       if (location.hash === "#inbox") show("inbox");
     }
     window.addEventListener("hashchange", openBlind);
@@ -146,17 +151,19 @@ function App() {
     if (id === "desk") focus(-1);
     if (standalone && id === "bench") id = "cross";
     const hash =
-      id === "inbox"
-        ? "#inbox"
-        : id === "impact"
-          ? "#impact"
-          : id === "cross"
-            ? "#cross"
-            : id === "desk"
-              ? "#audit"
-              : id === "blind"
-                ? "#blind"
-                : "";
+      id === "change"
+        ? "#change"
+        : id === "inbox"
+          ? "#inbox"
+          : id === "impact"
+            ? "#impact"
+            : id === "cross"
+              ? "#cross"
+              : id === "desk"
+                ? "#audit"
+                : id === "blind"
+                  ? "#blind"
+                  : "";
     if (location.hash !== hash)
       history.replaceState(
         null,
@@ -307,9 +314,14 @@ function App() {
                 modal === key ||
                 (modal === "replay" && key === "bench") ||
                 (key === "map" &&
-                  !["bench", "sources", "desk", "replay", "inbox"].includes(
-                    modal,
-                  ))
+                  ![
+                    "bench",
+                    "sources",
+                    "desk",
+                    "replay",
+                    "inbox",
+                    "change",
+                  ].includes(modal))
                   ? "selected"
                   : ""
               }
@@ -466,22 +478,26 @@ function App() {
           if (e.target === dialog.current) navigate("map");
         }}
         aria-label={
-          modal === "inbox"
-            ? "Community callbacks"
-            : modal === "desk"
-              ? "Handover audit"
-              : "Project details"
+          modal === "change"
+            ? "Blind change test"
+            : modal === "inbox"
+              ? "Community callbacks"
+              : modal === "desk"
+                ? "Handover audit"
+                : "Project details"
         }
         className={
-          modal === "inbox"
-            ? "inboxDialog"
-            : modal === "impact"
-              ? "impactDialog"
-              : modal === "desk"
-                ? "deskDialog"
-                : modal === "bench" || modal === "replay"
-                  ? "wide"
-                  : ""
+          modal === "change"
+            ? "changeDialog"
+            : modal === "inbox"
+              ? "inboxDialog"
+              : modal === "impact"
+                ? "impactDialog"
+                : modal === "desk"
+                  ? "deskDialog"
+                  : modal === "bench" || modal === "replay"
+                    ? "wide"
+                    : ""
         }
       >
         <article>
@@ -503,6 +519,7 @@ function App() {
             openSources={() => navigate("sources")}
             compare={() => navigate("blind")}
           />
+          {modal === "change" && <Change local={status?.originals || []} />}
           {modal === "inbox" && <Inbox local={status?.originals || []} />}
           {modal === "impact" && (
             <Impact

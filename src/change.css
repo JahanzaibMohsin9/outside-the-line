@@ -1,0 +1,466 @@
+dialog.changeDialog {
+  width: min(1080px, 96vw);
+  max-height: 95dvh;
+}
+.ch {
+  color: #192d4b;
+  font-size: 13px;
+}
+.ch h2 {
+  font-size: 28px;
+  margin: 10px 30px 0 0;
+}
+.ch h3 {
+  font-size: 16px;
+  letter-spacing: -0.4px;
+  margin: 8px 0;
+}
+.ch p {
+  margin: 7px 0 14px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.ch > p {
+  max-width: 820px;
+}
+.chBar,
+.chSelect,
+.chTimes,
+.chRoute,
+.chProof > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.chBar {
+  border-bottom: 1px solid var(--line);
+  margin: 14px 0 20px;
+  gap: 14px;
+}
+.chBar button {
+  height: 40px;
+  color: #5c6a7d;
+  border-bottom: 3px solid transparent;
+}
+.chBar button[aria-pressed="true"] {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.chBar button:last-child {
+  margin-left: auto;
+  color: var(--blue);
+}
+.chColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.chColumns section {
+  min-width: 0;
+}
+.chTimes,
+.chSelect {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 9px;
+  background: #eff3f9;
+  padding: 4px;
+  flex-wrap: nowrap;
+}
+.chTimes button,
+.chSelect button,
+.chSelect select {
+  border-radius: 6px;
+  height: 32px;
+  padding: 0 9px;
+  font-size: 12px;
+  color: #455d80;
+}
+.chSelect select {
+  max-width: 55%;
+  min-width: 0;
+  margin-right: auto;
+  border: none;
+  color: #213c74;
+  background: white;
+  font-weight: 600;
+}
+.chSelect span {
+  font-size: 11px;
+}
+.chTimes button {
+  flex: 1;
+  padding: 0 3px;
+}
+.chTimes button[aria-pressed="true"],
+.chSelect button[aria-pressed="true"] {
+  background: white;
+  box-shadow: var(--shadow);
+  color: #244ac5;
+}
+.chPair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin: 12px 0 6px;
+}
+.chPair > div {
+  border: 1px solid #d9e1ed;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.chPair svg {
+  width: 100%;
+  display: block;
+  background: #eef1f0;
+}
+.chRoute {
+  padding: 7px 12px;
+  justify-content: space-between;
+  font-weight: 640;
+  background: #f9fafc;
+}
+.chRoute b {
+  font-size: 21px;
+}
+.ch small {
+  color: #61748f;
+}
+.ch a {
+  color: #2d53c7;
+  display: inline-flex;
+  text-decoration: none;
+  align-items: center;
+  gap: 2px;
+}
+.ch a:hover {
+  text-decoration: underline;
+}
+.chProof {
+  background: #f1f5fc;
+  border-radius: 12px;
+  padding: 16px;
+  scroll-margin: 15px;
+}
+.chProof .kicker {
+  font-size: 10px;
+}
+.chProof p {
+  white-space: pre-line;
+  max-height: 180px;
+  overflow: auto;
+}
+.chProof > div {
+  gap: 12px;
+  font-size: 12px;
+}
+.chSummary {
+  color: #34516d;
+  padding: 10px 2px 0;
+  font-size: 12px;
+}
+.chItems h4 {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.05px;
+  text-transform: uppercase;
+  color: #62728c;
+  margin: 15px 0 4px;
+}
+.chItems button {
+  width: 100%;
+  min-height: 29px;
+  border-radius: 6px;
+  justify-content: flex-start;
+  font-size: 12px;
+  text-align: left;
+  padding: 5px 7px;
+}
+.chItems button svg:last-child {
+  margin-left: auto;
+}
+.chItems button[aria-pressed="true"],
+.chItems button:hover,
+.chRank button[aria-pressed="true"] {
+  background: #eaf0ff;
+  color: #204abe;
+}
+.ch summary {
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 12px;
+  color: #405886;
+  padding: 9px 0;
+}
+.ch details {
+  margin: 8px 0;
+  border-top: 1px solid #dee5ef;
+}
+.ch code {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 11px;
+  padding: 7px;
+  line-height: 1.6;
+  background: #f8faff;
+}
+.chRank > * {
+  display: grid;
+  grid-template-columns: 1fr 63px 65px 54px;
+  align-items: center;
+  text-align: right;
+  font-size: 12px;
+  width: 100%;
+  padding: 11px 8px;
+  border-bottom: 1px solid #e2e7f0;
+  position: relative;
+  gap: 0;
+}
+.chRank > div {
+  font-size: 11px;
+  color: #54688a;
+}
+.chRank > * span:first-child {
+  text-align: left;
+}
+.chRank i {
+  display: block;
+  height: 3px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #5475e8;
+}
+.ch .chFoot {
+  font-size: 11px;
+  margin: 16px 0 0;
+}
+@media (min-width: 761px) and (max-width: 1330px) {
+  header .project {
+    display: none;
+  }
+  header nav {
+    gap: 13px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1050px) {
+  header nav button svg {
+    display: none;
+  }
+  header .export span {
+    display: none;
+  }
+  header {
+    gap: 12px;
+    padding-inline: 12px;
+  }
+  header nav button {
+    font-size: 12px;
+  }
+}
+@media (max-width: 799px) {
+  .changeDialog article {
+    padding: 18px;
+  }
+  .chColumns {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ch h2 {
+    font-size: 23px;
+  }
+  .chTimes button,
+  .chSelect button,
+  .chSelect select {
+    font-size: 11px;
+  }
+  .chRoute {
+    padding: 7px;
+    font-size: 11px;
+  }
+  .chBar {
+    gap: 10px;
+    font-size: 11px;
+  }
+  .chBar button {
+    height: 32px;
+  }
+  .chBar button:last-child {
+    gap: 3px;
+  }
+  .chRank > * {
+    grid-template-columns: 1fr 48px 56px 43px;
+    font-size: 11px;
+  }
+  .ch .kicker {
+    font-size: 9px;
+  }
+  .chItems button {
+    min-height: 34px;
+  }
+  .chProof p {
+    max-height: none;
+  }
+}
+@media (max-width: 520px) {
+  header nav {
+    gap: 5px;
+    justify-content: space-between;
+  }
+  header nav button {
+    font-size: 10.5px;
+    line-height: 1.08;
+    min-width: 0;
+  }
+}
+@media (max-width: 370px) {
+  header nav button {
+    font-size: 9.5px;
+  }
+  .chBar {
+    gap: 7px;
+  }
+  .chBar button:last-child svg {
+    display: none;
+  }
+  .chRoute b {
+    font-size: 15px;
+  }
+  .chTimes {
+    gap: 0;
+  }
+  .chTimes button {
+    font-size: 10px;
+  }
+  .chSelect span {
+    display: none;
+  }
+}
+.chDiagnostic {
+  color: #52647d;
+  font-size: 11px;
+  margin: 5px 2px;
+}
+.chRank button:nth-child(8) {
+  border-top: 1px dashed #8699bf;
+  margin-top: 8px;
+}
+.ch > .kicker {
+  margin-right: 38px;
+}
+.chRoute {
+  flex-wrap: nowrap;
+}
+.chProof .printed > div {
+  width: 100%;
+}
+.chProof details h4 {
+  margin: 6px 0;
+}
+.chProof .printed {
+  padding: 0;
+}
+@media (max-width: 370px) {
+  .chRoute {
+    font-size: 10px;
+    padding: 6px 4px;
+    gap: 2px;
+  }
+  .chBar {
+    font-size: 10px;
+    gap: 6px;
+  }
+  .chBar button {
+    font-size: inherit;
+  }
+  .chBar button:last-child {
+    margin: 0;
+  }
+  .changeDialog .close {
+    top: 12px;
+    right: 12px;
+  }
+}
+.chTrace {
+  margin: 14px 0 16px;
+  border-top: 1px solid #dfe5f0;
+  padding-top: 14px;
+}
+.chTrace > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.chTrace > div > div {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+.chTrace a {
+  font-size: 11px;
+  justify-content: center;
+}
+.chTrace button {
+  background: #edf3ff;
+  border-radius: 7px;
+  padding: 9px 0;
+  font-weight: 600;
+  font-size: 12px;
+  color: #29489b;
+}
+.chTrace button[aria-pressed="true"] {
+  color: white;
+  background: #3056cd;
+}
+.chTrace p {
+  margin-bottom: 9px;
+}
+@media (max-width: 390px) {
+  .chTrace button {
+    font-size: 11px;
+  }
+  .chTrace a {
+    font-size: 10px;
+  }
+}
+.chFollow {
+  margin: 9px 2px -5px;
+  color: #2452bb;
+  font-size: 11px;
+  font-weight: 600;
+}
+.chByItem > div {
+  display: grid;
+  grid-template-columns: 1fr repeat(3, 50px);
+  font-size: 11px;
+  align-items: center;
+  margin: 4px 0;
+}
+.chByItem button {
+  height: 26px;
+  border-radius: 5px;
+}
+.chByItem button[aria-pressed="true"] {
+  background: #284fd4;
+  color: white;
+}
+.ch h2 {
+  text-wrap: balance;
+}
+@media (max-width: 480px) {
+  .changeDialog .close {
+    top: 12px;
+    right: 12px;
+  }
+  .ch .chRoute {
+    font-size: 10.5px;
+  }
+}
+.ch .chTimeout {
+  padding: 10px 12px;
+  color: #713506;
+  background: #fff3e4;
+  border-radius: 8px;
+  margin-bottom: 0;
+}

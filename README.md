@@ -1,5 +1,21 @@
 # Outside the Line
 
+**The forecast still lists two intersections. Both streets have changed.**
+
+[Review change H-03](https://jahanzaibmohsin9.github.io/outside-the-line/#change) · [Check the blind experiment](CHANGE_RESULTS.md) · [Open the single-file app](demo/Outside-the-Line.html)
+
+A construction reviewer has one simulated change notice and five government documents. Which forecasts, commitments and earlier public replies need another look? Outside the Line connects the traffic analysis, the signed decision and the agency responses. The review pairs Savant 1.4 with an independent reader for the traffic symbols in the original PDF.
+
+1. Open **Change test**. At 2:30–3:30 PM, compare Route 1 with on-site parking to Route 3 with off-site parking. Switch to the evening commute. The two afternoon impacts disappear.
+2. Select **Reply 90**, then **Shuttle**. Inspect **Clearing window** for a route condition filed under natural resources. Select a forecast to compare the withheld symbols on the original pages.
+3. Open **Compare readers** to switch between the first experiment and the clarified follow-ups. The default review replays the clarified full reader in order 1. The export includes every reference item and flags model omissions for review.
+
+The clarified full reader found **48/48** supported items across three orders in one request per order. Three specialist searches and reads found **43/48**. Clarified BM25 tied on both completed orders at **32/32**, with roughly a third of the input. Its third request timed out. The original full prompt scored **11/32** across completed orders. The [report](CHANGE_RESULTS.md) preserves the original test, the follow-ups, timeouts and 75 negative controls.
+
+![Hoboken parking change and the signed conditions to revisit](change.png)
+
+## Community callbacks
+
 **A resident asks if the project will protect individual entrances from flooding. Search finds “Comment noted.” The answer is one passage farther down.**
 
 [Open the community callbacks](https://jahanzaibmohsin9.github.io/outside-the-line/#inbox) · [Read the measured results](CALLBACK_RESULTS.md) · [Explore the route planner](https://jahanzaibmohsin9.github.io/outside-the-line/#impact)

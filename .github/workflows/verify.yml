@@ -27,3 +27,4 @@ jobs:
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8841/ > /dev/null
           python tests/browser_check.py
           python tests/desk_check.py
+          python tests/change_check.py

@@ -29,7 +29,7 @@ const locations: Record<number, [number, number, string]> = {
   18: [1008, 986, "16th & Park"],
   19: [905, 1103, "15th & Willow"],
 };
-type Sheet = {
+export type Sheet = {
   route: number;
   parking: string;
   page: number;
@@ -314,7 +314,7 @@ function Network({
     </div>
   );
 }
-function Plate({ sheet, slot }: { sheet: Sheet; slot: number }) {
+export function Plate({ sheet, slot }: { sheet: Sheet; slot: number }) {
   const c = sheet.cols[slot];
   return (
     <div className="printed">
