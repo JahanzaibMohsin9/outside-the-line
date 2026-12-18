@@ -1,0 +1,474 @@
+.impactLaunch {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  padding: 11px 15px;
+  background: #182d50;
+  color: white;
+  box-shadow: 0 4px 17px #17305935;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.impactLaunch:hover {
+  background: #2447c7;
+}
+.impactLaunch span {
+  font:
+    600 10px "IBM Plex Mono",
+    monospace;
+  background: #c6f9e9;
+  color: #0b5846;
+  padding: 3px 5px;
+  border-radius: 4px;
+}
+dialog.impactDialog {
+  width: min(1040px, 96vw);
+  max-height: 95dvh;
+}
+.impactDialog article {
+  padding: 25px 30px;
+}
+.impact h2 {
+  font-size: 26px;
+  margin: 5px 18px 16px 0;
+}
+.impact {
+  font-size: 13px;
+  color: #192947;
+}
+.impact p {
+  margin: 8px 0 12px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.impGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 30px;
+}
+.impGrid > section {
+  min-width: 0;
+}
+.impGrid > section > p:first-child {
+  margin-top: 0;
+}
+.matrixRow {
+  display: grid;
+  grid-template-columns: 1.85fr repeat(5, 1fr);
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+.matrixRow span {
+  text-align: center;
+  color: #596780;
+  font-weight: 550;
+  font-size: 11px;
+  line-height: 1.25;
+  margin-bottom: 3px;
+}
+.matrixRow span:first-child {
+  text-align: left;
+}
+.matrixRow b {
+  font-weight: 580;
+}
+.matrixRow.selected b,
+.matrixRow span.matrixActive {
+  color: #284bcd;
+  font-weight: 710;
+}
+.matrixRow:nth-child(5) {
+  margin-top: 9px;
+}
+.heat {
+  padding: 7px 0;
+  border-radius: 5px;
+  background: #eff2f7;
+  color: #667589;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.heat1 {
+  background: #ffebc7;
+  color: #794309;
+}
+.heat2 {
+  background: #ffc882;
+  color: #623310;
+}
+.heat3 {
+  background: #f69863;
+  color: #571d05;
+}
+.heat4 {
+  background: #bf4924;
+  color: white;
+}
+.heat[aria-pressed="true"] {
+  box-shadow:
+    0 0 0 2px #3459e9,
+    inset 0 0 0 2px white;
+}
+.heat:hover {
+  outline: 1px solid #3459e9;
+}
+.pinRow,
+.impactTotals,
+.dutyLine summary,
+.dutyLine b,
+.impTabs,
+.impTabs button,
+.impBottom,
+.impBottom button,
+.impStatus,
+.conflict,
+.impactTotals b,
+.impScores {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.pinRow,
+.dutyLine summary {
+  justify-content: space-between;
+}
+.pinRow {
+  margin: 12px 0 15px;
+}
+.pinRow button,
+.impBottom button {
+  color: #274bc9;
+  font-size: 12px;
+  font-weight: 600;
+}
+.impactTotals {
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  gap: 14px;
+}
+.impactTotals b {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+.impactTotals span {
+  font-weight: 650;
+}
+.impactTotals small {
+  margin-top: 2px;
+  display: block;
+}
+.impact .diffText {
+  font-size: 12px;
+  margin: 6px 0 12px;
+}
+.impact h4 {
+  font-size: 13px;
+  margin: 12px 0 5px;
+}
+.dutyLine {
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+.dutyLine summary {
+  cursor: pointer;
+  padding: 9px 0;
+}
+.dutyLine b {
+  font-size: 11px;
+  color: #56657d;
+  font-weight: 600;
+}
+.dutyLine b.trigger {
+  color: #244bcd;
+}
+.impTabs {
+  background: #f0f3f7;
+  border-radius: 9px;
+  padding: 4px;
+  gap: 2px;
+  margin-bottom: 11px;
+}
+.impTabs button {
+  flex: 1;
+  justify-content: center;
+  color: #55647f;
+  padding: 8px 2px;
+  font-size: 12px;
+  white-space: nowrap;
+  border-radius: 7px;
+}
+.impTabs button[aria-pressed="true"] {
+  background: white;
+  box-shadow: var(--shadow);
+  color: #284ccc;
+  font-weight: 650;
+}
+.impVisual {
+  border: 1px solid #dce2ec;
+  border-radius: 11px;
+  overflow: hidden;
+}
+.network {
+  position: relative;
+  background: #f2efe9;
+}
+.network svg {
+  display: block;
+  width: 100%;
+  max-height: 422px;
+}
+.credit {
+  position: absolute;
+  bottom: 3px;
+  right: 4px;
+  background: #ffffffe6;
+  font-size: 10px;
+  padding: 2px 4px;
+}
+.printed {
+  padding: 9px 5px 0;
+}
+.printed > div {
+  margin: auto;
+  width: min(100%, 343px);
+}
+.printed img {
+  display: block;
+  width: 100%;
+}
+.printed i,
+.printed em {
+  position: absolute;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+.printed i {
+  background: #d9e9ff;
+  box-shadow: 0 0 0 1px #275ef2;
+}
+.printed em {
+  background: #ffba6a;
+}
+.impVisual > .printed + p {
+  font-size: 11.5px;
+  margin: 8px 14px;
+}
+.impResult {
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+.impResult h3 {
+  margin: 8px 0;
+}
+.impResult dl {
+  margin: 16px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.impResult dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+.impScores {
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+}
+.impScores span {
+  font-size: 14px;
+  min-width: 30px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.impScores b {
+  margin-right: auto;
+}
+.impStatus,
+.conflict {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.impStatus {
+  color: #096951;
+  font-weight: 580;
+}
+.conflict {
+  color: #2d4ac2;
+  text-align: left;
+}
+.impact .plateNote {
+  font-size: 12px;
+  padding: 9px 12px;
+  background: #fff5df;
+  border-radius: 7px;
+}
+.impBottom {
+  border-top: 1px solid var(--line);
+  margin-top: 15px;
+  padding-top: 15px;
+  gap: 18px;
+}
+.impBottom p {
+  flex: 1;
+  margin: 0;
+  font-size: 12px;
+}
+.impBottom button.impSave {
+  padding: 12px 16px;
+  background: var(--blue);
+  color: white;
+  border-radius: 8px;
+}
+@media (max-width: 830px) {
+  .impGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  dialog.impactDialog {
+    width: min(520px, 95vw);
+  }
+  .impactDialog article {
+    padding: 20px 16px;
+  }
+  .impact h2 {
+    font-size: 20px;
+  }
+  .impBottom {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .impBottom p {
+    flex-basis: 100%;
+  }
+  .impBottom button.impSave {
+    padding: 10px;
+  }
+  .matrixRow {
+    font-size: 11px;
+    grid-template-columns: 2.15fr repeat(5, 1fr);
+  }
+  .matrixRow span {
+    font-size: 10px;
+  }
+  .impTabs button {
+    font-size: 11px;
+    gap: 3px;
+  }
+  .impactLaunch {
+    top: 12px;
+    font-size: 12px;
+    padding: 9px 11px;
+  }
+}
+@media (max-width: 500px) {
+  .map .north {
+    display: none;
+  }
+  .impactLaunch {
+    left: 12px;
+    transform: none;
+    top: 11px;
+  }
+  .impactLaunch span,
+  .impTabs svg {
+    display: none;
+  }
+  .matrixRow span {
+    font-size: 9.5px;
+  }
+  .impBottom button {
+    font-size: 11px;
+  }
+  .impactDialog .close {
+    top: 11px;
+    right: 12px;
+  }
+}
+
+.impStatus.mismatch {
+  color: #99460f;
+}
+.impResult summary {
+  color: #284acc;
+  cursor: pointer;
+}
+.scanDetail {
+  position: relative;
+  border: 1px solid #e2e6f0;
+  border-radius: 7px;
+  overflow: hidden;
+}
+.scanDetail img {
+  display: block;
+  width: 100%;
+}
+.scanDetail i,
+.scanDetail em {
+  position: absolute;
+  background: #ffcc59aa;
+  mix-blend-mode: multiply;
+}
+.page99 i {
+  top: 35%;
+  left: 71%;
+  width: 27%;
+  height: 11%;
+}
+.page99 em {
+  top: 49%;
+  left: 69%;
+  width: 19%;
+  height: 9%;
+  background: #86c6ff;
+}
+.page69 i {
+  top: 34%;
+  left: 71.5%;
+  width: 13.5%;
+  height: 50%;
+}
+.page69 em {
+  top: 85%;
+  left: 71.5%;
+  width: 13.5%;
+  height: 11%;
+  background: #86c6ff;
+}
+.findingSwitch {
+  display: flex;
+  gap: 7px;
+}
+.findingSwitch button {
+  color: #2849b5;
+  font-size: 12px;
+  border-radius: 20px;
+  padding: 7px 11px;
+  background: #edf2ff;
+}
+.findingSwitch button[aria-pressed="true"] {
+  color: white;
+  background: #2444bc;
+}
+@media (max-width: 530px) {
+  .impTabs button {
+    font-size: 10px;
+  }
+  .impTabs button:nth-child(2) {
+    flex: 1.45;
+  }
+  .findingSwitch button {
+    padding: 7px;
+    font-size: 10px;
+  }
+}

@@ -96,6 +96,14 @@ with sync_playwright() as w:
             )
             cross.locator("button.crossLine").nth(2).click()
             assert "public comment" in cross.inner_text()
+            cross.locator(".stress > summary").click()
+            trace = cross.locator(".trace")
+            assert "12A · PDF 41" in trace.inner_text()
+            assert "ROD · PDF 45" in trace.inner_text()
+            click("Next quote")
+            assert "ROD · PDF 47" in trace.inner_text()
+            assert page.locator("dialog").evaluate("e=>e.scrollWidth<=e.clientWidth")
+            cross.locator(".stress > summary").click()
             click("Truck cap")
             cross.locator("button.crossLine").first.click()
             assert "evidence incomplete" in cross.inner_text()
@@ -106,9 +114,38 @@ with sync_playwright() as w:
             assert "conducted interim remediation" in cross.inner_text()
             assert page.locator("dialog").evaluate("e=>e.scrollWidth<=e.clientWidth")
             with page.expect_download() as report:
-                cross.locator("a[download]").click()
+                cross.locator("a.replayLink[download]").click()
             assert len(json.loads(report.value.path().read_text("utf8"))["runs"]) == 12
             close()
+            page.locator(".impactLaunch").click()
+            page.locator(".matrix").wait_for()
+            assert page.locator(".heat").count() == 30
+            assert "16th & Park" in page.locator(".diffText").inner_text()
+            with page.expect_download() as shift:
+                click("Export shift brief")
+            brief = shift.value.path().read_text("utf8")
+            assert "19th" in brief and "0 → 2" in brief and "ROD:37" in brief
+            click("Printed table")
+            assert page.locator(".printed em").count() == 2
+            click("2 findings")
+            assert "Which route" in page.locator(".impResult").inner_text()
+            page.locator(".findingSwitch button").last.click()
+            assert "lane groups" in page.locator(".impResult").inner_text()
+            page.locator(".impTabs button").first.click()
+            page.get_by_text("See a wrong-site result", exact=False).click()
+            assert "Tonnelle" in page.locator(".impResult").inner_text()
+            assert "Mismatch" in page.locator(".impStatus").inner_text()
+            click("Compare the original symbols")
+            assert page.locator(".printed em").count() == 1
+            click("Pin selection")
+            assert page.locator("dialog").evaluate("e=>e.scrollWidth<=e.clientWidth")
+            click("Use route 1 on map")
+            assert (
+                page.get_by_role("button", name="Route 1", exact=True).get_attribute(
+                    "aria-pressed"
+                )
+                == "true"
+            )
             assert not errors, errors
             page.close()
             print("local" if url == online else "offline", width, "OK")

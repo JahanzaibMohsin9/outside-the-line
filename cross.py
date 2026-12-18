@@ -89,11 +89,76 @@ def prepare(frozen=None):
     )
 
 
-def run(folder):
+def anchored(frozen=None):
+    """A follow-up test. Always include every decision page, then rank FEIS independently."""
+    pages, maps = server.evidence(server.Job(mode="full", pdfs=True), {})
+    feis = {k: v for k, v in pages.items() if not k.startswith("ROD:")}
+    ranking = {}
+    bodies, arms = {}, {}
+    for packet in PACKETS:
+        qs = {
+            k: dict(chapter=chapter, fact=fact, action=action)
+            for k, _, chapter, fact, action, *_ in CASES
+            if k.startswith(packet)
+        }
+        pool = {k for k in pages if k.startswith("ROD:")}
+        for k, item in qs.items():
+            chapter = item["chapter"]
+            chapter_pages = {
+                p: v for p, v in feis.items() if p.startswith(chapter + ":")
+            }
+            selected = server.retrieve(chapter_pages, {k: item["fact"]}, limit=BUDGET)
+            ranking[k] = list(selected)
+            pool.update(selected)
+        subset = {k: v for k, v in pages.items() if k in pool}
+        name = packet + "-anchored"
+        bodies[name] = request(qs, subset, maps)
+        arms[name] = dict(
+            pages=list(subset), maps=list(maps), request_sha256=digest(bodies[name])
+        )
+    return bodies, dict(
+        model=server.MODEL,
+        system=SYSTEM,
+        rules=RULES
+        + " Follow-up arm only. Give all 54 decision text pages, all maps, plus eight BM25 pages per fact ranked within the named FEIS chapter. Same questions and scores. Designed after the first four arms.",
+        cases=CASES,
+        ranking=ranking,
+        arms=arms,
+    )
+
+
+def stress(frozen=None):
+    # Additional paired repetitions. Keep both original calls, even malformed ones.
+    shorter, control = anchored()
+    original = json.loads((ROOT / "public/cross.json").read_text("utf8"))["manifest"]
+    longer, full = prepare(original)
+    if full != original:
+        raise ValueError("Published inputs changed")
+    bodies, arms = {}, {}
+    for group in PACKETS:
+        for mode, source, history in [
+            ("full", longer, full),
+            ("anchored", shorter, control),
+        ]:
+            key = group + "-" + mode
+            for n in (2, 3):
+                bodies[key + str(n)] = source[key]
+                arms[key + str(n)] = history["arms"][key]
+    return bodies, dict(
+        arms=arms,
+        cases=CASES,
+        system=SYSTEM,
+        rules=control["rules"]
+        + " Follow-up variability analysis includes first trial of each plus two identical repeats each. Keep every response. Missing or duplicate IDs score zero. Report complete-pair labels separately from two automatic quote matches. No human quality grades on this follow-up.",
+        model=server.MODEL,
+    )
+
+
+def run(folder, build=prepare):
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / "freeze.json"
     saved = json.loads(path.read_text("utf8")) if path.exists() else None
-    bodies, manifest = prepare(saved and saved["manifest"])
+    bodies, manifest = build(saved and saved["manifest"])
     if saved:
         if saved["manifest"] != manifest or saved["sha256"] != digest(manifest):
             raise ValueError("Experiment changed. Use a new folder.")
@@ -132,7 +197,13 @@ def run(folder):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--name", default="cross")
+    parser.add_argument("--anchored", action="store_true")
     args = parser.parse_args()
     if not args.name.isidentifier():
         parser.error("Invalid name")
-    run(ROOT / "data/runs" / args.name)
+    run(
+        ROOT
+        / "data/runs"
+        / ("anchored" if args.anchored and args.name == "cross" else args.name),
+        anchored if args.anchored else prepare,
+    )

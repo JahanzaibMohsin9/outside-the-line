@@ -215,3 +215,46 @@ button.crossLine[aria-pressed="true"] {
     margin-right: 20px;
   }
 }
+
+.trace {
+  padding: 14px 16px;
+  border: 1px solid #d8e0f0;
+  border-radius: 12px;
+  background: #f7f9ff;
+  color: #35496a;
+}
+.trace > div:first-child,
+.trace span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.trace span {
+  white-space: nowrap;
+}
+.trace strong {
+  font-size: 14px;
+  color: #192b4c;
+}
+.trace button {
+  display: grid;
+  place-items: center;
+  background: white;
+  color: #324ac3;
+  border: 1px solid #dbe2ee;
+  width: 29px;
+  height: 29px;
+  border-radius: 6px;
+}
+.trace blockquote {
+  padding: 4px 11px;
+  margin: 7px 0 12px;
+  background: white;
+  border-left: 3px solid #dca76b;
+  font-size: 13px;
+}
+.trace blockquote:last-child {
+  margin-bottom: 0;
+  border-color: #4b9b87;
+}

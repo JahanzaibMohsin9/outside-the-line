@@ -1,14 +1,22 @@
 # Outside the Line
 
-**Three historic buildings sit beyond a 200-foot monitoring zone. Who remembers to protect them?**
+**Keep the truck route. Move the parking lot. Which two intersections change, and what has the project promised to do?**
 
-Outside the Line helps a construction reviewer compare a draft handover with the May 2021 Hudson Tunnel record. On the map, change the haul route and see which crossings need attention. In the audit, inspect each proposed change against its source, recover missed obligations and export a review for the next team.
+Outside the Line turns the May 2021 Hudson Tunnel record into a handover a construction reviewer can check. SubQ Savant reads 418 prepared pages and three maps in one request. Pick a scenario, inspect the printed evidence and export a shift brief. Or audit a fictional draft for missing obligations, including three historic buildings outside a 200-foot monitoring zone.
 
-**[Open the live demo](https://jahanzaibmohsin9.github.io/outside-the-line/)** · [Download the standalone demo](demo/Outside-the-Line.html) · [Six live trial results](BLIND_RESULTS.md) · [Scoring protocol](blind_protocol.json)
+**[Compare routes in the live demo](https://jahanzaibmohsin9.github.io/outside-the-line/#impact)** · [Open the handover map](https://jahanzaibmohsin9.github.io/outside-the-line/) · [Download standalone HTML](demo/Outside-the-Line.html) · [Evidence and results](IMPACT_RESULTS.md)
 
-The live demo is the same standalone file, served by GitHub Pages. To run it offline, save the HTML with **Download raw file** and open it in a browser. The recorded audit, map, comparison and exports work offline, without installation or an API key. PDF links need internet access or the local server with originals.
+![Route 3 comparison showing two intersections added by moving worker parking off site](impact.png)
 
-![Hoboken map showing three buildings outside the draft monitoring zone](preview.png)
+### Try it in 30 seconds
+
+1. **Compare routes** opens on Route 3 at the afternoon construction peak. Moving parking off site adds two modeled impacts before mitigation, at 16th & Park and 15th & Willow. Click **Printed table** to see both symbols. Open **Worker shuttle** for the decision text.
+2. Choose **See a wrong-site result**. Savant pulled IDs from another staging area. An independent check of 345 printed symbols keeps those IDs out of the exported brief.
+3. Open **2 findings**. The original table title and column header name different routes. Inspect the page and Savant’s original warning. **Export shift brief** preserves the uncertainty.
+
+In [six recorded runs](IMPACT_RESULTS.md), focused retrieval was more consistent at extracting this matrix. The full record did better on first-pass verdicts across different chapters. We keep the misses, abstentions and conflicting source labels visible.
+
+GitHub Pages serves the standalone file. To run it offline, save the HTML with **Download raw file** and open it in a browser. Recorded runs, cropped table evidence, the map and exports work without installation or an API key. Full PDF links need internet access or the local server with originals.
 
 ## Cross-document challenge · Contextmaxxing · #BuiltWithSavant
 
@@ -18,7 +26,14 @@ Twelve simulated drafts pair a study claim with a proposed action. Full-context 
 
 Try **C4** and switch to **Hybrid**. The retrieved page quotes a public suggestion. The agency's reply on the next page changes the answer. Then open **T2** with the full record to see a correct verdict lose evidence credit because the truck cap appears in multiple places and the cited page is wrong.
 
-## Try it in one minute
+**Repeatability check.** Expand **What if retrieval always gets the whole decision?** Full context got 35/36 verdict pairs right versus 33/36 with the decision plus chapter search. Retrieval omitted three drafts and got every returned pair right. It also had more pairs with two matching quotes, 27 versus 21. Trace the additional decision passages side by side in the [follow-up](IMPACT_RESULTS.md#repeating-the-cross-document-challenge).
+
+## Audit the handover in one minute
+
+[Open the map](https://jahanzaibmohsin9.github.io/outside-the-line/) · [Six blind trials](BLIND_RESULTS.md) · [Scoring protocol](blind_protocol.json)
+
+![Hoboken map showing three buildings outside the draft monitoring zone](preview.png)
+
 
 1. Select **Route 3**. Park Avenue stays active and a new crossing appears. The map uses three local rules. The route lines, footprints and distances are schematic.
 2. Click **Hudson Tea Buildings → Inspect Savant’s finding**. This opens the separate recorded Route 3 handover. Compare the proposed addition with the highlighted passage on decision page 48 and choose **Accept change**.
@@ -106,7 +121,7 @@ The API uses [Chat Completions](https://docs.subq.ai/endpoints/chat-completions-
 
 ## Evidence
 
-The [FRA collection](https://railroads.dot.gov/environmental-reviews/hudson-tunnel-project/environmental-impact-statement), [EPA entry 20210067](https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=331681) and [project archive](https://www.hudsontunnelproject.com/FEIS/) list the original documents. Source availability varies. Follow the links in Sources and attach the matching PDFs manually. The files are not bundled. The displayed 438 pages are the expected total.
+The [FRA collection](https://railroads.dot.gov/environmental-reviews/hudson-tunnel-project/environmental-impact-statement), [EPA entry 20210067](https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/details?eisId=331681) and [project archive](https://www.hudsontunnelproject.com/FEIS/) list the original documents. Source availability varies. Follow the links in Sources and attach the matching PDFs manually. The demo includes cropped traffic tables and selected excerpts. Full files are not bundled. The displayed 438 pages are the expected total.
 
 | Document | PDF pages | What to check |
 |---|---:|---|

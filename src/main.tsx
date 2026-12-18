@@ -1,3 +1,4 @@
+import { Impact } from "./Impact";
 import { Desk } from "./Desk";
 import { asset, dataFile, standalone } from "./assets";
 import React, { useState, useEffect, useRef } from "react";
@@ -111,6 +112,7 @@ function App() {
           record(d);
           if (["#blind", "#cross"].includes(location.hash)) show("replay");
           if (location.hash === "#audit") show("desk");
+          if (location.hash === "#impact") show("impact");
         }
       })
       .catch(() => {});
@@ -124,6 +126,7 @@ function App() {
       if (["#blind", "#cross"].includes(location.hash) && snapshot)
         show("replay");
       if (location.hash === "#audit") show("desk");
+      if (location.hash === "#impact") show("impact");
     }
     window.addEventListener("hashchange", openBlind);
     return () => window.removeEventListener("hashchange", openBlind);
@@ -138,13 +141,15 @@ function App() {
     if (id === "desk") focus(-1);
     if (standalone && id === "bench") id = "cross";
     const hash =
-      id === "cross"
-        ? "#cross"
-        : id === "desk"
-          ? "#audit"
-          : id === "blind"
-            ? "#blind"
-            : "";
+      id === "impact"
+        ? "#impact"
+        : id === "cross"
+          ? "#cross"
+          : id === "desk"
+            ? "#audit"
+            : id === "blind"
+              ? "#blind"
+              : "";
     if (location.hash !== hash)
       history.replaceState(
         null,
@@ -453,11 +458,13 @@ function App() {
         }}
         aria-label={modal === "desk" ? "Handover audit" : "Project details"}
         className={
-          modal === "desk"
-            ? "deskDialog"
-            : modal === "bench" || modal === "replay"
-              ? "wide"
-              : ""
+          modal === "impact"
+            ? "impactDialog"
+            : modal === "desk"
+              ? "deskDialog"
+              : modal === "bench" || modal === "replay"
+                ? "wide"
+                : ""
         }
       >
         <article>
@@ -479,6 +486,15 @@ function App() {
             openSources={() => navigate("sources")}
             compare={() => navigate("blind")}
           />
+          {modal === "impact" && (
+            <Impact
+              local={status?.originals || []}
+              apply={(route) => {
+                modify({ ...p, route });
+                navigate("map");
+              }}
+            />
+          )}
           {modal === "replay" && snapshot && (
             <Replay
               snapshot={snapshot}

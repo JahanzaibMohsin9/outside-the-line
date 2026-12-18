@@ -40,7 +40,7 @@ const outlines = [
   "M1166 1093L1160 1117L1267 1142L1273 1118Z",
   "M1290 1121L1281 1161L1235 1151L1229 1175L1298 1191L1313 1127Z",
 ];
-const routes = [
+export const routes = [
   "",
   "M690 732 Q800 729 978 767 L1034 552 L1104 567 L1060 752 Q1020 785 978 767 M1104 567 L1130 465",
   "M690 732 Q800 729 978 767 L1034 552 L1104 567 L1130 465",
@@ -308,6 +308,10 @@ export function SiteMap({
           <ChevronRight size={16} />
         </button>
       )}
+      <button className="impactLaunch" onClick={() => open("impact")}>
+        <span>NEW</span>Compare route impacts
+        <ChevronRight size={16} />
+      </button>
       <div className="mapTools">
         <button
           aria-label="Map layers"

@@ -87,6 +87,143 @@ function Citation({ part, local }: { part: Verdict; local: string[] }) {
   );
 }
 
+type Repeat = {
+  tokens: number;
+  present: number;
+  pair: number;
+  matched: number;
+  traced: number;
+  items: Record<
+    string,
+    { matched: boolean; traced: boolean; checks: Verdict[]; leads: Verdict[] }
+  >;
+};
+type FollowUp = {
+  scores: { full: Repeat[]; anchored: Repeat[] };
+  runs: Record<string, { raw: string }>;
+};
+function Trace({ data, local }: { data: FollowUp; local: string[] }) {
+  const [pos, view] = useState(0);
+  const rows = (["full", "anchored"] as const)
+    .flatMap((mode) =>
+      data.scores[mode].flatMap((trial, i) =>
+        Object.entries(trial.items).flatMap(([id, item]) => {
+          if (item.matched || !item.traced) return [];
+          const run = data.runs[id[0] + "-" + mode + (i + 1)];
+          const answer: Answer = JSON.parse(run.raw).results.find(
+            (r: { id: string }) => r.id === id,
+          );
+          return item.checks.flatMap((check, j) =>
+            check.page
+              ? []
+              : [
+                  {
+                    mode,
+                    id,
+                    n: i + 1,
+                    check,
+                    source: j ? answer.action : answer.fact,
+                    lead: item.leads[j],
+                  },
+                ],
+          );
+        }),
+      ),
+    )
+    .sort(
+      (a, b) =>
+        Number(b.check.status === "wrong source") -
+        Number(a.check.status === "wrong source"),
+    );
+  const r = rows[pos];
+  if (!r || !r.lead.page) return null;
+  return (
+    <div className="trace">
+      <div>
+        <strong>Trace a quote to the decision</strong>
+        <span>
+          <button
+            aria-label="Previous quote"
+            onClick={() => view((pos + rows.length - 1) % rows.length)}
+          >
+            <ChevronLeft size={15} />
+          </button>
+          {pos + 1} / {rows.length}
+          <button
+            aria-label="Next quote"
+            onClick={() => view((pos + 1) % rows.length)}
+          >
+            <ChevronRight size={15} />
+          </button>
+        </span>
+      </div>
+      <div aria-live="polite">
+        <p>
+          {r.id} · {r.mode === "full" ? "Full record" : "Decision + search"} ·
+          Trial {r.n}
+        </p>
+        Savant cited <PageLink page={r.source.citation} local={local} /> ·{" "}
+        {r.check.status}
+        <blockquote>{r.source.quote}</blockquote>
+        <b>Decision match</b> · <PageLink page={r.lead.page} local={local} /> ·{" "}
+        {r.lead.status === "normalized"
+          ? "PDF spacing or punctuation normalized"
+          : "Same words"}
+        <blockquote>
+          {r.lead.span?.replaceAll(String.fromCharCode(2), "-")}
+        </blockquote>
+      </div>
+    </div>
+  );
+}
+function Stress({ local }: { local: string[] }) {
+  const [data, set] = useState<FollowUp>();
+  useEffect(() => {
+    dataFile("stress.json")
+      .then(set)
+      .catch(() => set(undefined));
+  }, []);
+  if (!data) return null;
+  const { scores } = data;
+  return (
+    <details className="crossMethod stress">
+      <summary>What if retrieval always gets the whole decision?</summary>
+      <p>
+        We repeated the full record and tested a stronger alternative. It always
+        includes the decision, all three maps and eight pages per fact ranked by
+        BM25 within the requested chapter. Both methods used the same prompts
+        three times. This follow-up includes the original full trial.
+      </p>
+      {(["full", "anchored"] as const).map((m) => (
+        <div key={m}>
+          <b>{m === "full" ? "Full record" : "Decision + chapter search"}</b>
+          <p>
+            {scores[m].map((t) => t.pair + "/12").join(" · ")} correct pairs
+            <br />
+            {scores[m].reduce((sum, t) => sum + t.present, 0)} of 36 drafts
+            returned · {scores[m].reduce((sum, t) => sum + t.matched, 0)}{" "}
+            correct pairs with two matched citations ·{" "}
+            {scores[m].reduce((sum, t) => sum + t.traced, 0)} with a second
+            search inside the required source
+          </p>
+        </div>
+      ))}
+      <p>
+        Missing drafts score zero. The second search checks unresolved quotes
+        only inside the required document pages already in the prompt. A unique
+        match gives the reviewer a lead. It does not establish meaning or change
+        the original scores.
+      </p>
+      <Trace data={data} local={local} />
+      <p>
+        The same twelve drafts repeat.{" "}
+        <a download="decision-search.json" href={asset("stress.json")}>
+          Download follow-up
+        </a>
+      </p>
+    </details>
+  );
+}
 export function Cross({ local }: { local: string[] }) {
   const [data, set] = useState<Data>();
   const [failed, fail] = useState(false);
@@ -185,6 +322,7 @@ export function Cross({ local }: { local: string[] }) {
           citations. The frozen key contains six entirely compliant drafts.
         </p>
       </details>
+      <Stress local={local} />
       <div className="crossNav">
         <button onClick={() => step(-1)} aria-label="Previous draft">
           <ChevronLeft size={18} />
