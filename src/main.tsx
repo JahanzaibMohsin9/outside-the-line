@@ -1,3 +1,4 @@
+import { Inbox } from "./Inbox";
 import { Impact } from "./Impact";
 import { Desk } from "./Desk";
 import { asset, dataFile, standalone } from "./assets";
@@ -18,6 +19,7 @@ import {
   AlertTriangle,
   CircleDashed,
   ScanLine,
+  MessagesSquare,
   X,
   ArrowUpRight,
   BookOpen,
@@ -73,6 +75,7 @@ type FieldRun = {
 const tabs = [
   ["map", "Plan review", MapIcon],
   ["desk", "Savant audit", ScanLine],
+  ["inbox", "Callbacks", MessagesSquare],
   ["sources", "Sources", Files],
   ["bench", "Benchmark", FlaskConical],
 ] as const;
@@ -113,6 +116,7 @@ function App() {
           if (["#blind", "#cross"].includes(location.hash)) show("replay");
           if (location.hash === "#audit") show("desk");
           if (location.hash === "#impact") show("impact");
+          if (location.hash === "#inbox") show("inbox");
         }
       })
       .catch(() => {});
@@ -127,6 +131,7 @@ function App() {
         show("replay");
       if (location.hash === "#audit") show("desk");
       if (location.hash === "#impact") show("impact");
+      if (location.hash === "#inbox") show("inbox");
     }
     window.addEventListener("hashchange", openBlind);
     return () => window.removeEventListener("hashchange", openBlind);
@@ -141,15 +146,17 @@ function App() {
     if (id === "desk") focus(-1);
     if (standalone && id === "bench") id = "cross";
     const hash =
-      id === "impact"
-        ? "#impact"
-        : id === "cross"
-          ? "#cross"
-          : id === "desk"
-            ? "#audit"
-            : id === "blind"
-              ? "#blind"
-              : "";
+      id === "inbox"
+        ? "#inbox"
+        : id === "impact"
+          ? "#impact"
+          : id === "cross"
+            ? "#cross"
+            : id === "desk"
+              ? "#audit"
+              : id === "blind"
+                ? "#blind"
+                : "";
     if (location.hash !== hash)
       history.replaceState(
         null,
@@ -300,7 +307,9 @@ function App() {
                 modal === key ||
                 (modal === "replay" && key === "bench") ||
                 (key === "map" &&
-                  !["bench", "sources", "desk", "replay"].includes(modal))
+                  !["bench", "sources", "desk", "replay", "inbox"].includes(
+                    modal,
+                  ))
                   ? "selected"
                   : ""
               }
@@ -456,15 +465,23 @@ function App() {
         onClick={(e) => {
           if (e.target === dialog.current) navigate("map");
         }}
-        aria-label={modal === "desk" ? "Handover audit" : "Project details"}
-        className={
-          modal === "impact"
-            ? "impactDialog"
+        aria-label={
+          modal === "inbox"
+            ? "Community callbacks"
             : modal === "desk"
-              ? "deskDialog"
-              : modal === "bench" || modal === "replay"
-                ? "wide"
-                : ""
+              ? "Handover audit"
+              : "Project details"
+        }
+        className={
+          modal === "inbox"
+            ? "inboxDialog"
+            : modal === "impact"
+              ? "impactDialog"
+              : modal === "desk"
+                ? "deskDialog"
+                : modal === "bench" || modal === "replay"
+                  ? "wide"
+                  : ""
         }
       >
         <article>
@@ -486,6 +503,7 @@ function App() {
             openSources={() => navigate("sources")}
             compare={() => navigate("blind")}
           />
+          {modal === "inbox" && <Inbox local={status?.originals || []} />}
           {modal === "impact" && (
             <Impact
               local={status?.originals || []}

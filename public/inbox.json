@@ -1,0 +1,4789 @@
+{
+  "manifest": {
+    "F01": "Instead of boring another hole, couldn't the carriages and coaches go across on a boat?",
+    "F02": "How big was the rush-hour hit from that summer's repairs at Penn back in 2017?",
+    "F03": "Where our sightseeing coaches wait between runs is being taken away. How much kerb are we losing?",
+    "F04": "Did their headline price include interest, and how much of a cushion did they build in?",
+    "F05": "Who's going to foot the bill if the works crack my wall? Even the mess is a worry.",
+    "F06": "We asked to see the details behind the exhaust estimate, including how long each motor runs. Who got the tables?",
+    "F07": "I asked about taking the muck out along the tram line instead of on lorries. What hours were actually free?",
+    "F08": "When is it normally OK to set off charges on the island, and whose sign-off do they need?",
+    "F09": "How much north-to-south coverage did the railway get when it scanned the riverbed in 2016 and 2017?",
+    "F10": "What distance did the third layout shave off the fourth without appreciably speeding the trip?",
+    "F11": "How many years will they check whether fish can feed again where the bottom was reshaped?",
+    "F12": "I asked about keeping the tubes secure after opening. Is that in the review as well as safety during the build?",
+    "F13": "With the floating equipment lanes added on both sides, how wide is the entire work strip in the river?",
+    "F14": "They compared the exhaust building with the skyscrapers on just one side. Did the final version account for shorter neighbours too?",
+    "F15": "How much room would be left along West 18th for cars and greenery in front of the barrier?",
+    "F16": "Once the extra junction opens, where will the lorries stop having to double back?",
+    "F17": "I was away for the summer break when the deadline passed. Did anyone still read the late letters?",
+    "F18": "If the overhead supply dies, can the engine sent to tow us out still draw electricity from below?",
+    "F19": "How far below the safeguarded corridor at the West Side yard do the subway's two dead ends cross it?",
+    "F20": "I asked for a share of the openings to go to folks on our block and ads on the board's site. What did they agree to?",
+    "F21": "If they can't turn the soil to ice below the avenue, what else could hold it still?",
+    "F22": "How many separate air sections per bore did they say would preserve the rush-hour timetable during repairs?",
+    "F23": "How far out did they draw the study boundary that left out the viaduct playground and the other park?",
+    "F24": "For that other alignment through Hoboken, how much longer was the part underwater that made bigger fans necessary?",
+    "F25": "At the pace they expect the cutter to move through Jersey soil, how many days at most would one household feel it?",
+    "F26": "How thick is the blanket of fine sediment they count on to keep the injected mix from breaking out into the water?",
+    "F27": "Our permit note covered runoff and pumping a site dry. At what daily volume does the extra paperwork kick in?",
+    "F28": "Before things changed, how far short of the entrance did drivers headed toward Manhattan have to give the warning blast?",
+    "F29": "We wanted the state commuter operator to put its name on the heritage deal. What capacity did it sign in?",
+    "F30": "Once they take a slice of our factory lots for the new lines, who gets a say in putting them back and when?",
+    "F31": "Shoppers won't make it through to our tills with the work yard next door. What will keep the way in open?",
+    "F32": "Can the builders be restricted to firms run and held by people from this country?",
+    "F33": "The rock chapter gave surnames and years. Did they fix the incomplete bibliography?",
+    "F34": "How big is the step up from a carriage floor to the old ledge people would use to get out?",
+    "F35": "While they turn the ground to ice at the waterfront, how narrow can the path for people on foot get?",
+    "F36": "I said the abandoned plan made more sense. Why couldn't they just bring that one back?",
+    "F37": "The second waterfront option blocks less pavement but lasts longer. How much path would close, and for how long?",
+    "F38": "I wanted a drawing of the floating landing pad for choppers. Is moving it even in this job?",
+    "F39": "For the separate Weehawken shaft job, how high above the base flood mark are they aiming?",
+    "F40": "I suggested another siding before the portal where we could put a disabled consist. How many running lines will be open at rush hour?",
+    "F41": "The perimeter scheme could be years late. I wanted each opening defended on its own if water gets in. Did they agree?",
+    "F42": "What about people walking past that big extractor on the avenue when hot air blows out? What did they find for emergencies?",
+    "F43": "While fixing up the old pair, will they cut escape links between the bores below the water?",
+    "F44": "How tall is the barrier in the Hoboken scenario where it also caps how high the lamps can go?",
+    "F45": "When they converted the capacity of the proposed boats into normal commuter consists, how many did they get?",
+    "F46": "The bass coming up from below could ruin our takes even in an isolated booth. What happens once passenger service starts?",
+    "F47": "Are they leaving room in the new tubes for the Port Authority's local subway to run farther someday?",
+    "F48": "We asked to be told what's going on when they dig up toxic stuff. What plan covers handling it?",
+    "F49": "They picked just one busy year to model the jams even though the job runs over a decade. How much of that time is the island spared?",
+    "F50": "How many years is the bed under the rails supposed to last for the maintenance savings to add up?",
+    "F51": "How far would someone escaping a train in the proposed twin bores have to go between connecting doors?",
+    "F52": "I was backing the scheme but wanted to know who would actually sort out the money."
+  },
+  "truth": {
+    "F01": "47.11",
+    "F02": "24.13",
+    "F03": "111.3",
+    "F04": "29.11",
+    "F05": "76.4",
+    "F06": "197.3",
+    "F07": "74.5",
+    "F08": "190.5",
+    "F09": "221.10",
+    "F10": "62.24",
+    "F11": "182.13",
+    "F12": "227.2",
+    "F13": "108.8",
+    "F14": "172.4",
+    "F15": "168.7",
+    "F16": "96.22",
+    "F17": "15.13",
+    "F18": "54.3",
+    "F19": "48.13",
+    "F20": "82.3",
+    "F21": "85.4",
+    "F22": "64.14",
+    "F23": "139.5",
+    "F24": "43.37",
+    "F25": "193.24",
+    "F26": "87.4",
+    "F27": "180.6",
+    "F28": "186.6",
+    "F29": "157.2",
+    "F30": "135.4",
+    "F31": "115.5",
+    "F32": "70.2",
+    "F33": "215.2",
+    "F34": "59.11",
+    "F35": "146.15",
+    "F36": "32.3",
+    "F37": "145.8",
+    "F38": "152.10",
+    "F39": "205.15",
+    "F40": "66.5",
+    "F41": "211.7",
+    "F42": "204.6",
+    "F43": "55.4",
+    "F44": "112.28",
+    "F45": "47.7",
+    "F46": "195.8",
+    "F47": "49.4",
+    "F48": "224.4",
+    "F49": "100.8",
+    "F50": "60.8",
+    "F51": "37.15",
+    "F52": "26.4"
+  },
+  "evidence": {
+    "47.11": {
+      "text": "A low - capacity rail - to - ferry system would not allow uninterrupted rail service during the rehabilitation of the North River Tunnel.",
+      "start": 57,
+      "end": 57
+    },
+    "24.13": {
+      "text": "By contrast , the work conducted at PSNY in summer 2017 reduced peak hour capacity by approximately 25 percent.",
+      "start": 31,
+      "end": 31
+    },
+    "111.3": {
+      "text": "Construction activities for the Preferred Al ternative would require the relocation bus parking from an approximately 250 - foot - long area on the south side of West 30th St reet that is currently designated for on - street bus parking spaces, signed as “Non - MTA Bus Layover Only,” which is currently used by tour and charter buses.",
+      "start": 111,
+      "end": 111
+    },
+    "29.11": {
+      "text": "The total construction cost estimate includes costs related to design and engineering, construction, right - of - way acquisition, a 10 percent contingency, and other related Project costs , but excluding financing charges .",
+      "start": 34,
+      "end": 34
+    },
+    "76.4": {
+      "text": "Th e Project Sponsor will pay for a ll construction - related damages.",
+      "start": 87,
+      "end": 87
+    },
+    "197.3": {
+      "text": "Detailed equipment tables including engine size, quantity, type, usage factors, as well as the anticipated construction activity were used in the construction air quality analy s es, and have been provided separately to EPA by FRA .",
+      "start": 179,
+      "end": 179
+    },
+    "74.5": {
+      "text": "However, such use was found to be infeasible and unreasonable for a number of reasons, including the lack of adequate space on the Hoboken staging area site for a rail siding where freight cars could be loaded, the potential safety conflicts from simultaneous operation of light rail and freight trains and the disruption to HBLR operations even if freight operations were restricted to late - night hours, the limited periods of time when the HBLR right - of - way would be available for freight use (from 2:30 AM to 5:30 AM), and the adverse noise impacts that would result from freight train operations overnight in areas where there are currently no freight operations, including Weehawken.",
+      "start": 84,
+      "end": 84
+    },
+    "190.5": {
+      "text": "As discussed there, blasting would be conducted in Manhattan only betwe en 9 AM and 7 PM, except under special circumstances, and only with permission from FDNY .",
+      "start": 173,
+      "end": 173
+    },
+    "221.10": {
+      "text": "In addition, Amtrak undertook marine geophysical survey s in 2016 and 2017 covering the full width of the river and extending approximately 2,000 feet from south to north.",
+      "start": 194,
+      "end": 194
+    },
+    "62.24": {
+      "text": "The evaluation of alignment options also determined that Option 3’s slightly shorter tunnel length (609 feet shorter, as detailed in Table 2 of the Alternatives Development Report) would not result in a substantial improvement in construction sch edule, cost, or travel time over Option 4.",
+      "start": 70,
+      "end": 70
+    },
+    "182.13": {
+      "text": "As compensation for th e change in the nature and elevation of bottom habitat within the 0.7 acres, the Project Sponsor will monitor this area, in coordination with the USACE, NMFS , and NYSDEC, for five years to assess its recovery as fish foraging habitat.",
+      "start": 164,
+      "end": 164
+    },
+    "227.2": {
+      "text": "The EIS in cludes an evaluation of safety and security in Chapter 18, “Safety and Security.” The analysis in Chapter 18 cons iders safety and security during construction (see the response to Comment 22 6 ) and safety and security for the new Hudson River Tunnel and reh abilitated North Riv er Tunnel once the Project is complete.",
+      "start": 201,
+      "end": 201
+    },
+    "108.8": {
+      "text": "The ground improvement zone for the new Hudson R iver T unnel would occupy an area approximately 1,200 feet long and 110 feet wide, with a 100 - foot wide area to the north an d south for barges and construction vessels (resulting in a construction area approximately 1,200 feet long and 310 feet wide in total).",
+      "start": 109,
+      "end": 109
+    },
+    "172.4": {
+      "text": "In response to this comment, m ore details regarding other building heights in the surrounding area have been added to the FEIS in Chapter 10, “Visual and Aesthetic Resources,” Sections 10.3.3.1.1 and 10.7.4 .",
+      "start": 158,
+      "end": 158
+    },
+    "168.7": {
+      "text": "As noted in Chapter 10, Section 10.8, t he wall would be set back about 10 feet from West 18th Street to allow enough space for parking and landscaping.",
+      "start": 155,
+      "end": 155
+    },
+    "96.22": {
+      "text": "With the introduction of the new intersection, workers would no longer need to turn around at the jughandle and truck traffic would no longer need to turn around at Secaucus Road.",
+      "start": 103,
+      "end": 103
+    },
+    "15.13": {
+      "text": "In addition, as noted above, comments submitted following the end of the DEIS comment period were also considered during preparation of the FEIS , and FRA an d NJ TRANSIT met with representatives of the local communities following the end of the comment period , including meetings in fall 2017 and winter 2018 .",
+      "start": 25,
+      "end": 25
+    },
+    "54.3": {
+      "text": "As described in the EIS in Chapter 2, “Project Alternatives and Description of the Preferred Alternative,” Section 2.5.4.1, the new tunnel would be equipped with third - rail power that could be used to rescue a stranded train.",
+      "start": 65,
+      "end": 65
+    },
+    "48.13": {
+      "text": "Those two tunnels pass approximately 35 feet beneath, and perpendicular to, the Hudson Yards Right - of - Way Preservation Project that Amtrak is d eveloping beneath the West Side Rail Yard to preserve a location for a rail connection to PSNY beneath a large new development that is planned above the rail storage yard.",
+      "start": 58,
+      "end": 58
+    },
+    "82.3": {
+      "text": "Where possible, promoting the availability of jobs to locally based workers and communities will be pursued.",
+      "start": 92,
+      "end": 92
+    },
+    "85.4": {
+      "text": "In this area, jet grouting is a potential alternative soil stabilization method if ground freez ing is not appropriate .",
+      "start": 93,
+      "end": 94
+    },
+    "64.14": {
+      "text": "Having six vent zones in each tube would allow the operation of 24 trains per hour in each direction while the North River Tunnel is being rehabilitated , the same level of operation as the e xisting North River Tunnel has today.",
+      "start": 71,
+      "end": 71
+    },
+    "139.5": {
+      "text": "The other two parks cited in the comment (14th Street viaduct and the park at 12th - 13th Streets) are well over 1,000 feet from the Project site, outside the study area of 500 feet from the Project site.",
+      "start": 136,
+      "end": 136
+    },
+    "43.37": {
+      "text": "In addition, with a subaqueous tunnel that would be 50 percent longer than that of the Preferred Alternative, this alternative would require substantially larger ventilation facilities in order to maintain existing levels of train service ( 20 NJ TRANSIT trai ns during the peak hour) .",
+      "start": 51,
+      "end": 51
+    },
+    "193.24": {
+      "text": "Since the tunnel boring machine would progress at an avera ge pace of approximately 35 feet per day through soil beneath Weehawken and Hoboken, the perceptible vibration would not last for more than at most two days at any one receptor.",
+      "start": 176,
+      "end": 176
+    },
+    "87.4": {
+      "text": "The grouting pressures would be as low as possible — high enough to travel horizontally through the riprap voids but low enough not to exc eed the resistance of the overlying ground weight of 30 feet of overlying silt and clay — to limit the possibility of grout being released into the river.",
+      "start": 94,
+      "end": 94
+    },
+    "180.6": {
+      "text": "Section 11.6.2.3 of the EIS Chapter 28: Comments and Responses identifies the need to obtain a dewatering permit from NJDEP should construction dewatering exceed 100,000 gallons per day.",
+      "start": 162,
+      "end": 163
+    },
+    "186.6": {
+      "text": "When the DEIS was prepared, Amtrak required that eastbound trains approaching the North River Tunnel sound their horns at a point approximately 1,320 feet before (west of) the tunnel portal.",
+      "start": 169,
+      "end": 169
+    },
+    "157.2": {
+      "text": "NJ TRANSIT has signed the Section 106 Programmatic Agreement as a concurring party (see Appendix 9 of the FEIS for the fully executed Programmatic Agreement) .",
+      "start": 149,
+      "end": 149
+    },
+    "135.4": {
+      "text": "Specific information about the scope and timing of restoration of affected properties will be developed in coo rdination with the affected property owners as the design advances.",
+      "start": 134,
+      "end": 134
+    },
+    "115.5": {
+      "text": "With the ARC Project, the same site in Hoboken was proposed for construction staging and a permanent fan plant as is now proposed as part the Hudson Tunnel Project . include the use of MPT plans to minimize adverse effects on traffic flow and to maintain access to nearby properties.",
+      "start": 117,
+      "end": 118
+    },
+    "70.2": {
+      "text": "A ll procurement activities will follow Federal and s tate guidelines and regulations .",
+      "start": 76,
+      "end": 76
+    },
+    "215.2": {
+      "text": "Chapter 15, “Geology and Soils,” of t he FEIS has been revised to add or modify notes to provide full citations .",
+      "start": 191,
+      "end": 191
+    },
+    "59.11": {
+      "text": "T he existi ng bench walls in the North River Tunnel are 18 inches higher than the height of the floors for Amtrak and NJ TRANSIT trains that operate in the tunnel and therefore are too high to meet modern safety standards for egress and access.",
+      "start": 67,
+      "end": 67
+    },
+    "146.15": {
+      "text": "The walkway would remain open during this time, with a minimum width of approximately 8 feet through the construction zone.",
+      "start": 142,
+      "end": 142
+    },
+    "32.3": {
+      "text": "Please note that an earlier plan, the ARC Project, had a different purpose than the currently proposed project and wo uld no t meet the purpose for the Hudson Tunnel Project .",
+      "start": 35,
+      "end": 35
+    },
+    "145.8": {
+      "text": "The FEIS describes that b ased on further analysis during Project engineering, Amtrak is now considering a second option for Project construction in this area that would result in closure of 200 linear feet of t he walkway for a longer period (1.5 years) .",
+      "start": 141,
+      "end": 141
+    },
+    "152.10": {
+      "text": "The relocation of the heliport is not part of the Hudson Tunnel Project and therefore no additional information can be provided on this subject in the FEIS.",
+      "start": 147,
+      "end": 147
+    },
+    "205.15": {
+      "text": "Amtrak’s standalone Weehawken shaft floodproofing project will be designed to a DFE of 5 feet above BFE.",
+      "start": 187,
+      "end": 187
+    },
+    "66.5": {
+      "text": "With the Preferred Alternative, the Secaucus – P SNY corridor would always have at least three main tracks in service during peak hours, providing many more rerouting and recovery options than exist today.",
+      "start": 73,
+      "end": 74
+    },
+    "211.7": {
+      "text": "As described in the DEIS in Chapter 14, “Greenhouse Gas Emissions and Resilience,” the Preferred Alternative would incorporate asset - specific protection from flooding for the Project in New York.",
+      "start": 190,
+      "end": 190
+    },
+    "204.6": {
+      "text": "In addition, operation of the Preferred Alternati ve in emergency conditions would not have the potential to result in adverse air quality impacts.",
+      "start": 186,
+      "end": 186
+    },
+    "55.4": {
+      "text": "However, as noted in the comment, t here are no cross passages in the portion of the North River T unnel beneath the Hudson River, and the Preferred Alternative would not add cross passages there .",
+      "start": 65,
+      "end": 65
+    },
+    "112.28": {
+      "text": "If a 25 - foot - high wall is used at the Hoboken staging area, l ighting will not be higher than the noise wall along the site border (see Chapter 10, “Visual and Aesthetic Resources,” Section 10.8).",
+      "start": 114,
+      "end": 114
+    },
+    "47.7": {
+      "text": "With a typical NJ TRANSIT train length of 10 cars per train, Chapter 28: Comments and Responses this is equivalent to approximately 7 to 8 trains, which is well below the 24 peak - direction trains needed to meet the purpose and need for the Project .",
+      "start": 56,
+      "end": 57
+    },
+    "195.8": {
+      "text": "That analysis demonstrates that no impact would occur to the recording studio from train operations. 28.4.19 AIR QUALITY (COMMENTS 19 6 - 20 4 )",
+      "start": 178,
+      "end": 178
+    },
+    "49.4": {
+      "text": "Therefore, the Preferred Alternative is not being designed to accommodate a future PATH extension .",
+      "start": 58,
+      "end": 58
+    },
+    "224.4": {
+      "text": "As described in the FEIS in Chapter 16, “Contaminated Materials,” Section 16.8, the Project Sponsor will develop a Project - wide SMMP to manage contaminated materials encountered during construction.",
+      "start": 199,
+      "end": 199
+    },
+    "100.8": {
+      "text": "The final four years of the Project’s construction work, for the rehabilitation of the North River Tunnel, would not af fect Manhattan.",
+      "start": 105,
+      "end": 106
+    },
+    "60.8": {
+      "text": "The reduced maintenance requirements would result in substantial reductions in life - cycle cost over the trackbed’s service life of 75 to 100 years .",
+      "start": 68,
+      "end": 68
+    },
+    "37.15": {
+      "text": "The tunnel with two tubes would provide cross passages approximately every 750 feet for the length of the new tunnel, connecting the two separate tubes.",
+      "start": 39,
+      "end": 39
+    },
+    "26.4": {
+      "text": "Obtaining funding for the implementation of the Hudson Tunnel Project will be addressed by Federal , state, and local officials.",
+      "start": 33,
+      "end": 33
+    },
+    "47.5": {
+      "text": "A rail - to - ferry system would not allow 24 trains per hour (the current level of train service) to reach PSNY in the peak hour.",
+      "start": 56,
+      "end": 56
+    },
+    "15.7": {
+      "text": "FRA has reviewed and considered all substantive comments submitted both during the DEIS comment period and following the close of the comment period during preparation of the FEIS .",
+      "start": 25,
+      "end": 25
+    },
+    "39.49": {
+      "text": "These would create six ventila tion zones in each tube of the new t unnel.",
+      "start": 43,
+      "end": 43
+    },
+    "139.6": {
+      "text": "The study area was developed based on a consideration of potential impacts of the Preferred Alternative, and consistent with the analyses of land use, zoning, and public policy, noise, and vibration ; therefore, these two parks would not be affected by construction activities.",
+      "start": 136,
+      "end": 136
+    },
+    "136.6": {
+      "text": "C onstruction traffic would be managed through the use of MPT plans and access would be maintained to nearby businesses.",
+      "start": 134,
+      "end": 134
+    },
+    "145.6": {
+      "text": "The walkway would remain open during this time, with a minimum width of approximately 8 feet through the construction zon e.",
+      "start": 141,
+      "end": 141
+    },
+    "55.5": {
+      "text": "Breaching the tunnel wall to install cross passages beneath the river would entail unacceptable risks to the tunnel infrastructure given currently available construction technology.",
+      "start": 65,
+      "end": 65
+    },
+    "168.10": {
+      "text": "At the Hoboken staging area, if a 25 - foot - high noise barrier is used, lighting will be placed no higher than the temporary noise barrier.",
+      "start": 155,
+      "end": 155
+    },
+    "182.19": {
+      "text": "As described in the FEIS in Chapter 11, “Natural Resources,” Section 11.9.2, t he proposed monitoring of the entire impacted area will occur for five years post - construction and include the submittal of regular monitoring reports .",
+      "start": 164,
+      "end": 164
+    },
+    "39.53": {
+      "text": "Having six vent zones would support a tunnel capacity of 24 trains per hour in each direction while the North River Tunnel is being rehabilitated , the same level of operation as the existing North River Tunnel has today.",
+      "start": 43,
+      "end": 43
+    },
+    "15.6": {
+      "text": "FRA determined no t to extend the comment period for the DEIS , but committed to consider late comments submitted following the end of the comment period .",
+      "start": 25,
+      "end": 25
+    },
+    "211.6": {
+      "text": "Comment noted.",
+      "start": 190,
+      "end": 190
+    },
+    "204.5": {
+      "text": "Based on the analysis presented in Chapter 13, FRA and NJ TRANSIT concluded that o peration of the Pref erred Alternative under normal conditions, including when hot air is exhausted from the tunnel ventilation fan plants, would not result in air pollutant concentrations exceeding the applicable standards and thresholds and therefore, would not have the pote ntial to result in adverse air quality impacts .",
+      "start": 186,
+      "end": 186
+    },
+    "100.7": {
+      "text": "The DEIS also states that construction activities in Manhattan would have a duration of approximately seven years.",
+      "start": 105,
+      "end": 105
+    },
+    "26.2": {
+      "text": "Ele cted officials provided assurance that they will continue to work to ensure the Project receives funding. ( )",
+      "start": 33,
+      "end": 33
+    },
+    "135.3": {
+      "text": "The potential temporary and permanent easements on properties adjacent to the proposed new surface tracks through the Meadowlands are described in the DEIS and FEIS in Chapter 6B, “Property Acquisition,” S ection 6B. 3.1 ; Chapter 7, “Socioeconomic Conditions,” Section 7.6.3 .1 describes the potential impacts to businesses as a result of the easements.",
+      "start": 134,
+      "end": 134
+    },
+    "115.4": {
+      "text": "These 9 The ARC Project, which was proposed by NJ TRANSIT and approved in 2009, was intended to increase passenger rail capacity between New York and New Jersey and involved construction of a new passenger rail tunnel for use by NJ TRANSIT along approximately the same alignment through Hoboken as is now proposed with the Hudson Tunnel Project.",
+      "start": 117,
+      "end": 117
+    },
+    "29.15": {
+      "text": "Obtaining funding for the implementation of the Hudson Tunnel Project will be addressed by Federal, state, and local officials . 28.4.5 ALTERNATIV ES TO THE PROPOSED PROJECT (COMMENTS 30 - 53)",
+      "start": 34,
+      "end": 34
+    },
+    "163.2": {
+      "text": "The NYSHPO find s the text of the Programmatic Agreement to be acceptable and request that the signatory for our office be revised.",
+      "start": 151,
+      "end": 151
+    },
+    "26.3": {
+      "text": "Comment noted.",
+      "start": 33,
+      "end": 33
+    },
+    "136.10": {
+      "text": "While the Hudson Tunnel Project would involve heavy construction, such construction activiti es are commonplace in this area of New York City and New Jersey, and there would continue to be appropriate measures taken to ensure Chapter 28: Comments and Responses that access to businesses would be maintained, including signage during the construction period.",
+      "start": 134,
+      "end": 135
+    },
+    "47.4": {
+      "text": "The ferry alternative proposed in the comment would not meet the purpose and need for the Project.",
+      "start": 56,
+      "end": 56
+    },
+    "198.14": {
+      "text": "In addition, Chapter 28: Comments and Responses operation of the Preferred Alternative in emergency conditions would not have the potential to result in adverse air quality impacts.",
+      "start": 180,
+      "end": 181
+    },
+    "222.21": {
+      "text": "The Project Sponsor will develop a Project - wide Soils and Materials Management Plan (SMMP) to manage contaminated materials encountered during construction.",
+      "start": 196,
+      "end": 196
+    },
+    "47.9": {
+      "text": "Moreover, this alternative would not accommodate full trainsets, but instead would require train cars to be uncoupled for loading onto the ferry, a time - consuming process that would adversely affect the alternative’s capacity to accommodate the required volume of passengers.",
+      "start": 57,
+      "end": 57
+    },
+    "111.2": {
+      "text": "Because so much other construction is taking place in the neighborhood, it is increasingly difficult to find on - street parking for these buses.",
+      "start": 111,
+      "end": 111
+    },
+    "190.1": {
+      "text": "Commenters stated that while the DEIS states that blasting may be conducted in New York between 7 AM and 10 PM, b lasting should not be permitted before or after New York City’s standard construction period of Monday - Friday, 7 AM - 6 PM.",
+      "start": 173,
+      "end": 173
+    },
+    "96.21": {
+      "text": "This would allow truck and worker traffic to tur n left from the driveway and head northbound, as opposed to heading south to make a U - turn to continue northward.",
+      "start": 103,
+      "end": 103
+    },
+    "43.16": {
+      "text": "It would have a shorter tunnel, portal to portal, and a similar surface track distance, and it would avoid the need for NJ TRANSIT ’s current plans for extensive landfill and expansion to the south of Hoboken Terminal (the Long Slip Fill and Rail Enha ncement Project). • While the portion of the tunnel under the Hudson River in the Hoboken Alternative would be 1.65 miles compared to the Proposed Action’s under - river tunnel of 0.97 miles, this would not increase the impacts of the project because the impac ts in the Hudson River are largely dependent on the grade.",
+      "start": 49,
+      "end": 49
+    },
+    "136.5": {
+      "text": "In terms of traffic congestion, lack of parking and access, noise, etc., cited in the comment, most of the construction activities would not result in the potential for closures to nearby businesses.",
+      "start": 134,
+      "end": 134
+    },
+    "152.7": {
+      "text": "As discussed there , the 2013 amendment to the Hudson River Park Act called for relocation of the West 30th Street H el iport to a new floating structure between West 29th and West 32nd Streets.",
+      "start": 147,
+      "end": 147
+    },
+    "66.3": {
+      "text": "Having an extra pocket tr a ck would improve the ability of NJ TRANSIT and Amtrak to store trains and would allow for trains to continue running on both tracks by diverting onto the pocket track. ( )",
+      "start": 73,
+      "end": 73
+    },
+    "55.8": {
+      "text": "To prevent groundwater infiltration and tunnel instability in soft soil deposits, the state - of - the - art construction practice normally would employ ground freezing supported by pre - excavation grouting; however, this practice would have substantial risks when performed from within an existing tunnel where the liner must be removed, because there is no way to completely prevent groundwater from entering the tunnel as the ground freezing process is beginning (e.g., during the drilling and installation of the ground freezing pipes from within the tunnels ) .",
+      "start": 65,
+      "end": 65
+    },
+    "49.5": {
+      "text": "S uch an extension could be designed in the futur e as a separate initiative , although the benefits of new PATH service may not outweigh the Chapter 28: Comments and Responses difficulties of accommodating PATH service on the NEC between Newark Penn Station and PSNY, given that PATH already serves both Newark Penn Station and the PSNY vici nity (with a stop at West 33rd Street and Sixth Avenue in New York) .",
+      "start": 58,
+      "end": 59
+    },
+    "47.1": {
+      "text": "One commenter proposed that instead of the Hudson Tunnel Project, the region should pursue deve lopment of a ferry system that would carry rail cars and/or buses across the Hudson River from a point near the Lincoln Tunnel Helix in Weehawken, New Jersey to a point in West Midtown Manhattan near the Javits Center and Hudson Yards. ( )",
+      "start": 56,
+      "end": 56
+    },
+    "24.1": {
+      "text": "A commenter stated that o ne of the points of the purpose and need statement warrants reexamination.",
+      "start": 31,
+      "end": 31
+    },
+    "111.1": {
+      "text": "Coordination with NYCDOT and bus companies is essential if designated on - street bus parking spaces will be have to b e relocated during the Project construction period.",
+      "start": 111,
+      "end": 111
+    },
+    "29.1": {
+      "text": "Several commenters raised concerns about the cost of the Project: One commenter cited concerns about the expensive nature of this P roject, most recently with the increase from $9 billion to almost $12 billion.",
+      "start": 33,
+      "end": 33
+    },
+    "76.1": {
+      "text": "Will NJ TR ANSIT pay for damage caused to property due to its construction activities?",
+      "start": 87,
+      "end": 87
+    },
+    "197.1": {
+      "text": "EPA is con cerned that the DEIS is not explicit about the methodology and assumptions used in the general conformity applicability analysis.",
+      "start": 179,
+      "end": 179
+    },
+    "74.1": {
+      "text": "A commenter asked whether the HBLR right - of - way can be used for deliveries and spoils removal rather than bringing materials to and from the Hoboken staging area by truck.",
+      "start": 84,
+      "end": 84
+    },
+    "221.1": {
+      "text": "In 1999 - 2000, Columbia University mapped the Hudson River estuary from the Verrazano Bridge to the Troy D am using side - looking sonar, sub - bottom profiling, and multi beam echo - sounding methods, along with extensive sampling of the sediment on the river bed.",
+      "start": 194,
+      "end": 194
+    },
+    "62.1": {
+      "text": "Commenters asked for more information on how the tunnel alignment of the Preferred Alternative in New Jersey was selected: C ommenters suggested that alignment options that place the tunnel ventilation shaft near the Weehawken property occupied by Dykes Lumber may be better than the selected alternative.",
+      "start": 69,
+      "end": 69
+    },
+    "182.1": {
+      "text": "Commenters asked for more information on the pro posed monitoring program for the ground improvement area in the Hudson River: According to the DEIS, the ground stabilization activities at the bottom of the Hudson River would affect a 1.5 - acre area of soilcrete at the bottom of the Hudson River that may serve as prey habitat for EFH species.",
+      "start": 163,
+      "end": 163
+    },
+    "227.1": {
+      "text": "I am concerned about security for the tunnel .",
+      "start": 201,
+      "end": 201
+    },
+    "108.1": {
+      "text": "Several commenters stated that t he DEIS does not describe t he impact of the Project on boats and ferries using the Hudson River at or near the construction of the Project.",
+      "start": 109,
+      "end": 109
+    },
+    "172.1": {
+      "text": "The DEIS states that the Twelfth Avenue fan plan t would not be out of context with the bulk or height of the surrounding buildings but only references the very high Hudson Yards buildings to the north.",
+      "start": 158,
+      "end": 158
+    },
+    "168.1": {
+      "text": "Commenters expressed concerns about the appearance of the Hoboken staging area during construction.",
+      "start": 155,
+      "end": 155
+    },
+    "96.1": {
+      "text": "Commenters raised concerns about the traffic impacts and traffic congestion that would result from trucks and workers going to the Tonnelle Avenue staging area.",
+      "start": 102,
+      "end": 102
+    },
+    "15.1": {
+      "text": "Numerous commenters requested an extension of the public comment period for the DEIS to allow a sufficient opportunity to examine the document and prepare and submit responses.",
+      "start": 24,
+      "end": 24
+    },
+    "54.1": {
+      "text": "The current North River Tunnel has third rail as well as overhead catenary wires for traction power, with the third rail used for rescue locomotives coming from either PSNY or North Bergen.",
+      "start": 65,
+      "end": 65
+    },
+    "48.1": {
+      "text": "C ommenters stated that consideration should be given to capacity - expansion projects, such as the No. 7 subway line e xtension to Secaucus , that could play a critical role in meeting projected future trans - Hudson demand.",
+      "start": 57,
+      "end": 57
+    },
+    "82.1": {
+      "text": "CB4 commented that a significant percent age of the Project’s construction jobs should be for residents of Community Board 4 and they recommended that the Project Sponsor and Project contractor post job opportunities on CB4’s website.",
+      "start": 92,
+      "end": 92
+    },
+    "85.1": {
+      "text": "A commenter requested that, a s discussed during the meeting held on June 5, 2017 between the New York City Department of Environmental Protection (NYCDEP) and Amtrak , if the ground freezing under Twelfth Avenue is not a feasible option based on a future NYC DEP review, other soil stabi lization methods should be considered.",
+      "start": 93,
+      "end": 93
+    },
+    "64.1": {
+      "text": "A commenter asked w hy a new ventilation shaft is needed at the H oboken site and whether there are any alternatives so that this shaft could be eliminated .",
+      "start": 71,
+      "end": 71
+    },
+    "139.1": {
+      "text": "Commenters stated that t here are four parks in close proximity to the Hoboken staging area (Weehawken children’s park on Grand Street ; multi - use soccer/dog park on 16th between Park and Willow Ave nue bridges ; 14th street viaduct park in Hoboken with basketball, outdoor events/activities, dog park ; and the new multi - use park on 12th - 13th street in Hoboken).",
+      "start": 136,
+      "end": 136
+    },
+    "43.1": {
+      "text": "A commenter requested that the commenter’s proposed “Hoboken Alternati ve” be fully studied in the DEIS.",
+      "start": 47,
+      "end": 47
+    },
+    "193.1": {
+      "text": "Residents of Weehawken and Hoboken neighborhoods near the proposed construction, including the Hoboken staging area and the new tunnel alignment, expressed concerns about the potential vibration impacts from the Project’s construction.",
+      "start": 175,
+      "end": 175
+    },
+    "87.1": {
+      "text": "In Chapter 3, the DEIS states that based on “conceptual design analyses performed to date, the Project team antici pates that tunneling through the bulkhead and part of its foundation with improved ground conditions (from ground treatment) would improve the stability of the bulkhead.” These analyses should be made public. ( )",
+      "start": 94,
+      "end": 94
+    },
+    "180.1": {
+      "text": "Construction projects in New Jersey that dis turb 1 acre or more of land are required to obtain coverage under the Stormwater construction general permit (5G3) from the NJDEP Bureau of Nonpoint Pollution Control.",
+      "start": 162,
+      "end": 162
+    },
+    "186.1": {
+      "text": "Noise from train whistles for trains entering the North Bergen tunnel portal is already unbearable, and adding a second tunnel will only make it worse.",
+      "start": 169,
+      "end": 169
+    },
+    "157.1": {
+      "text": "MAS urge s NJ TRANSIT to be a signatory in the Programmatic Agreement.",
+      "start": 149,
+      "end": 149
+    },
+    "135.1": {
+      "text": "The installation of tracks and associated infrastructure in the P roject’s surface alignment through the Meadowlands would require partial acquisitions of nearby industrial properties.",
+      "start": 134,
+      "end": 134
+    },
+    "115.1": {
+      "text": "Store owners in the neighborhoods surrounding the Hoboken staging site will lose business as a result of construction.",
+      "start": 117,
+      "end": 117
+    },
+    "70.1": {
+      "text": "This project should be constructed only by American - owned and operated participants.",
+      "start": 76,
+      "end": 76
+    },
+    "215.1": {
+      "text": "The New Jersey Geological and Water Survey notes that the geology chapter of the DEIS does not provide a list of references used; citations are provided only for USGS publications whereas other references list an author and a date but not the full reference.",
+      "start": 191,
+      "end": 191
+    },
+    "59.1": {
+      "text": "The Preferred Alternative specifies full replacement of all tunnel bench walls when only 10 to 20 percent of the walls were inundated by seawater during Superstorm Sandy.",
+      "start": 66,
+      "end": 66
+    },
+    "146.1": {
+      "text": "Commenters noted that the Preferred Alte rnative would delay HRPT’s plans to complete Hudson River Park in the vicinity of the Project site and requested mitigation for the delay: The Project will delay HRPT’s plans for completion of Hudson River Park in th e vicinity of the Project site for at least two years.",
+      "start": 141,
+      "end": 141
+    },
+    "32.1": {
+      "text": "The original plan was much better and made more sense, but it was scrapped for lack of funds and planning.",
+      "start": 35,
+      "end": 35
+    },
+    "145.1": {
+      "text": "According to the DEIS, a 1,500 - foot portion of the Hudson River w alkway adjacent to the West 30th Street Heliport would be closed for nine months for ground freezing operations during tunnel construction.",
+      "start": 140,
+      "end": 140
+    },
+    "152.1": {
+      "text": "The DEIS states that the West 30th Street Heliport could be relocated to an in - water site, a floating structure between West 29th and West 32nd Streets.",
+      "start": 147,
+      "end": 147
+    },
+    "205.1": {
+      "text": "As c limate change accelerates over the next 15 years, the likelihood of more storms at or near the level of Superstorm Sandy increases, meaning that the same tunnel that was inundated by Sandy could be inundated again.",
+      "start": 186,
+      "end": 186
+    },
+    "66.1": {
+      "text": "A commenter requested that t he P roject include the addition of a third pocket track between Secaucus and the tunnel portal in North Bergen.",
+      "start": 73,
+      "end": 73
+    },
+    "211.1": {
+      "text": "The City strongly recommends that all entrances and openings are protected asset by asset to the level of the DFE put forth in the DEIS and that MTA’s pro posed West Side Perimeter Protection project be relied upon only as a redundant level of protection.",
+      "start": 189,
+      "end": 189
+    },
+    "204.1": {
+      "text": "A commenter stated that the DEIS does not address managing hot gases from the Twelfth Avenue fan plant, including any adverse impact on air quality in the surrounding area, such as on pedestrians or occupants of nearby buildings.",
+      "start": 186,
+      "end": 186
+    },
+    "55.1": {
+      "text": "A commenter asked whether it is possible to provide cross passages for the existing North River Tunnel when it is rehabilitated .",
+      "start": 65,
+      "end": 65
+    },
+    "112.1": {
+      "text": "The majority of the Project’s impacts would occur duri ng the construction period and within the Township of Weehawken.",
+      "start": 111,
+      "end": 111
+    },
+    "195.1": {
+      "text": "A local business commented that they own and operate several recording studios in close proximity to the Hoboken staging area.",
+      "start": 177,
+      "end": 177
+    },
+    "49.1": {
+      "text": "One commenter stated that t he new Hudson River T unnel should be designed to accommodate a future PATH extension.",
+      "start": 58,
+      "end": 58
+    },
+    "224.1": {
+      "text": "Uncovering hazardous materials is inevitable in this project and the DEIS promises procedures to man age those materials.",
+      "start": 199,
+      "end": 199
+    },
+    "100.1": {
+      "text": "The DEIS analyzes only one peak construction year for its assessment of traffic impacts in New York, 2021.",
+      "start": 105,
+      "end": 105
+    },
+    "60.1": {
+      "text": "The Preferred Alternative specifies direct fixation track to replace existing ballasted track in tunnels not built for direct fixation.",
+      "start": 67,
+      "end": 67
+    },
+    "37.1": {
+      "text": "One alternative proposed during scoping that should h ave been considered was to b uild subaqueous tunnel tubes in two phases to minimize initial cost.",
+      "start": 38,
+      "end": 38
+    },
+    "26.1": {
+      "text": "Project supporters noted that for the Project to move forward, adequate funding must be identified.",
+      "start": 33,
+      "end": 33
+    },
+    "39.1": {
+      "text": "The Council on Environmental Quality’s NEPA regulations require that EISs rigorously explore and objectively evaluate all reasonable alternative s and FRA’s NEPA procedures contain similar requirements.",
+      "start": 40,
+      "end": 40
+    },
+    "136.1": {
+      "text": "The analysis of socioeconomic conditions treats all construction disruptions as temporary with propertie s being restored after the Project ’s construction end s .",
+      "start": 134,
+      "end": 134
+    },
+    "163.1": {
+      "text": "The NYSHPO finds the DEIS acceptable for historic and cultural resources and concur s with the conclusions and recommendations regarding arch aeological and architectural resources presented.",
+      "start": 151,
+      "end": 151
+    },
+    "198.1": {
+      "text": "The DEIS does not adequately analyze operational impacts to air quality.",
+      "start": 179,
+      "end": 179
+    },
+    "222.1": {
+      "text": "Commenter s from W eehawken expressed concern s about tunnel spoils during construction and the potential fo r adverse effects on the nearby residential neighborhood from spoils excavation on the Hoboken staging area and spoils transport through the neighborhood .",
+      "start": 195,
+      "end": 195
+    }
+  },
+  "scores": {
+    "full1": {
+      "packets": 48,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": true,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.13",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.7",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "39.49",
+          "seen": true,
+          "exact": false
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.6",
+          "seen": true,
+          "exact": false
+        },
+        "F24": {
+          "opening": true,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": true,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "136.6",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": true,
+          "present": true,
+          "given": "70.2",
+          "seen": true,
+          "exact": true
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": true,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": true,
+          "given": "211.7",
+          "seen": true,
+          "exact": true
+        },
+        "F42": {
+          "opening": true,
+          "present": true,
+          "given": "204.6",
+          "seen": true,
+          "exact": true
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.5",
+          "seen": true,
+          "exact": false
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": true,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 131671,
+      "stops": [
+        "stop"
+      ],
+      "exact": 48,
+      "present": 52
+    },
+    "full2": {
+      "packets": 50,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": true,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.7",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.6",
+          "seen": true,
+          "exact": false
+        },
+        "F24": {
+          "opening": true,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": true,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "136.6",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": true,
+          "present": true,
+          "given": "70.2",
+          "seen": true,
+          "exact": true
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": true,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": true,
+          "given": "211.7",
+          "seen": true,
+          "exact": true
+        },
+        "F42": {
+          "opening": true,
+          "present": true,
+          "given": "204.6",
+          "seen": true,
+          "exact": true
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": true,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 131671,
+      "stops": [
+        "stop"
+      ],
+      "exact": 50,
+      "present": 52
+    },
+    "full3": {
+      "packets": 51,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": true,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.13",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.7",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "39.53",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": true,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": true,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "136.6",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": true,
+          "present": true,
+          "given": "70.2",
+          "seen": true,
+          "exact": true
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": true,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": true,
+          "given": "211.7",
+          "seen": true,
+          "exact": true
+        },
+        "F42": {
+          "opening": true,
+          "present": true,
+          "given": "204.6",
+          "seen": true,
+          "exact": true
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": true,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 131671,
+      "stops": [
+        "stop"
+      ],
+      "exact": 51,
+      "present": 52
+    },
+    "hybrid961": {
+      "packets": 39,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": false,
+          "present": true,
+          "given": "15.6",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F30": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "115.5",
+          "seen": true,
+          "exact": true
+        },
+        "F32": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": false,
+          "given": "211.6",
+          "seen": true,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": false,
+          "given": "204.5",
+          "seen": true,
+          "exact": false
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": false,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": false,
+          "given": "100.7",
+          "seen": true,
+          "exact": false
+        },
+        "F50": {
+          "opening": false,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": false,
+          "given": "26.2",
+          "seen": true,
+          "exact": false
+        }
+      },
+      "tokens": 99196,
+      "stops": [
+        "stop"
+      ],
+      "exact": 45,
+      "present": 45
+    },
+    "hybrid962": {
+      "packets": 38,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": false,
+          "present": true,
+          "given": "15.6",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F30": {
+          "opening": true,
+          "present": false,
+          "given": "135.3",
+          "seen": true,
+          "exact": false
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "115.4",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": false,
+          "given": "211.6",
+          "seen": true,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": false,
+          "given": "204.5",
+          "seen": true,
+          "exact": false
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": false,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": false,
+          "given": "100.7",
+          "seen": true,
+          "exact": false
+        },
+        "F50": {
+          "opening": false,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": false,
+          "given": "29.15",
+          "seen": true,
+          "exact": false
+        }
+      },
+      "tokens": 99196,
+      "stops": [
+        "stop"
+      ],
+      "exact": 44,
+      "present": 45
+    },
+    "hybrid963": {
+      "packets": 39,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": false,
+          "present": true,
+          "given": "15.6",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": false,
+          "present": false,
+          "given": "163.2",
+          "seen": true,
+          "exact": false
+        },
+        "F30": {
+          "opening": true,
+          "present": false,
+          "given": "135.3",
+          "seen": true,
+          "exact": false
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "115.5",
+          "seen": true,
+          "exact": true
+        },
+        "F32": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": false,
+          "given": "211.6",
+          "seen": true,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": false,
+          "given": "204.5",
+          "seen": true,
+          "exact": false
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": false,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": false,
+          "given": "100.7",
+          "seen": true,
+          "exact": false
+        },
+        "F50": {
+          "opening": false,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": false,
+          "given": "26.3",
+          "seen": true,
+          "exact": false
+        }
+      },
+      "tokens": 99196,
+      "stops": [
+        "stop"
+      ],
+      "exact": 45,
+      "present": 45
+    },
+    "expanded1": {
+      "packets": 44,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": false,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": true,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": false,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.7",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": true,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": false,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": false,
+          "present": true,
+          "given": "136.10",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": true,
+          "present": true,
+          "given": "70.2",
+          "seen": true,
+          "exact": true
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": false,
+          "given": "211.6",
+          "seen": true,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": true,
+          "given": "204.6",
+          "seen": true,
+          "exact": true
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": false,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 100704,
+      "stops": [
+        "stop",
+        "stop"
+      ],
+      "exact": 50,
+      "present": 51
+    },
+    "expanded2": {
+      "packets": 43,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.4",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": false,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.7",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": false,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": true,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": false,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "115.5",
+          "seen": true,
+          "exact": true
+        },
+        "F32": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": true,
+          "given": "211.7",
+          "seen": true,
+          "exact": true
+        },
+        "F42": {
+          "opening": true,
+          "present": false,
+          "given": "198.14",
+          "seen": true,
+          "exact": false
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "222.21",
+          "seen": true,
+          "exact": false
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": true,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 100737,
+      "stops": [
+        "stop",
+        "stop"
+      ],
+      "exact": 49,
+      "present": 50
+    },
+    "expanded3": {
+      "packets": 42,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.5",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": true,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": true,
+          "given": "111.3",
+          "seen": true,
+          "exact": true
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": false,
+          "present": true,
+          "given": "197.3",
+          "seen": true,
+          "exact": true
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": true,
+          "given": "190.5",
+          "seen": true,
+          "exact": true
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": true,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": true,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": true,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": true,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": true,
+          "present": true,
+          "given": "96.22",
+          "seen": true,
+          "exact": true
+        },
+        "F17": {
+          "opening": true,
+          "present": true,
+          "given": "15.13",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": false,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": true,
+          "present": true,
+          "given": "82.3",
+          "seen": true,
+          "exact": true
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": true,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": true,
+          "given": "43.37",
+          "seen": true,
+          "exact": true
+        },
+        "F25": {
+          "opening": true,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": false,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": true,
+          "present": true,
+          "given": "157.2",
+          "seen": true,
+          "exact": true
+        },
+        "F30": {
+          "opening": false,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": true,
+          "present": true,
+          "given": "136.10",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": true,
+          "present": true,
+          "given": "70.2",
+          "seen": true,
+          "exact": true
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": true,
+          "present": true,
+          "given": "145.6",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": true,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": true,
+          "given": "152.10",
+          "seen": true,
+          "exact": true
+        },
+        "F39": {
+          "opening": true,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": true,
+          "present": true,
+          "given": "66.5",
+          "seen": true,
+          "exact": true
+        },
+        "F41": {
+          "opening": true,
+          "present": false,
+          "given": "211.6",
+          "seen": true,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": true,
+          "given": "204.6",
+          "seen": true,
+          "exact": true
+        },
+        "F43": {
+          "opening": true,
+          "present": true,
+          "given": "55.4",
+          "seen": true,
+          "exact": true
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": true,
+          "present": true,
+          "given": "195.8",
+          "seen": true,
+          "exact": true
+        },
+        "F47": {
+          "opening": true,
+          "present": true,
+          "given": "49.4",
+          "seen": true,
+          "exact": true
+        },
+        "F48": {
+          "opening": true,
+          "present": true,
+          "given": "222.21",
+          "seen": true,
+          "exact": false
+        },
+        "F49": {
+          "opening": true,
+          "present": true,
+          "given": "100.8",
+          "seen": true,
+          "exact": true
+        },
+        "F50": {
+          "opening": true,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": true,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": true,
+          "given": "26.4",
+          "seen": true,
+          "exact": true
+        }
+      },
+      "tokens": 100731,
+      "stops": [
+        "stop",
+        "stop"
+      ],
+      "exact": 49,
+      "present": 51
+    },
+    "individual1": {
+      "packets": 16,
+      "items": {
+        "F01": {
+          "opening": true,
+          "present": true,
+          "given": "47.9",
+          "seen": true,
+          "exact": true
+        },
+        "F02": {
+          "opening": false,
+          "present": true,
+          "given": "24.13",
+          "seen": true,
+          "exact": true
+        },
+        "F03": {
+          "opening": false,
+          "present": false,
+          "given": "111.2",
+          "seen": true,
+          "exact": false
+        },
+        "F04": {
+          "opening": true,
+          "present": true,
+          "given": "29.11",
+          "seen": true,
+          "exact": true
+        },
+        "F05": {
+          "opening": true,
+          "present": true,
+          "given": "76.4",
+          "seen": true,
+          "exact": true
+        },
+        "F06": {
+          "opening": true,
+          "present": true,
+          "given": "201.3",
+          "seen": false,
+          "exact": false
+        },
+        "F07": {
+          "opening": true,
+          "present": true,
+          "given": "74.5",
+          "seen": true,
+          "exact": true
+        },
+        "F08": {
+          "opening": true,
+          "present": false,
+          "given": "190.1",
+          "seen": true,
+          "exact": false
+        },
+        "F09": {
+          "opening": true,
+          "present": true,
+          "given": "221.10",
+          "seen": true,
+          "exact": true
+        },
+        "F10": {
+          "opening": false,
+          "present": true,
+          "given": "62.24",
+          "seen": true,
+          "exact": true
+        },
+        "F11": {
+          "opening": true,
+          "present": true,
+          "given": "182.19",
+          "seen": true,
+          "exact": true
+        },
+        "F12": {
+          "opening": true,
+          "present": true,
+          "given": "227.2",
+          "seen": true,
+          "exact": true
+        },
+        "F13": {
+          "opening": false,
+          "present": true,
+          "given": "108.8",
+          "seen": true,
+          "exact": true
+        },
+        "F14": {
+          "opening": false,
+          "present": true,
+          "given": "172.4",
+          "seen": true,
+          "exact": true
+        },
+        "F15": {
+          "opening": false,
+          "present": true,
+          "given": "168.7",
+          "seen": true,
+          "exact": true
+        },
+        "F16": {
+          "opening": false,
+          "present": false,
+          "given": "96.21",
+          "seen": true,
+          "exact": false
+        },
+        "F17": {
+          "opening": false,
+          "present": true,
+          "given": "15.13",
+          "seen": true,
+          "exact": true
+        },
+        "F18": {
+          "opening": true,
+          "present": true,
+          "given": "54.3",
+          "seen": true,
+          "exact": true
+        },
+        "F19": {
+          "opening": false,
+          "present": true,
+          "given": "48.13",
+          "seen": true,
+          "exact": true
+        },
+        "F20": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F21": {
+          "opening": true,
+          "present": true,
+          "given": "85.4",
+          "seen": true,
+          "exact": true
+        },
+        "F22": {
+          "opening": false,
+          "present": true,
+          "given": "64.14",
+          "seen": true,
+          "exact": true
+        },
+        "F23": {
+          "opening": true,
+          "present": true,
+          "given": "139.5",
+          "seen": true,
+          "exact": true
+        },
+        "F24": {
+          "opening": false,
+          "present": false,
+          "given": "43.16",
+          "seen": true,
+          "exact": false
+        },
+        "F25": {
+          "opening": false,
+          "present": true,
+          "given": "193.24",
+          "seen": true,
+          "exact": true
+        },
+        "F26": {
+          "opening": true,
+          "present": true,
+          "given": "87.4",
+          "seen": true,
+          "exact": true
+        },
+        "F27": {
+          "opening": true,
+          "present": true,
+          "given": "180.6",
+          "seen": true,
+          "exact": true
+        },
+        "F28": {
+          "opening": false,
+          "present": true,
+          "given": "186.6",
+          "seen": true,
+          "exact": true
+        },
+        "F29": {
+          "opening": false,
+          "present": false,
+          "given": "115.4",
+          "seen": true,
+          "exact": false
+        },
+        "F30": {
+          "opening": false,
+          "present": true,
+          "given": "135.4",
+          "seen": true,
+          "exact": true
+        },
+        "F31": {
+          "opening": false,
+          "present": false,
+          "given": "136.5",
+          "seen": true,
+          "exact": false
+        },
+        "F32": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F33": {
+          "opening": true,
+          "present": true,
+          "given": "215.2",
+          "seen": true,
+          "exact": true
+        },
+        "F34": {
+          "opening": false,
+          "present": true,
+          "given": "59.11",
+          "seen": true,
+          "exact": true
+        },
+        "F35": {
+          "opening": false,
+          "present": true,
+          "given": "146.15",
+          "seen": true,
+          "exact": true
+        },
+        "F36": {
+          "opening": true,
+          "present": true,
+          "given": "32.3",
+          "seen": true,
+          "exact": true
+        },
+        "F37": {
+          "opening": false,
+          "present": true,
+          "given": "145.8",
+          "seen": true,
+          "exact": true
+        },
+        "F38": {
+          "opening": true,
+          "present": false,
+          "given": "152.7",
+          "seen": true,
+          "exact": false
+        },
+        "F39": {
+          "opening": false,
+          "present": true,
+          "given": "205.15",
+          "seen": true,
+          "exact": true
+        },
+        "F40": {
+          "opening": false,
+          "present": false,
+          "given": "66.3",
+          "seen": true,
+          "exact": false
+        },
+        "F41": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F42": {
+          "opening": true,
+          "present": false,
+          "given": "204.5",
+          "seen": true,
+          "exact": false
+        },
+        "F43": {
+          "opening": true,
+          "present": false,
+          "given": "55.8",
+          "seen": true,
+          "exact": false
+        },
+        "F44": {
+          "opening": true,
+          "present": true,
+          "given": "168.10",
+          "seen": true,
+          "exact": true
+        },
+        "F45": {
+          "opening": true,
+          "present": true,
+          "given": "47.7",
+          "seen": true,
+          "exact": true
+        },
+        "F46": {
+          "opening": false,
+          "present": false,
+          "given": "0.0",
+          "seen": false,
+          "exact": false
+        },
+        "F47": {
+          "opening": true,
+          "present": false,
+          "given": "49.5",
+          "seen": true,
+          "exact": false
+        },
+        "F48": {
+          "opening": false,
+          "present": true,
+          "given": "224.4",
+          "seen": true,
+          "exact": true
+        },
+        "F49": {
+          "opening": true,
+          "present": false,
+          "given": "100.7",
+          "seen": true,
+          "exact": false
+        },
+        "F50": {
+          "opening": false,
+          "present": true,
+          "given": "60.8",
+          "seen": true,
+          "exact": true
+        },
+        "F51": {
+          "opening": false,
+          "present": true,
+          "given": "37.15",
+          "seen": true,
+          "exact": true
+        },
+        "F52": {
+          "opening": true,
+          "present": false,
+          "given": "26.2",
+          "seen": true,
+          "exact": false
+        }
+      },
+      "tokens": 660291,
+      "stops": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "exact": 34,
+      "present": 35
+    }
+  },
+  "sha256": "b884bd17dc7e9491f31c1f7366bd12c6f49340bb091c4fad29634e269b8be1ee",
+  "frozen": "2026-12-18T03:27:58.316076+00:00",
+  "rewrites": {
+    "1": {
+      "F01": "railcar and coach transport by barge; car float; marine crossing; Hudson River; tunnel boring alternative",
+      "F02": "2017 Penn Station summer repairs; rush-hour delay; passenger impact; commuter rail",
+      "F03": "tour bus layover; sightseeing coach staging; curb space loss; West Side; Hudson Tunnel construction",
+      "F04": "project cost estimate; interest; contingency; cost cushion; Hudson Tunnel Project",
+      "F05": "property damage liability; adjacent building cracking; construction cleanup; compensation; Hudson Tunnel Project",
+      "F06": "exhaust emission estimate; diesel engine runtime; modeling tables; air quality; Hudson Tunnel Project",
+      "F07": "spoil removal; muck; light rail; tram line; truck alternative; permitted construction hours",
+      "F08": "blasting; explosives; Manhattan; construction hours; permit approval; Hudson Tunnel Project",
+      "F09": "bathymetric survey; riverbed; 2016 2017; north-south coverage; Hudson River; railway alignment",
+      "F10": "alignment alternative; length reduction; travel time; Hudson Tunnel Project; EIS alternatives",
+      "F11": "post-construction monitoring; fish habitat; benthic recovery; sediment remediation; duration",
+      "F12": "tunnel security; operations and maintenance; construction safety; risk assessment; Hudson Tunnel Project",
+      "F13": "river work zone width; floating equipment; marine construction; Hudson River; Hudson Tunnel Project",
+      "F14": "ventilation building; shadow analysis; tall buildings; neighboring structures; visual impact; final EIS",
+      "F15": "West 18th Street; curb width; landscaping; flood barrier; traffic lane; Hudson Tunnel Project",
+      "F16": "truck route; turnaround; construction access; interchange; Hudson Tunnel Project",
+      "F17": "late comments; comment period deadline; public comment; summer recess; EIS record",
+      "F18": "catenary power failure; rescue locomotive; third rail; emergency traction power; Hudson Tunnel Project",
+      "F19": "West Side Yard; subway tunnels; dead ends; vertical clearance; safeguarded corridor; Hudson Tunnel Project",
+      "F20": "local hiring; construction jobs; community agreement; website notices; Hudson Tunnel Project",
+      "F21": "ground freezing; alternative ground improvement; stabilization; Avenue; Hudson Tunnel Project",
+      "F22": "tunnel ventilation sections; per bore; rush-hour service; maintenance; Hudson Tunnel Project",
+      "F23": "study area boundary; viaduct playground; park; impact assessment; Hudson Tunnel Project",
+      "F24": "Hoboken alignment; underwater length; ventilation fans; alternative; Hudson Tunnel Project",
+      "F25": "TBM advance rate; Jersey sediment; vibration duration; household impact; Hudson Tunnel Project",
+      "F26": "sediment cover thickness; fines; grout; breakout; riverbed; Hudson Tunnel Project",
+      "F27": "construction stormwater permit; runoff; dewatering discharge; daily volume threshold; Hudson Tunnel Project",
+      "F28": "warning horn; Manhattan-bound; tunnel portal; distance; prior condition; Hudson Tunnel Project",
+      "F29": "NJ Transit; Section 106; historic preservation; memorandum of agreement; capacity",
+      "F30": "property acquisition; factory lots; restoration; decision authority; timeline; Hudson Tunnel Project",
+      "F31": "construction staging yard; business access; customer entry; pedestrian route; Hudson Tunnel Project",
+      "F32": "local hiring; domestic ownership; contractor restrictions; procurement; Hudson Tunnel Project",
+      "F33": "geology chapter; citations; bibliography; references; final EIS",
+      "F34": "railcar floor height; evacuation ledge; step height; egress; Hudson Tunnel Project",
+      "F35": "ground freezing; waterfront; pedestrian path width; construction period; Hudson Tunnel Project",
+      "F36": "previously considered alternative; dismissed alternative; Section 4(f); rationale; Hudson Tunnel Project",
+      "F37": "waterfront alternative; sidewalk closure; pedestrian path; duration; Hudson Tunnel Project",
+      "F38": "helipad; helicopter landing pad; drawing; relocation; project scope; Hudson Tunnel Project",
+      "F39": "Weehawken shaft; elevation above base flood; design flood; Hudson Tunnel Project",
+      "F40": "tunnel portal; siding; disabled train storage; running tracks; peak hour; Hudson Tunnel Project",
+      "F41": "perimeter flood protection; individual closure; openings; schedule delay; agreement; Hudson Tunnel Project",
+      "F42": "ventilation extractor; Avenue; hot air discharge; pedestrian exposure; emergency response; Hudson Tunnel Project",
+      "F43": "North River tunnels rehabilitation; cross passages; evacuation connections; underwater; Hudson Tunnel Project",
+      "F44": "Hoboken flood barrier height; light pole height limit; alternative; Hudson Tunnel Project",
+      "F45": "ferry capacity; commuter rail consists; conversion; displaced passengers; Hudson Tunnel Project",
+      "F46": "subway noise; bass; recording studio; isolation booth; post-opening; Hudson Tunnel Project",
+      "F47": "future subway expansion; Port Authority Trans-Hudson; tunnel clearance; Hudson Tunnel Project",
+      "F48": "contaminated soil; notification; handling plan; hazardous materials; Hudson Tunnel Project",
+      "F49": "traffic modeling; peak year; construction duration; Manhattan; disruption; Hudson Tunnel Project",
+      "F50": "track slab; service life; maintenance savings; Hudson Tunnel Project",
+      "F51": "twin tunnels; cross passage spacing; evacuation distance; connecting doors; Hudson Tunnel Project",
+      "F52": "project funding; financial responsibility; capital cost; Hudson Tunnel Project"
+    },
+    "2": {
+      "F01": "cross-Hudson passenger rail alternatives railcar float barge ferry Hudson River",
+      "F02": "2017 Penn Station summer repairs peak-period service impacts Amtrak NJ Transit LIRR",
+      "F03": "curbside sightseeing coach layover space loss curb length staging",
+      "F04": "capital cost estimate contingency escalation interest during construction HTP FEIS",
+      "F05": "third-party property damage settlement easement construction vibration insurance claims",
+      "F06": "locomotive exhaust emissions estimate engine run-time duty cycle supporting tables reviewer",
+      "F07": "spoil removal rail haul alternative permitted construction hours Hudson-Bergen line",
+      "F08": "Manhattan blasting permitted hours approval authority NYC FDNY DEP",
+      "F09": "riverbed bathymetric survey longitudinal coverage 2016 2017 Hudson River",
+      "F10": "alignment alternative length comparison travel time Alternative 3 Alternative 4",
+      "F11": "aquatic habitat restoration monitoring duration fish recolonization benthos",
+      "F12": "post-opening tunnel security operational security safety assessment North River Tunnel rehabilitation",
+      "F13": "in-water work corridor width floating equipment lanes both banks Hudson River",
+      "F14": "ventilation building air quality nearby building height screening shorter buildings",
+      "F15": "West 18th Street roadway width parking lane sidewalk landscaping flood barrier",
+      "F16": "construction access intersection truck route turnaround elimination",
+      "F17": "late comments after comment period deadline considered received",
+      "F18": "rescue locomotive emergency towing third rail power overhead catenary failure",
+      "F19": "West Side Yard subway stub-end tunnels vertical clearance safeguarded corridor",
+      "F20": "local hiring jobs outreach community board website advertising commitments",
+      "F21": "artificial ground freezing alternative ground improvement support of excavation",
+      "F22": "tunnel ventilation sections per bore redundancy peak service maintenance",
+      "F23": "study area boundary exclusion Riverside Park viaduct playground",
+      "F24": "Hoboken alignment underwater tunnel length ventilation fan requirements",
+      "F25": "TBM advance rate ground-borne vibration duration residential receptors",
+      "F26": "sediment overburden thickness grout breakout Hudson River tunnel",
+      "F27": "construction stormwater dewatering discharge permit threshold gallons per day",
+      "F28": "audible warning horn distance before tunnel portal Manhattan-bound clearance",
+      "F29": "NJ Transit Section 106 memorandum of agreement signatory capacity",
+      "F30": "temporary easement property restoration factory lots approval timing",
+      "F31": "business access pedestrian ingress construction staging yard retail",
+      "F32": "Buy America domestic preference local hiring ownership requirements",
+      "F33": "references bibliography incomplete citations correction",
+      "F34": "train floor height emergency egress side ledge vertical difference",
+      "F35": "waterfront construction pedestrian walkway width ground freezing",
+      "F36": "previously considered alternative rejection reasons abandoned alignment",
+      "F37": "waterfront construction alternative pedestrian path closure extent duration",
+      "F38": "heliport relocation project scope helicopter landing pad drawing",
+      "F39": "Weehawken shaft design elevation base flood elevation freeboard",
+      "F40": "pre-portal siding disabled train storage peak-hour running tracks",
+      "F41": "flood protection perimeter alternative independent closure each opening phased implementation",
+      "F42": "ventilation exhaust plume pedestrian thermal safety emergency response",
+      "F43": "North River Tunnel rehabilitation cross-passage elimination below-water egress",
+      "F44": "Hoboken flood barrier height lighting pole height limit",
+      "F45": "ferry capacity equivalent commuter rail cars trainsets",
+      "F46": "ground-borne noise low-frequency isolation booth passenger operations",
+      "F47": "future PATH extension provision new Hudson River tunnels",
+      "F48": "contaminated soil discovery notification handling plan",
+      "F49": "traffic modeling representative year multiyear construction Manhattan impacts",
+      "F50": "track slab design life maintenance cost savings payback",
+      "F51": "cross-passage spacing emergency egress twin tunnels",
+      "F52": "funding sources financing responsibility FTA grant sponsors"
+    },
+    "3": {
+      "F01": "Hudson River rail car float barge alternative tunnel boring",
+      "F02": "2017 Penn Station summer repairs rush-hour rail delays Hudson River capacity",
+      "F03": "curbside tour coach layover curb space loss Manhattan",
+      "F04": "Hudson Tunnel Project cost estimate interest contingency escalation",
+      "F05": "construction vibration wall cracking property damage liability claim",
+      "F06": "ventilation building exhaust emissions equipment operating hours technical tables",
+      "F07": "spoil removal Hudson-Bergen Light Rail alternative truck haul permitted work hours",
+      "F08": "Manhattan blasting charge detonation hours approval authority explosives permit",
+      "F09": "2016 2017 Hudson River bathymetric survey north-south coverage multibeam sonar",
+      "F10": "Alternative 3 Alternative 4 alignment length difference travel time",
+      "F11": "post-construction benthic habitat monitoring duration fish foraging Hudson River",
+      "F12": "tunnel security operations maintenance phase construction safety NEPA review",
+      "F13": "Hudson River in-water work zone width floating equipment both sides",
+      "F14": "ventilation building air quality modeling surrounding building heights final EIS",
+      "F15": "West 18th Street cross-section vehicle lane landscaping barrier width",
+      "F16": "construction truck route turnaround elimination new intersection",
+      "F17": "late public comments after comment deadline consideration EIS",
+      "F18": "rescue locomotive catenary failure third rail power supply",
+      "F19": "subway dead-end tunnel depth below West Side Yard safeguarded corridor",
+      "F20": "local hiring commitments community board website advertising Hudson Tunnel Project",
+      "F21": "ground freezing contingency soil stabilization support of excavation avenue",
+      "F22": "ventilation zones per bore peak-period service redundancy maintenance",
+      "F23": "study area boundary exclusion viaduct playground park Hudson Tunnel Project",
+      "F24": "Hoboken alignment underwater tunnel length ventilation fan capacity",
+      "F25": "TBM advance rate Jersey soil vibration duration residential receptor",
+      "F26": "riverbed sediment cover thickness grout breakout containment",
+      "F27": "dewatering discharge daily volume stormwater permit threshold",
+      "F28": "Manhattan-bound audible warning horn distance tunnel entrance",
+      "F29": "NJ Transit Section 106 agreement signatory capacity",
+      "F30": "temporary easement factory lot restoration responsibility schedule",
+      "F31": "retail pedestrian access construction staging yard Hudson Tunnel Project",
+      "F32": "domestic ownership construction contractor restriction procurement",
+      "F33": "geology chapter references incomplete bibliography corrected final EIS",
+      "F34": "railcar floor height emergency egress ledge vertical distance",
+      "F35": "ground freezing waterfront pedestrian path minimum width Hudson River Park",
+      "F36": "previously considered alternative reinstatement rejection rationale",
+      "F37": "waterfront alternative pedestrian path closure extent duration",
+      "F38": "heliport floating helipad relocation project scope",
+      "F39": "Weehawken shaft base flood elevation design height",
+      "F40": "peak-hour running tracks additional siding disabled consist storage",
+      "F41": "perimeter flood protection individual opening closure floodwater response",
+      "F42": "ventilation exhaust hot air pedestrian emergency response avenue",
+      "F43": "North River Tunnel rehabilitation cross-passage emergency egress",
+      "F44": "Hoboken flood barrier height lighting pole maximum",
+      "F45": "ferry vessel capacity commuter rail car equivalents",
+      "F46": "low-frequency noise recording studio isolation post-construction passenger service",
+      "F47": "PATH future extension provisions new Hudson Tunnel Project tubes",
+      "F48": "contaminated soil discovery notification handling plan",
+      "F49": "representative busy year traffic modeling construction duration Manhattan",
+      "F50": "track bed design life maintenance savings",
+      "F51": "cross-passage spacing emergency egress distance between doors twin bores",
+      "F52": "Hudson Tunnel Project funding responsibility project sponsor financial management"
+    }
+  }
+}

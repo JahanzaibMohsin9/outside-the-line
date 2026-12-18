@@ -1,0 +1,438 @@
+dialog.inboxDialog {
+  width: min(1060px, 96vw);
+  max-height: 95dvh;
+}
+.inboxDialog article {
+  padding: 28px 32px;
+}
+.callback {
+  color: #1a2d4c;
+  font-size: 13px;
+}
+.callback h2 {
+  letter-spacing: -0.75px;
+  font-size: 26px;
+  margin: 6px 25px 6px 0;
+}
+.callback p {
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 7px 0 14px;
+  color: #50627c;
+}
+.callback > p {
+  max-width: 800px;
+}
+.cbLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 28px;
+  margin-top: 22px;
+}
+.cbLayout section {
+  min-width: 0;
+}
+.cbTop,
+.cbTrials,
+.cbTrials button,
+.cbLegend,
+.cbLegend span,
+.cbExport,
+.cbNum,
+.cbOutcome,
+.cbOutcome span,
+.cbSource div {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.cbTrials button {
+  height: 29px;
+  min-width: 29px;
+  border: 1px solid #d2dcea;
+  background: white;
+  color: #2543ab;
+  justify-content: center;
+  border-radius: 7px;
+}
+.cbTrials button[aria-pressed="true"],
+.cbExport {
+  background: #294dca;
+  color: white;
+  border-color: #294dca;
+}
+.cbTop,
+.cbOutcome {
+  justify-content: space-between;
+}
+.cbTop {
+  margin-bottom: 12px;
+}
+.cbTop strong {
+  font-size: 15px;
+}
+.cbBoard {
+  border-radius: 12px;
+  border: 1px solid #dfe4f0;
+  overflow: hidden;
+}
+.cbLine {
+  width: 100%;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.9fr 0.88fr 0.85fr 0.85fr;
+  text-align: right;
+  gap: 6px;
+  padding: 12px;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  color: #344969;
+}
+.cbLine > :first-child {
+  text-align: left;
+}
+.cbLine strong {
+  position: relative;
+  font-size: 12px;
+  letter-spacing: -0.15px;
+  line-height: 1.3;
+}
+.cbLine strong i {
+  height: 3px;
+  background: #86bea9;
+  bottom: -6px;
+  left: 0;
+  position: absolute;
+  border-radius: 4px;
+}
+.cbLine:first-child {
+  background: #f5f7fb;
+  font-size: 11px;
+  color: #485b76;
+}
+.cbLine + .cbLine {
+  border-radius: 0;
+  border-top: 1px solid #e4e9f2;
+}
+.cbLine.full {
+  background: #1c3258;
+  color: white;
+}
+.cbLine.full i {
+  background: #80eed4;
+}
+button.cbLine:hover {
+  background: #f7f9ff;
+}
+.cbLine[aria-pressed="true"] {
+  color: #1f46c2;
+  background: #eef3ff;
+  box-shadow: inset 3px 0 #315be1;
+}
+.cbLine[aria-pressed="true"] i {
+  background: #5276ed;
+}
+p.cbNote {
+  font-size: 11.5px;
+}
+.cbLegend {
+  justify-content: space-between;
+  font-size: 11px;
+  flex-wrap: wrap;
+  margin: 15px 0 8px;
+}
+.cbLegend span {
+  gap: 4px;
+}
+.cbLegend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+.cbGrid {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  gap: 5px;
+}
+.cbGrid button {
+  aspect-ratio: 1;
+  border-radius: 6px;
+  font:
+    500 11px "IBM Plex Mono",
+    monospace;
+}
+.cbGrid button:hover,
+.cbGrid button[aria-pressed="true"] {
+  outline: 2px solid #193253;
+  outline-offset: 1px;
+}
+.callback .both {
+  background: #ddf5ec;
+  color: #12614e;
+}
+.callback .onlyFull {
+  background: #3054d3;
+  color: white;
+}
+.callback .onlySearch {
+  background: #f4dcff;
+  color: #6a287a;
+}
+.callback .neither {
+  background: #ffe8ce;
+  color: #874005;
+}
+.cbCase {
+  padding: 16px 18px;
+  background: #f5f8fd;
+  border-radius: 14px;
+}
+.cbCase h3 {
+  font-size: 18px;
+  line-height: 1.38;
+  letter-spacing: -0.3px;
+  margin: 10px 0 16px;
+}
+.cbNum {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2d4d80;
+}
+.cbGold {
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #d8e1f0;
+  padding: 14px;
+}
+.cbGold .kicker {
+  font-size: 10px;
+}
+.cbSource div {
+  margin: 6px 0;
+  font-size: 12px;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+.cbSource blockquote {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #273e60;
+  border-left: 3px solid #74b3a0;
+  margin: 8px 0 0;
+  padding-left: 10px;
+  overflow-wrap: anywhere;
+}
+.cbPanel {
+  padding: 12px 1px 0;
+}
+.cbPanel + .cbPanel {
+  border-top: 1px solid #d9e2f1;
+  margin-top: 10px;
+}
+.cbPanel p {
+  font-size: 12px;
+  margin: 4px 0;
+}
+.cbOutcome {
+  flex-wrap: wrap;
+}
+.cbOutcome span {
+  font-size: 12px;
+  font-weight: 600;
+}
+.cbPanel.yes span {
+  color: #076952;
+}
+.cbPanel.absent span,
+.cbPanel.no span {
+  color: #914209;
+}
+.callback summary,
+.callback a {
+  color: #2048b9;
+  font-weight: 550;
+  cursor: pointer;
+}
+.callback summary {
+  font-size: 12px;
+  margin: 7px 0;
+}
+.cbNotes {
+  margin: 18px 0 0;
+  line-height: 1.7;
+  font-size: 12px;
+}
+.cbNotes p {
+  font-size: 12px;
+}
+.cbExport {
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 14px;
+}
+.cbExport:hover {
+  background: #1839ab;
+}
+@media (max-width: 1380px) {
+  header .project {
+    display: none;
+  }
+}
+@media (max-width: 1030px) {
+  header nav {
+    gap: 14px;
+  }
+  header .export span {
+    display: none;
+  }
+}
+@media (max-width: 920px) {
+  header nav button svg {
+    display: none;
+  }
+  header nav {
+    gap: 10px;
+  }
+  header {
+    gap: 12px;
+    padding-inline: 15px;
+  }
+}
+@media (max-width: 890px) {
+  .cbLayout {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .inboxDialog article {
+    padding: 20px;
+  }
+  .cbGrid button {
+    aspect-ratio: auto;
+    min-height: 32px;
+  }
+}
+@media (max-width: 760px) {
+  header nav {
+    gap: 6px;
+    justify-content: space-between;
+  }
+  header nav button {
+    font-size: 11.5px;
+  }
+}
+@media (max-width: 540px) {
+  .inboxDialog article {
+    padding: 18px 13px;
+  }
+  .callback h2 {
+    font-size: 20px;
+    margin-right: 15px;
+  }
+  .cbLayout {
+    margin-top: 12px;
+  }
+  .cbCase {
+    padding: 12px;
+  }
+  .cbCase h3 {
+    font-size: 16px;
+  }
+  .cbGrid {
+    gap: 4px;
+  }
+  .cbGrid button {
+    font-size: 10px;
+    min-height: 26px;
+  }
+  .cbLine {
+    font-size: 11px;
+    padding: 10px 6px;
+    gap: 4px;
+    grid-template-columns: 1.5fr 0.95fr 0.84fr 0.8fr;
+  }
+  .cbLine strong,
+  .cbLine:first-child,
+  .cbLegend {
+    font-size: 10px;
+  }
+  .cbGold {
+    padding: 10px;
+  }
+  .cbLine strong i {
+    bottom: -4px;
+  }
+  .cbTop strong {
+    font-size: 13px;
+  }
+  .cbLegend span {
+    gap: 2px;
+  }
+}
+@media (max-width: 438px) {
+  header nav button {
+    font-size: 10px;
+    letter-spacing: -0.2px;
+    line-height: 1.15;
+  }
+  header nav {
+    gap: 5px;
+  }
+}
+@media (max-width: 365px) {
+  header nav button {
+    font-size: 9.5px;
+    white-space: normal;
+    text-align: center;
+    justify-content: center;
+  }
+  .cbGrid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .cbLegend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .cbOutcome {
+    font-size: 12px;
+  }
+  .cbLine {
+    font-size: 10px;
+  }
+  .cbTop {
+    flex-wrap: wrap;
+  }
+}
+
+.cbToggle {
+  display: flex;
+  border-radius: 10px;
+  background: #eff3fb;
+  padding: 4px;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.cbToggle button {
+  border-radius: 7px;
+  flex: 1;
+  padding: 7px 0;
+  font-size: 12px;
+  color: #334c70;
+  font-weight: 560;
+}
+.cbToggle button[aria-pressed="true"] {
+  color: #264ac1;
+  background: white;
+  box-shadow: 0 1px 4px #1834581a;
+}
+.cbOpening[open] .cbSource {
+  border-radius: 8px;
+  background: white;
+  padding: 8px 12px;
+}
+.cbGrid button:focus-visible {
+  outline: 2px solid #3054d3;
+  outline-offset: 2px;
+}

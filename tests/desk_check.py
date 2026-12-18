@@ -146,6 +146,28 @@ with sync_playwright() as w:
                 )
                 == "true"
             )
+            click("Callbacks")
+            page.locator(".cbGrid").wait_for()
+            assert page.locator(".cbGrid button").count() == 52
+            assert "149/156" in page.locator(".callback").inner_text()
+            assert "Comment noted." in page.locator(".cbCase").inner_text()
+            click("Answer + opening")
+            assert "129/156" in page.locator(".callback").inner_text()
+            page.locator(".cbGrid button").nth(29).click()
+            page.locator(".cbOpening summary").last.click()
+            assert "local lookup" in page.locator(".cbCase").inner_text()
+            click("Trial 3")
+            click("Exact answer")
+            page.locator("button.cbLine").last.click()
+            assert "34/52" in page.locator(".cbBoard").inner_text()
+            click("Next callback")
+            assert "F31" in page.locator(".cbNum").inner_text()
+            with page.expect_download() as note:
+                click("Export callback note")
+            text = note.value.path().read_text("utf8")
+            assert "F31" in text and "Comment 115" in text and "#page=" in text
+            assert page.locator("dialog").evaluate("e=>e.scrollWidth<=e.clientWidth")
+            close()
             assert not errors, errors
             page.close()
             print("local" if url == online else "offline", width, "OK")

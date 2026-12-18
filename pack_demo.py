@@ -37,6 +37,7 @@ def build():
             "cross.json",
             "atlas.json",
             "stress.json",
+            "inbox.json",
             "mark.svg",
             "hoboken.svg",
         )

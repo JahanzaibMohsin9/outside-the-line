@@ -1,5 +1,23 @@
 # Outside the Line
 
+**A resident asks if the project will protect individual entrances from flooding. Search finds “Comment noted.” The answer is one passage farther down.**
+
+[Open the community callbacks](https://jahanzaibmohsin9.github.io/outside-the-line/#inbox) · [Read the measured results](CALLBACK_RESULTS.md) · [Explore the route planner](https://jahanzaibmohsin9.github.io/outside-the-line/#impact)
+
+Outside the Line gives a Hudson Tunnel reviewer two ways to check what the project actually promised. Recover a response for a resident or check what belongs in a construction handover. Both workflows connect Savant's selection to the original record.
+
+![Callback F41 with the flood protection response above the retrieved acknowledgement](callbacks.png)
+
+## Find the missing reply in 30 seconds
+
+1. Start on **F41** in Trial 1. Expanded search cited the acknowledgement. The full chapter reader identified the next passage on PDF page 190. Switch to Trial 2 to see expanded search recover it.
+2. Select **Answer + opening**, then **30**. The retrieval reader found the answer about restoration of industrial sites. Open **Recover missing opening** to see the original concern that was missing from its input.
+3. Try **31**. The full reader cited plausible language under a different comment. Export the callback note to inspect the competing references.
+
+One Savant request read 233 complete numbered exchanges for 52 simulated follow-ups. In three repetitions full context located **149/156** answer passages, query-expanded retrieval **148/156** and hybrid retrieval **134/156**. One run of 52 separate searches recovered **34/52**. Full context used 31% more input tokens than expanded retrieval, which needed two calls per batch. A broader grading rule ties them. [See all three studies, earlier retrieval wins and scoring limits](CALLBACK_RESULTS.md).
+
+## Construction handover
+
 **Keep the truck route. Move the parking lot. Which two intersections change, and what has the project promised to do?**
 
 Outside the Line turns the May 2021 Hudson Tunnel record into a handover a construction reviewer can check. SubQ Savant reads 418 prepared pages and three maps in one request. Pick a scenario, inspect the printed evidence and export a shift brief. Or audit a fictional draft for missing obligations, including three historic buildings outside a 200-foot monitoring zone.
@@ -8,7 +26,7 @@ Outside the Line turns the May 2021 Hudson Tunnel record into a handover a const
 
 ![Route 3 comparison showing two intersections added by moving worker parking off site](impact.png)
 
-### Try it in 30 seconds
+### Compare two parking plans
 
 1. **Compare routes** opens on Route 3 at the afternoon construction peak. Moving parking off site adds two modeled impacts before mitigation, at 16th & Park and 15th & Willow. Click **Printed table** to see both symbols. Open **Worker shuttle** for the decision text.
 2. Choose **See a wrong-site result**. Savant pulled IDs from another staging area. An independent check of 345 printed symbols keeps those IDs out of the exported brief.
